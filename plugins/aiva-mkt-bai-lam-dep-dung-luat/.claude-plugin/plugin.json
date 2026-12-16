@@ -1,0 +1,17 @@
+{
+  "name": "aiva-mkt-bai-lam-dep-dung-luat",
+  "displayName": "Bài làm đẹp đúng luật quảng cáo",
+  "version": "1.0.906001",
+  "description": "Bài làm đẹp đúng luật quảng cáo từ hồ sơ được duyệt của nghề spa-lam-dep. Dùng khi người phụ trách cần bài trước/sau đúng luật quảng cáo làm đẹp và kiểm tra nguồn trước khi bàn giao.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/mkt-bai-lam-dep-dung-luat",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

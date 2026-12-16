@@ -1,0 +1,17 @@
+{
+  "name": "aiva-sme-viet-bai-mang-xa-hoi",
+  "displayName": "Viết bài mạng xã hội",
+  "version": "1.0.257226",
+  "description": "Viết bài Facebook, LinkedIn hoặc mạng xã hội từ thông tin thật, đúng giọng thương hiệu, có mở bài thu hút và lời kêu gọi phù hợp.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/social-posts",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

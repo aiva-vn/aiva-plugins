@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-ops-ke-hoach-tuan",
+  "version": "1.0.982223",
+  "description": "Chuyển mục tiêu và việc còn tồn thành bảng ưu tiên có đầu ra, phụ trách, hạn, phụ thuộc và phần cần chốt.",
+  "author": {
+    "name": "Aiva"
+  }
+}

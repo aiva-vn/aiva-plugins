@@ -1,0 +1,17 @@
+{
+  "name": "aiva-fin-doi-soat-thu-chi-tuan",
+  "displayName": "Đối soát thu chi tuần theo quỹ",
+  "version": "1.0.278238",
+  "description": "Lập bảng thu, chi, số dư đầu/cuối và chênh lệch từng quỹ có chứng từ; báo thiếu và dừng khi chưa khớp.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/weekly-cash-reconciliation",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

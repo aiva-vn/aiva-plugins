@@ -1,0 +1,17 @@
+{
+  "name": "aiva-seo-strategist",
+  "displayName": "Agent Chiến lược SEO",
+  "version": "1.0.702500",
+  "description": "Kế hoạch SEO riêng cho doanh nghiệp: nhịp đăng, loại bài và tỉ lệ, chuẩn ảnh, cụm chủ đề, lời mời, ngưỡng chất lượng, dựa trên khách, thực tế và đối thủ.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/seo-strategist",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

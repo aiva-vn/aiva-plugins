@@ -1,0 +1,17 @@
+{
+  "name": "aiva-video-scenes",
+  "displayName": "Agent Phân cảnh",
+  "version": "1.0.115314",
+  "description": "Phiếu quay cho chủ (ít phút, không lộ mặt) và lệnh Google Flow cho cảnh minh hoạ; gom một buổi quay.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/video-scenes",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

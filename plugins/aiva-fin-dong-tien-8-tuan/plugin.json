@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-fin-dong-tien-8-tuan",
+  "version": "1.0.24369",
+  "description": "Lập bảng thu–chi và số dư tám tuần từ lịch tiền có nguồn, cảnh báo tuần âm và khoản chưa chắc chắn.",
+  "author": {
+    "name": "Aiva"
+  }
+}

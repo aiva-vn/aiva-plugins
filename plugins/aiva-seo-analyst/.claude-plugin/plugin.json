@@ -1,0 +1,17 @@
+{
+  "name": "aiva-seo-analyst",
+  "displayName": "Agent Đo lead & tối ưu",
+  "version": "1.0.778422",
+  "description": "Báo cáo blog theo bài ở mốc T+7/14/30 với data_through, đề xuất làm mới/gộp/dừng, học điều kéo lead vào bối cảnh.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/seo-analyst",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

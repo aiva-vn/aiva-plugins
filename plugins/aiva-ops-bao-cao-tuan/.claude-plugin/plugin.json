@@ -1,0 +1,17 @@
+{
+  "name": "aiva-ops-bao-cao-tuan",
+  "displayName": "Báo cáo tuần theo mẫu",
+  "version": "1.0.467855",
+  "description": "Điền báo cáo tuần từ công việc, chỉ số và bằng chứng; đối chiếu mẫu và nêu quyết định cần duyệt.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/weekly-report-from-template",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

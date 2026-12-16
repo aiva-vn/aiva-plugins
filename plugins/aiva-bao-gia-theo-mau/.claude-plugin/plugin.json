@@ -1,0 +1,17 @@
+{
+  "name": "aiva-bao-gia-theo-mau",
+  "displayName": "Báo giá theo mẫu",
+  "version": "1.0.132944",
+  "description": "Từ yêu cầu của khách, bảng giá và một báo giá cũ, ra báo giá đúng mẫu gửi được ngay; mục nào không có trong bảng giá thì vào 'Cần xác nhận thêm'.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/quote-from-your-template",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

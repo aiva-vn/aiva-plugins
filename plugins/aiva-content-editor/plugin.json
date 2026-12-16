@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-content-editor",
+  "version": "1.0.821846",
+  "description": "Chấm độc lập 7 tiêu chí, bắt lỗi cứng và câu sáo, sửa nhẹ khi gần đạt, trả lại kèm lý do khi nhạt.",
+  "author": {
+    "name": "Aiva"
+  }
+}

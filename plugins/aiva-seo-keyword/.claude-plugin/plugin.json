@@ -1,0 +1,17 @@
+{
+  "name": "aiva-seo-keyword",
+  "displayName": "Agent Nghiên cứu từ khoá",
+  "version": "1.0.799577",
+  "description": "Bảng Từ khoá SEO theo ý định tìm kiếm, có số Ubersuggest hoặc ghi rõ không có số, chấm điểm cơ hội có lý do.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/seo-keyword",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

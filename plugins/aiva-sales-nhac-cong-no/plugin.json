@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-sales-nhac-cong-no",
+  "version": "1.0.804043",
+  "description": "Đối chiếu khoản còn phải thu và soạn lời nhắc thanh toán lịch sự; chặn nhắc nếu nguồn thu mâu thuẫn.",
+  "author": {
+    "name": "Aiva"
+  }
+}

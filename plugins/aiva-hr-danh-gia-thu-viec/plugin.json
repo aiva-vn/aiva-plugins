@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-hr-danh-gia-thu-viec",
+  "version": "1.0.471382",
+  "description": "Tổng hợp kết quả thử việc với bảng mục tiêu, bằng chứng và ngưỡng doanh nghiệp đã duyệt, không tự quyết định nhân sự.",
+  "author": {
+    "name": "Aiva"
+  }
+}

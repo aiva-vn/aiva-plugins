@@ -1,0 +1,17 @@
+{
+  "name": "aiva-content-ideas",
+  "displayName": "Agent Săn ý tưởng",
+  "version": "1.0.861199",
+  "description": "Kho ý tưởng luôn có từ 10 ý 70 điểm trở lên, nhân từ câu khách hỏi và chuyện thật bằng 8 công thức viral, chấm 5 trục.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/content-ideas",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

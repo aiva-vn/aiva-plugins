@@ -1,0 +1,17 @@
+{
+  "name": "aiva-seo-coordinator",
+  "displayName": "Nhân sự SEO & Tăng trưởng",
+  "version": "1.0.514129",
+  "description": "Mỗi ngày blog của doanh nghiệp có bài chất lượng cao đăng đúng kế hoạch riêng của khách, có biên nhận LIVE, đo được lead; chủ chỉ duyệt kế hoạch và bài.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/seo-coordinator",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "aiva-seo-site-audit",
+  "displayName": "Agent Rà site & đối thủ",
+  "version": "1.0.827435",
+  "description": "Bản đồ bài đã có (giữ, làm mới, gộp) và 3–5 đối thủ có nguồn, ghi vào bối cảnh để mọi Agent SEO dùng chung.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/seo-site-audit",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

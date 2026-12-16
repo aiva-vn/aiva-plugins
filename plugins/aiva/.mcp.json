@@ -2,7 +2,7 @@
   "mcpServers": {
     "aiva": {
       "type": "http",
-      "url": "https://v5.aiva.vn/api/public/bridge"
+      "url": "https://aiva.vn/api/public/bridge"
     }
   }
 }

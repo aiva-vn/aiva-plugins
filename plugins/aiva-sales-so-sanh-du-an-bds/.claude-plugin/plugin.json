@@ -1,0 +1,17 @@
+{
+  "name": "aiva-sales-so-sanh-du-an-bds",
+  "displayName": "Bảng so sánh dự án cho khách",
+  "version": "1.0.404253",
+  "description": "Bảng so sánh dự án cho khách từ hồ sơ so sánh cho người phụ trách. Dùng khi cần xử lý việc “Bảng so sánh dự án cho khách” và bàn giao bản nháp có căn cứ.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/sales-so-sanh-du-an-bds",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

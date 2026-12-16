@@ -4,15 +4,743 @@
     "name": "Aiva"
   },
   "metadata": {
-    "description": "Plugin chính thức của Aiva (v5.aiva.vn): nối Claude với Aiva, đưa Agent lên Kho, đóng phong bì chuẩn Aiva."
+    "description": "Plugin chính thức của Aiva (aiva.vn): nối Claude với Aiva, đưa Agent lên Kho, đóng phong bì chuẩn Aiva."
   },
   "plugins": [
     {
       "name": "aiva",
       "source": "./plugins/aiva",
-      "version": "1.0.1",
-      "homepage": "https://v5.aiva.vn",
+      "version": "1.1.1",
+      "homepage": "https://aiva.vn",
       "description": "Plugin Aiva: nối Claude với không gian Aiva (Cầu MCP), đưa cả thư mục hoặc zip skill/Agent lên Kho riêng trong một câu, tự đóng phong bì chuẩn Aiva, gợi ý giao Agent cho nhân sự AI."
+    },
+    {
+      "name": "aiva-bao-cao-tuan",
+      "source": "./plugins/aiva-bao-cao-tuan",
+      "version": "1.0.913317",
+      "description": "Đưa bảng số thô vào, ra báo cáo đúng giọng kỳ trước: con số tổng, nguyên nhân dẫn được về dòng trong bảng, tối đa ba việc cần quyết.",
+      "homepage": "https://aiva.vn/market/skills/weekly-report",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-bao-gia-theo-mau",
+      "source": "./plugins/aiva-bao-gia-theo-mau",
+      "version": "1.0.132944",
+      "description": "Từ yêu cầu của khách, bảng giá và một báo giá cũ, ra báo giá đúng mẫu gửi được ngay; mục nào không có trong bảng giá thì vào 'Cần xác nhận thêm'.",
+      "homepage": "https://aiva.vn/market/skills/quote-from-your-template",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-content-analyst",
+      "source": "./plugins/aiva-content-analyst",
+      "version": "1.0.358483",
+      "description": "Đo tuần từ số Meta, nói thật bài nào ăn và vì sao, nhân bài tốt thành 3 bản mới, học giọng từ chỗ chủ sửa.",
+      "homepage": "https://aiva.vn/market/skills/content-analyst",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-content-coordinator",
+      "source": "./plugins/aiva-content-coordinator",
+      "version": "1.0.327605",
+      "description": "Một câu là có lịch 30 ngày và bài chờ duyệt mỗi sáng: giao đúng một trong 6 Agent Content, chạy lần đầu trọn chuỗi, nhịp sáng mỗi ngày và nhịp tuần Chủ nhật.",
+      "homepage": "https://aiva.vn/market/skills/content-coordinator",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-content-designer",
+      "source": "./plugins/aiva-content-designer",
+      "version": "1.0.562583",
+      "description": "Biến bài thành carousel, quote, infographic PNG đăng được ngay, chữ tiếng Việt đúng dấu, tự kiểm tràn chữ.",
+      "homepage": "https://aiva.vn/market/skills/content-designer",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-content-editor",
+      "source": "./plugins/aiva-content-editor",
+      "version": "1.0.821846",
+      "description": "Chấm độc lập 7 tiêu chí, bắt lỗi cứng và câu sáo, sửa nhẹ khi gần đạt, trả lại kèm lý do khi nhạt.",
+      "homepage": "https://aiva.vn/market/skills/content-editor",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-content-ideas",
+      "source": "./plugins/aiva-content-ideas",
+      "version": "1.0.861199",
+      "description": "Kho ý tưởng luôn có từ 10 ý 70 điểm trở lên, nhân từ câu khách hỏi và chuyện thật bằng 8 công thức viral, chấm 5 trục.",
+      "homepage": "https://aiva.vn/market/skills/content-ideas",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-content-planner",
+      "source": "./plugins/aiva-content-planner",
+      "version": "1.0.152936",
+      "description": "Một câu chủ đề thành lịch nội dung 30 ngày: 4 ý lớn, chặng Biết→Gắn bó, loại bài, hook nháp, ghi vào Lịch nội dung.",
+      "homepage": "https://aiva.vn/market/skills/content-planner",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-content-writer",
+      "source": "./plugins/aiva-content-writer",
+      "version": "1.0.864182",
+      "description": "Bài mạng xã hội đăng được ngay, đúng giọng chủ, có chi tiết thật, 3 hook để chọn, tự chấm 7 tiêu chí.",
+      "homepage": "https://aiva.vn/market/skills/content-writer",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-core-nghiem-thu-ket-qua-agent",
+      "source": "./plugins/aiva-core-nghiem-thu-ket-qua-agent",
+      "version": "1.0.766611",
+      "description": "Nghiệm thu kết quả: đưa vào một kết quả (bài viết, báo cáo, báo giá, bảng tính, lịch, kế hoạch, kết quả của Agent khác) cùng đề bài gốc, nhận phiếu nghiệm thu chấm từng tiêu chí có bằng chứng và phán",
+      "homepage": "https://aiva.vn/market/skills/core-nghiem-thu-ket-qua-agent",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-daotao-soan-de-kiem-tra",
+      "source": "./plugins/aiva-daotao-soan-de-kiem-tra",
+      "version": "1.0.524674",
+      "description": "Soạn đề kiểm tra theo trình độ từ phiếu thiết kế cho người phụ trách. Dùng khi cần xử lý việc “Soạn đề kiểm tra theo trình độ” và bàn giao bản nháp có căn cứ.",
+      "homepage": "https://aiva.vn/market/skills/daotao-soan-de-kiem-tra",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-doc-anh-bang-so",
+      "source": "./plugins/aiva-doc-anh-bang-so",
+      "version": "1.0.384336",
+      "description": "Chụp màn hình hay chụp giấy, ra bảng dán thẳng vào Excel; ô nào đọc không chắc thì ghi KHÔNG RÕ thay vì đoán.",
+      "homepage": "https://aiva.vn/market/skills/table-from-image",
+      "category": "tai-lieu"
+    },
+    {
+      "name": "aiva-doc-hop-dong",
+      "source": "./plugins/aiva-doc-hop-dong",
+      "version": "1.0.353091",
+      "description": "Thả hợp đồng vào, ra danh sách điều khoản đáng hỏi lại có trích nguyên văn, lý do và câu hỏi cụ thể — kèm những thứ đáng lẽ phải có mà không thấy.",
+      "homepage": "https://aiva.vn/market/skills/contract-review",
+      "category": "tai-lieu"
+    },
+    {
+      "name": "aiva-doc-tin-thi-truong",
+      "source": "./plugins/aiva-doc-tin-thi-truong",
+      "version": "1.0.642249",
+      "description": "Mỗi sáng 07:45 tối đa 5 tin thật đáng chú ý theo chủ đề, link nguồn hoặc yêu cầu của bạn: chuyện gì, vì sao cần biết, nên làm gì, kèm MỘT việc đáng chú ý nhất và gợi ý content; không lặp tin cũ.",
+      "homepage": "https://aiva.vn/market/skills/market-news-reader",
+      "category": "tai-lieu"
+    },
+    {
+      "name": "aiva-dua-agent-len-cho",
+      "source": "./plugins/aiva-dua-agent-len-cho",
+      "version": "1.0.958116",
+      "description": "Trước khi đăng bán một Agent lên Chợ: đọc hướng dẫn, tệp mẫu và kết quả mẫu của Agent, chỉ ra từng chỗ còn tên công ty, người, số điện thoại, email, kho, nhà cung cấp, số liệu riêng và đề xuất ô điền",
+      "homepage": "https://aiva.vn/market/skills/dua-agent-len-cho",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-fin-doi-soat-thu-chi-tuan",
+      "source": "./plugins/aiva-fin-doi-soat-thu-chi-tuan",
+      "version": "1.0.278238",
+      "description": "Lập bảng thu, chi, số dư đầu/cuối và chênh lệch từng quỹ có chứng từ; báo thiếu và dừng khi chưa khớp.",
+      "homepage": "https://aiva.vn/market/skills/weekly-cash-reconciliation",
+      "category": "tai-chinh"
+    },
+    {
+      "name": "aiva-fin-dong-tien-8-tuan",
+      "source": "./plugins/aiva-fin-dong-tien-8-tuan",
+      "version": "1.0.24369",
+      "description": "Lập bảng thu–chi và số dư tám tuần từ lịch tiền có nguồn, cảnh báo tuần âm và khoản chưa chắc chắn.",
+      "homepage": "https://aiva.vn/market/skills/cash-flow-forecast-8-weeks",
+      "category": "tai-chinh"
+    },
+    {
+      "name": "aiva-fin-tinh-gia-ban",
+      "source": "./plugins/aiva-fin-tinh-gia-ban",
+      "version": "1.0.802611",
+      "description": "Tính giá bán đề xuất từ chi phí, phí theo doanh thu và mục tiêu lãi có nguồn; chặn khi thiếu khoản hoặc nhầm cách tính lãi.",
+      "homepage": "https://aiva.vn/market/skills/selling-price-assistant",
+      "category": "tai-chinh"
+    },
+    {
+      "name": "aiva-ghi-am-cuoc-hop",
+      "source": "./plugins/aiva-ghi-am-cuoc-hop",
+      "version": "1.0.880663",
+      "description": "Thả ghi âm hoặc bản chép lời, ra biên bản một trang, bảng việc có người và hạn, và danh sách câu còn treo — không đoán người nhận việc.",
+      "homepage": "https://aiva.vn/market/skills/meeting-recording-notes",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-giao-an",
+      "source": "./plugins/aiva-giao-an",
+      "version": "1.0.184600",
+      "description": "Từ chủ đề, người học và số phút, ra giáo án có mục tiêu làm được, hoạt động theo phút cộng đúng thời lượng, cách kiểm tra ngay trong buổi.",
+      "homepage": "https://aiva.vn/market/skills/lesson-plan",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-gop-nhieu-file",
+      "source": "./plugins/aiva-gop-nhieu-file",
+      "version": "1.0.660758",
+      "description": "Đưa cả chục file cùng mẫu vào, ra một bảng gộp ghi rõ từng dòng lấy từ file nào; tổng số dòng khớp từng file cộng lại.",
+      "homepage": "https://aiva.vn/market/skills/merge-files",
+      "category": "tai-lieu"
+    },
+    {
+      "name": "aiva-hr-cau-hoi-phong-van",
+      "source": "./plugins/aiva-hr-cau-hoi-phong-van",
+      "version": "1.0.905628",
+      "description": "Tạo kịch bản phỏng vấn có tình huống, mốc thời gian, dấu hiệu đánh giá và phiếu ghi bằng chứng, không tự chấm ứng viên.",
+      "homepage": "https://aiva.vn/market/skills/interview-questions",
+      "category": "nhan-su"
+    },
+    {
+      "name": "aiva-hr-cham-cv-theo-jd",
+      "source": "./plugins/aiva-hr-cham-cv-theo-jd",
+      "version": "1.0.438825",
+      "description": "Đối chiếu hồ sơ với tiêu chí tuyển dụng, chấm theo thang được duyệt, ghi rõ bằng chứng và điểm chưa xác minh.",
+      "homepage": "https://aiva.vn/market/skills/score-cv-against-jd",
+      "category": "nhan-su"
+    },
+    {
+      "name": "aiva-hr-danh-gia-thu-viec",
+      "source": "./plugins/aiva-hr-danh-gia-thu-viec",
+      "version": "1.0.471382",
+      "description": "Tổng hợp kết quả thử việc với bảng mục tiêu, bằng chứng và ngưỡng doanh nghiệp đã duyệt, không tự quyết định nhân sự.",
+      "homepage": "https://aiva.vn/market/skills/probation-review",
+      "category": "nhan-su"
+    },
+    {
+      "name": "aiva-hr-doc-cv-gmail",
+      "source": "./plugins/aiva-hr-doc-cv-gmail",
+      "version": "1.0.932974",
+      "description": "Tìm đúng thư ứng tuyển qua Gmail của bot, tách CV có nguồn, kiểm trùng theo email và JD, bàn giao CV mới cho bước chấm.",
+      "homepage": "https://aiva.vn/market/skills/read-cvs-from-gmail",
+      "category": "nhan-su"
+    },
+    {
+      "name": "aiva-hr-onboarding-7-ngay",
+      "source": "./plugins/aiva-hr-onboarding-7-ngay",
+      "version": "1.0.657462",
+      "description": "Lập lịch 7 ngày đầu có người hướng dẫn, đầu ra kiểm được và cổng an toàn/quyền truy cập.",
+      "homepage": "https://aiva.vn/market/skills/seven-day-onboarding",
+      "category": "nhan-su"
+    },
+    {
+      "name": "aiva-hr-tra-loi-ung-vien",
+      "source": "./plugins/aiva-hr-tra-loi-ung-vien",
+      "version": "1.0.756380",
+      "description": "Soạn thư mời, hẹn, từ chối hoặc yêu cầu bổ sung đúng trạng thái và kiểm đủ ô theo mẫu trước khi gửi.",
+      "homepage": "https://aiva.vn/market/skills/candidate-reply-from-template",
+      "category": "nhan-su"
+    },
+    {
+      "name": "aiva-hr-viet-jd",
+      "source": "./plugins/aiva-hr-viet-jd",
+      "version": "1.0.653154",
+      "description": "Viết mô tả tuyển dụng rõ đầu ra và điều kiện; nếu dùng để chấm CV, đề xuất rubric có căn cứ, chỉ áp trọng số/ngưỡng sau HR duyệt.",
+      "homepage": "https://aiva.vn/market/skills/write-job-description",
+      "category": "nhan-su"
+    },
+    {
+      "name": "aiva-mkt-bai-kien-thuc-y-te",
+      "source": "./plugins/aiva-mkt-bai-kien-thuc-y-te",
+      "version": "1.0.188913",
+      "description": "Bài kiến thức y tế đúng quy định quảng cáo từ hồ sơ được duyệt của nghề y-te-phong-kham. Dùng khi người phụ trách cần bài kiến thức sức khoẻ đúng quy định và kiểm tra nguồn trước khi bàn giao.",
+      "homepage": "https://aiva.vn/market/skills/mkt-bai-kien-thuc-y-te",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-mkt-bai-lam-dep-dung-luat",
+      "source": "./plugins/aiva-mkt-bai-lam-dep-dung-luat",
+      "version": "1.0.906001",
+      "description": "Bài làm đẹp đúng luật quảng cáo từ hồ sơ được duyệt của nghề spa-lam-dep. Dùng khi người phụ trách cần bài trước/sau đúng luật quảng cáo làm đẹp và kiểm tra nguồn trước khi bàn giao.",
+      "homepage": "https://aiva.vn/market/skills/mkt-bai-lam-dep-dung-luat",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-mkt-bai-mang-xa-hoi-theo-giong",
+      "source": "./plugins/aiva-mkt-bai-mang-xa-hoi-theo-giong",
+      "version": "1.0.531377",
+      "description": "Viết bài đăng đúng giọng thương hiệu với ba mở bài, lời mời hành động và gợi ý ảnh từ dữ kiện thật.",
+      "homepage": "https://aiva.vn/market/skills/social-post-in-brand-voice",
+      "category": "marketing"
+    },
+    {
+      "name": "aiva-mkt-email-cham-khach",
+      "source": "./plugins/aiva-mkt-email-cham-khach",
+      "version": "1.0.162655",
+      "description": "Soạn thư chăm khách hữu ích có nguồn, quyền nhận và cách ngừng nhận thật; dừng khi chưa được phép tiếp thị.",
+      "homepage": "https://aiva.vn/market/skills/customer-nurture-email",
+      "category": "marketing"
+    },
+    {
+      "name": "aiva-mkt-kich-ban-video-ngan",
+      "source": "./plugins/aiva-mkt-kich-ban-video-ngan",
+      "version": "1.0.245462",
+      "description": "Viết video ngắn theo thời lượng với ba mở đầu, bảng cảnh, lời thoại, chữ trên hình và tài nguyên cần duyệt; chưa nhận đã dựng.",
+      "homepage": "https://aiva.vn/market/skills/short-video-script",
+      "category": "marketing"
+    },
+    {
+      "name": "aiva-mkt-landing-brief-cho-bot",
+      "source": "./plugins/aiva-mkt-landing-brief-cho-bot",
+      "version": "1.0.140416",
+      "description": "Lập đặc tả trang đích có dàn trang, dữ kiện có nguồn, biểu mẫu tối thiểu, nơi nhận dữ liệu và cổng duyệt trước phát hành.",
+      "homepage": "https://aiva.vn/market/skills/landing-page-brief",
+      "category": "keo"
+    },
+    {
+      "name": "aiva-mkt-lich-noi-dung-thang",
+      "source": "./plugins/aiva-mkt-lich-noi-dung-thang",
+      "version": "1.0.367109",
+      "description": "Tạo lịch bài mạng xã hội đúng ngày, mục tiêu và giọng doanh nghiệp, có góc nội dung, hình và lời mời hành động.",
+      "homepage": "https://aiva.vn/market/skills/monthly-content-calendar",
+      "category": "marketing"
+    },
+    {
+      "name": "aiva-mkt-mo-ta-san-pham-san-tmdt",
+      "source": "./plugins/aiva-mkt-mo-ta-san-pham-san-tmdt",
+      "version": "1.0.360380",
+      "description": "Viết mô tả sản phẩm cho sàn TMĐT từ hồ sơ được duyệt của nghề ban-le-online. Dùng khi người phụ trách cần viết mô tả sản phẩm mới lên sàn và kiểm tra nguồn trước khi bàn giao.",
+      "homepage": "https://aiva.vn/market/skills/mkt-mo-ta-san-pham-san-tmdt",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-mkt-phan-hoi-khach-thanh-y-tuong",
+      "source": "./plugins/aiva-mkt-phan-hoi-khach-thanh-y-tuong",
+      "version": "1.0.487365",
+      "description": "Nhóm phản hồi ẩn danh theo mã, đếm đúng phiếu và đề xuất giả thuyết cải tiến kèm thử nghiệm nhỏ.",
+      "homepage": "https://aiva.vn/market/skills/feedback-to-ideas",
+      "category": "marketing"
+    },
+    {
+      "name": "aiva-nhan-su-content",
+      "source": "./plugins/aiva-nhan-su-content",
+      "version": "1.0.129794",
+      "description": "Xưởng nội dung mạng xã hội: chiến dịch → lịch 30 ngày → mỗi ngày gói bài + ảnh (carousel, meme, infographic, offer) → tự kiểm → ghi Lịch nội dung trên Aiva (dùng chung với Agent Video) để chủ duyệt ng",
+      "homepage": "https://aiva.vn/market/skills/nhan-su-content",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-nhan-su-video-pro",
+      "source": "./plugins/aiva-nhan-su-video-pro",
+      "version": "1.0.997178",
+      "description": "Xưởng video ngắn: chiến dịch → lịch video trong Lịch nội dung trên Aiva (dùng chung với Agent Content) → 8 khuôn kịch bản → phiếu quay một buổi cho cả tuần → cắt livestream → ảnh bìa → lệnh dựng Googl",
+      "homepage": "https://aiva.vn/market/skills/nhan-su-video-pro",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-ops-bao-cao-dieu-hanh",
+      "source": "./plugins/aiva-ops-bao-cao-dieu-hanh",
+      "version": "1.0.608640",
+      "description": "Từ chỉ tiêu và việc chậm có nguồn, tóm tắt kết quả, rủi ro, người/hạn và tối đa ba quyết định chờ duyệt; dừng khi nguồn mâu thuẫn.",
+      "homepage": "https://aiva.vn/market/skills/management-report",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-ops-bao-cao-tien-do-cong-trinh",
+      "source": "./plugins/aiva-ops-bao-cao-tien-do-cong-trinh",
+      "version": "1.0.385240",
+      "description": "Báo cáo tiến độ công trình có ảnh từ hồ sơ được duyệt của nghề xay-dung-noi-that. Dùng khi người phụ trách cần báo cáo tiến độ công trình cho khách và kiểm tra nguồn trước khi bàn giao.",
+      "homepage": "https://aiva.vn/market/skills/ops-bao-cao-tien-do-cong-trinh",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-ops-bao-cao-tuan",
+      "source": "./plugins/aiva-ops-bao-cao-tuan",
+      "version": "1.0.467855",
+      "description": "Điền báo cáo tuần từ công việc, chỉ số và bằng chứng; đối chiếu mẫu và nêu quyết định cần duyệt.",
+      "homepage": "https://aiva.vn/market/skills/weekly-report-from-template",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-ops-bien-ban-hop-ra-viec",
+      "source": "./plugins/aiva-ops-bien-ban-hop-ra-viec",
+      "version": "1.0.697204",
+      "description": "Từ ghi chú họp tạo biên bản đúng mẫu, tách quyết định, việc cần làm và việc còn chờ chốt.",
+      "homepage": "https://aiva.vn/market/skills/meeting-minutes-to-tasks",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-ops-cong-van-thong-bao-noi-bo",
+      "source": "./plugins/aiva-ops-cong-van-thong-bao-noi-bo",
+      "version": "1.0.696597",
+      "description": "Soạn thông báo rõ đối tượng, thay đổi, hiệu lực, trách nhiệm và cổng duyệt; dừng khi ngày áp dụng mâu thuẫn.",
+      "homepage": "https://aiva.vn/market/skills/internal-announcement",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-ops-dat-nguyen-lieu-theo-ton",
+      "source": "./plugins/aiva-ops-dat-nguyen-lieu-theo-ton",
+      "version": "1.0.891516",
+      "description": "Lập đơn đặt nguyên liệu theo tồn kho từ bảng tồn và nhu cầu cho người phụ trách. Dùng khi cần xử lý việc “Lập đơn đặt nguyên liệu theo tồn” và bàn giao bản nháp có căn cứ.",
+      "homepage": "https://aiva.vn/market/skills/ops-dat-nguyen-lieu-theo-ton",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-ops-de-xuat-to-trinh",
+      "source": "./plugins/aiva-ops-de-xuat-to-trinh",
+      "version": "1.0.908747",
+      "description": "Soạn tờ trình xin duyệt có căn cứ, so sánh phương án và dự toán đối chiếu được với nguồn, chưa thay người có quyền ra quyết định.",
+      "homepage": "https://aiva.vn/market/skills/proposal-from-template",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-ops-hop-1-1",
+      "source": "./plugins/aiva-ops-hop-1-1",
+      "version": "1.0.472720",
+      "description": "Chuẩn bị hoặc tổng hợp buổi trao đổi riêng, tách việc đã thống nhất và đề xuất chờ chốt, bảo vệ thông tin cá nhân.",
+      "homepage": "https://aiva.vn/market/skills/one-on-one-meeting",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-ops-ke-hoach-tuan",
+      "source": "./plugins/aiva-ops-ke-hoach-tuan",
+      "version": "1.0.982223",
+      "description": "Chuyển mục tiêu và việc còn tồn thành bảng ưu tiên có đầu ra, phụ trách, hạn, phụ thuộc và phần cần chốt.",
+      "homepage": "https://aiva.vn/market/skills/weekly-plan",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-ops-nhac-nop-bao-cao",
+      "source": "./plugins/aiva-ops-nhac-nop-bao-cao",
+      "version": "1.0.647489",
+      "description": "Tạo bảng mốc nhắc và tin nhắc nộp báo cáo dựa trên hạn và trạng thái nộp được xác minh, không nhắc nhầm người đã nộp.",
+      "homepage": "https://aiva.vn/market/skills/report-reminder",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-ops-xep-ca-tuan",
+      "source": "./plugins/aiva-ops-xep-ca-tuan",
+      "version": "1.0.808855",
+      "description": "Xếp ca nhân viên theo tuần từ hồ sơ ca tuần cho người phụ trách. Dùng khi cần xử lý việc “Xếp ca nhân viên tuần” và bàn giao bản nháp có căn cứ.",
+      "homepage": "https://aiva.vn/market/skills/ops-xep-ca-tuan",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-ra-soat-bang-tinh",
+      "source": "./plugins/aiva-ra-soat-bang-tinh",
+      "version": "1.0.758948",
+      "description": "Đưa bảng vào, ra danh sách dòng nghi kèm cột, giá trị nghi đúng và lý do; biết tổng lệch bao nhiêu thì chỉ ra các dòng cộng lại đúng bằng phần lệch.",
+      "homepage": "https://aiva.vn/market/skills/spreadsheet-review",
+      "category": "tai-chinh"
+    },
+    {
+      "name": "aiva-sales-bao-gia-theo-mau",
+      "source": "./plugins/aiva-sales-bao-gia-theo-mau",
+      "version": "1.0.81687",
+      "description": "Điền và đối chiếu báo giá theo mẫu, kiểm tổng từng dòng và điều kiện; chặn xuất khi thiếu ô bắt buộc.",
+      "homepage": "https://aiva.vn/market/skills/quote-from-template",
+      "category": "ban-hang"
+    },
+    {
+      "name": "aiva-sales-cham-khach-sau-mua",
+      "source": "./plugins/aiva-sales-cham-khach-sau-mua",
+      "version": "1.0.705696",
+      "description": "Lập mốc chăm sóc và tin nhắn hỏi trải nghiệm theo đơn đã giao, ưu tiên giải quyết vấn đề và tôn trọng yêu cầu ngừng liên hệ.",
+      "homepage": "https://aiva.vn/market/skills/after-sale-follow-up",
+      "category": "ban-hang"
+    },
+    {
+      "name": "aiva-sales-email-chao-hang-b2b",
+      "source": "./plugins/aiva-sales-email-chao-hang-b2b",
+      "version": "1.0.73726",
+      "description": "Email chào hàng B2B từ brief chào hàng cho người phụ trách. Dùng khi cần xử lý việc “Email chào hàng khách mới” và bàn giao bản nháp có căn cứ.",
+      "homepage": "https://aiva.vn/market/skills/sales-email-chao-hang-b2b",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-sales-khach-nen-goi-hom-nay",
+      "source": "./plugins/aiva-sales-khach-nen-goi-hom-nay",
+      "version": "1.0.252955",
+      "description": "Lọc và xếp thứ tự khách cần gọi trong ngày theo quyền liên hệ, lời hẹn và năng lực đội; chặn số thiếu căn cứ.",
+      "homepage": "https://aiva.vn/market/skills/leads-to-call-today",
+      "category": "ban-hang"
+    },
+    {
+      "name": "aiva-sales-kich-ban-goi-khach-moi",
+      "source": "./plugins/aiva-sales-kich-ban-goi-khach-moi",
+      "version": "1.0.328575",
+      "description": "Soạn kịch bản gọi khách tiềm năng có quyền liên hệ, câu hỏi nhu cầu và ba nhánh xử lý; chặn gọi khi nguồn không hợp lệ.",
+      "homepage": "https://aiva.vn/market/skills/new-lead-call-script",
+      "category": "ban-hang"
+    },
+    {
+      "name": "aiva-sales-nhac-cong-no",
+      "source": "./plugins/aiva-sales-nhac-cong-no",
+      "version": "1.0.804043",
+      "description": "Đối chiếu khoản còn phải thu và soạn lời nhắc thanh toán lịch sự; chặn nhắc nếu nguồn thu mâu thuẫn.",
+      "homepage": "https://aiva.vn/market/skills/payment-reminder",
+      "category": "ban-hang"
+    },
+    {
+      "name": "aiva-sales-nhac-tai-kham",
+      "source": "./plugins/aiva-sales-nhac-tai-kham",
+      "version": "1.0.864786",
+      "description": "Nhắc tái khám theo lịch từ hồ sơ được duyệt của nghề y-te-phong-kham. Dùng khi người phụ trách cần nhắc lịch tái khám và kiểm tra nguồn trước khi bàn giao.",
+      "homepage": "https://aiva.vn/market/skills/sales-nhac-tai-kham",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-sales-so-sanh-du-an-bds",
+      "source": "./plugins/aiva-sales-so-sanh-du-an-bds",
+      "version": "1.0.404253",
+      "description": "Bảng so sánh dự án cho khách từ hồ sơ so sánh cho người phụ trách. Dùng khi cần xử lý việc “Bảng so sánh dự án cho khách” và bàn giao bản nháp có căn cứ.",
+      "homepage": "https://aiva.vn/market/skills/sales-so-sanh-du-an-bds",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-sales-tra-loi-danh-gia-quan-an",
+      "source": "./plugins/aiva-sales-tra-loi-danh-gia-quan-an",
+      "version": "1.0.732239",
+      "description": "Trả lời đánh giá quán ăn từ hồ sơ được duyệt của nghề fnb. Dùng khi người phụ trách cần trả lời đánh giá google, grab, shopeefood và kiểm tra nguồn trước khi bàn giao.",
+      "homepage": "https://aiva.vn/market/skills/sales-tra-loi-danh-gia-quan-an",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-sales-tra-loi-khach-hoi-gia",
+      "source": "./plugins/aiva-sales-tra-loi-khach-hoi-gia",
+      "version": "1.0.666116",
+      "description": "Soạn tin nhắn hỏi giá đúng nguồn, nêu điều kiện và một bước tiếp theo mà không hứa ưu đãi chưa duyệt.",
+      "homepage": "https://aiva.vn/market/skills/answer-price-questions",
+      "category": "ban-hang"
+    },
+    {
+      "name": "aiva-sales-xu-ly-khieu-nai",
+      "source": "./plugins/aiva-sales-xu-ly-khieu-nai",
+      "version": "1.0.601242",
+      "description": "Tiếp nhận phản ánh, soạn lời xin lỗi và phiếu chuyển xử lý theo chính sách, ưu tiên an toàn và không hứa ngoài quyền.",
+      "homepage": "https://aiva.vn/market/skills/handle-complaints",
+      "category": "ban-hang"
+    },
+    {
+      "name": "aiva-sap-xep-thu-muc",
+      "source": "./plugins/aiva-sap-xep-thu-muc",
+      "version": "1.0.195568",
+      "description": "Đưa thư mục tên lung tung, ra bảng đề xuất nhóm và tên mới theo nội dung từng file; mình duyệt xong mới đổi.",
+      "homepage": "https://aiva.vn/market/skills/folder-organizer",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-seo-analyst",
+      "source": "./plugins/aiva-seo-analyst",
+      "version": "1.0.778422",
+      "description": "Báo cáo blog theo bài ở mốc T+7/14/30 với data_through, đề xuất làm mới/gộp/dừng, học điều kéo lead vào bối cảnh.",
+      "homepage": "https://aiva.vn/market/skills/seo-analyst",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-seo-brief",
+      "source": "./plugins/aiva-seo-brief",
+      "version": "1.0.783583",
+      "description": "Brief qua 7 cổng cho từng ô Lịch nội dung: truy vấn, khung, nguồn, ảnh, lời mời, tiêu đề, meta, slug, liên kết nội bộ.",
+      "homepage": "https://aiva.vn/market/skills/seo-brief",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-seo-coordinator",
+      "source": "./plugins/aiva-seo-coordinator",
+      "version": "1.0.514129",
+      "description": "Mỗi ngày blog của doanh nghiệp có bài chất lượng cao đăng đúng kế hoạch riêng của khách, có biên nhận LIVE, đo được lead; chủ chỉ duyệt kế hoạch và bài.",
+      "homepage": "https://aiva.vn/market/skills/seo-coordinator",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-seo-keyword",
+      "source": "./plugins/aiva-seo-keyword",
+      "version": "1.0.799577",
+      "description": "Bảng Từ khoá SEO theo ý định tìm kiếm, có số Ubersuggest hoặc ghi rõ không có số, chấm điểm cơ hội có lý do.",
+      "homepage": "https://aiva.vn/market/skills/seo-keyword",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-seo-publisher",
+      "source": "./plugins/aiva-seo-publisher",
+      "version": "1.0.2393",
+      "description": "Bài đạt cổng được đăng hoặc hẹn giờ đúng một lần lên blog Aiva của doanh nghiệp và có biên nhận LIVE; chưa nối thì có gói đăng tay.",
+      "homepage": "https://aiva.vn/market/skills/seo-publisher",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-seo-site-audit",
+      "source": "./plugins/aiva-seo-site-audit",
+      "version": "1.0.827435",
+      "description": "Bản đồ bài đã có (giữ, làm mới, gộp) và 3–5 đối thủ có nguồn, ghi vào bối cảnh để mọi Agent SEO dùng chung.",
+      "homepage": "https://aiva.vn/market/skills/seo-site-audit",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-seo-strategist",
+      "source": "./plugins/aiva-seo-strategist",
+      "version": "1.0.702500",
+      "description": "Kế hoạch SEO riêng cho doanh nghiệp: nhịp đăng, loại bài và tỉ lệ, chuẩn ảnh, cụm chủ đề, lời mời, ngưỡng chất lượng, dựa trên khách, thực tế và đối thủ.",
+      "homepage": "https://aiva.vn/market/skills/seo-strategist",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-seo-writer",
+      "source": "./plugins/aiva-seo-writer",
+      "version": "1.0.859971",
+      "description": "Bài blog trọn vẹn kèm ảnh minh hoạ do ChatGPT vẽ theo kế hoạch, mọi số có nguồn, tự chấm cổng chất lượng 100 điểm trước khi nộp.",
+      "homepage": "https://aiva.vn/market/skills/seo-writer",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-sme-cham-khach-sau-mua",
+      "source": "./plugins/aiva-sme-cham-khach-sau-mua",
+      "version": "1.0.739546",
+      "description": "Soạn kế hoạch chăm sóc khách hàng sau mua, hỏi trải nghiệm, hướng dẫn sử dụng và xử lý phản hồi theo chính sách.",
+      "homepage": "https://aiva.vn/market/skills/after-sale-care",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-sme-lap-bao-gia-don-gian",
+      "source": "./plugins/aiva-sme-lap-bao-gia-don-gian",
+      "version": "1.0.24549",
+      "description": "Lập bảng báo giá sản phẩm hoặc dịch vụ từ đơn giá, số lượng và chính sách có sẵn, kèm tổng tiền và điều kiện cần duyệt.",
+      "homepage": "https://aiva.vn/market/skills/simple-quotes",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-sme-nhac-lich-hop",
+      "source": "./plugins/aiva-sme-nhac-lich-hop",
+      "version": "1.0.727421",
+      "description": "Chuẩn bị lịch nhắc họp, tin nhắc trước cuộc họp và checklist tham dự; chỉ xác nhận đã đặt nhắc khi có công cụ và kết quả thật.",
+      "homepage": "https://aiva.vn/market/skills/meeting-reminders",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-sme-nhac-nop-bao-cao",
+      "source": "./plugins/aiva-sme-nhac-nop-bao-cao",
+      "version": "1.0.809501",
+      "description": "Lập lịch nhắc nộp báo cáo tuần, báo cáo tháng, danh sách người nộp và tin nhắc hạn; chưa có công cụ lịch thì bàn giao bản nháp, không hứa tự nhắc.",
+      "homepage": "https://aiva.vn/market/skills/report-reminders",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-sme-soan-thu-tra-loi-khach",
+      "source": "./plugins/aiva-sme-soan-thu-tra-loi-khach",
+      "version": "1.0.840087",
+      "description": "Soạn email hoặc tin nhắn trả lời khách hỏi giá, hỏi sản phẩm và chính sách bằng thông tin đã được doanh nghiệp duyệt.",
+      "homepage": "https://aiva.vn/market/skills/customer-replies",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-sme-tom-tat-cuoc-hop",
+      "source": "./plugins/aiva-sme-tom-tat-cuoc-hop",
+      "version": "1.0.847899",
+      "description": "Tóm tắt ghi chép hoặc transcript cuộc họp thành quyết định, việc cần làm, người phụ trách, thời hạn và điểm còn chờ chốt.",
+      "homepage": "https://aiva.vn/market/skills/meeting-summary",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-sme-tong-hop-viec-tuan",
+      "source": "./plugins/aiva-sme-tong-hop-viec-tuan",
+      "version": "1.0.854503",
+      "description": "Tổng hợp việc tuần, tiến độ, kết quả, việc chậm, rủi ro và ưu tiên tuần sau từ danh sách công việc có bằng chứng.",
+      "homepage": "https://aiva.vn/market/skills/weekly-work-summary",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-sme-viet-bai-mang-xa-hoi",
+      "source": "./plugins/aiva-sme-viet-bai-mang-xa-hoi",
+      "version": "1.0.257226",
+      "description": "Viết bài Facebook, LinkedIn hoặc mạng xã hội từ thông tin thật, đúng giọng thương hiệu, có mở bài thu hút và lời kêu gọi phù hợp.",
+      "homepage": "https://aiva.vn/market/skills/social-posts",
+      "category": "van-hanh"
+    },
+    {
+      "name": "aiva-tro-ly-email-viec",
+      "source": "./plugins/aiva-tro-ly-email-viec",
+      "version": "1.0.918931",
+      "description": "Mỗi sáng 07:00 Aiva tự chạy trên máy chủ (không cần Claude/ChatGPT) đọc Gmail, chỉ giữ thư cần hành động, gom thành thẻ cho Trợ lý Linh ở Công việc (bấm một lần thành việc có hạn hoặc thành hẹn, có li",
+      "homepage": "https://aiva.vn/market/skills/work-email-assistant",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-video-analyst",
+      "source": "./plugins/aiva-video-analyst",
+      "version": "1.0.353821",
+      "description": "Nhập số video đã đăng, xếp hạng bằng mã, nói thật video nào thắng và vì sao, gợi ý làm thêm video giống.",
+      "homepage": "https://aiva.vn/market/skills/video-analyst",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-video-coordinator",
+      "source": "./plugins/aiva-video-coordinator",
+      "version": "1.0.566512",
+      "description": "Một câu là có video dọc xem được, có tiếng, chờ duyệt: giao đúng một trong 9 Agent video, chạy ★ Làm trọn 1 video và nhịp tuần.",
+      "homepage": "https://aiva.vn/market/skills/video-coordinator",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-video-cover",
+      "source": "./plugins/aiva-video-cover",
+      "version": "1.0.480008",
+      "description": "Tiêu đề, caption từng kênh và 3 ảnh bìa dọc 1080×1920 đặt chữ bằng mã, đúng dấu tiếng Việt.",
+      "homepage": "https://aiva.vn/market/skills/video-cover",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-video-edit",
+      "source": "./plugins/aiva-video-edit",
+      "version": "1.0.688248",
+      "description": "Ghép cảnh, giọng, nhạc, phụ đề thành MP4 dọc 1080×1920 có tiếng, tự đo -14 LUFS trước khi đưa chủ; sửa theo góp ý theo giây.",
+      "homepage": "https://aiva.vn/market/skills/video-edit",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-video-ideas",
+      "source": "./plugins/aiva-video-ideas",
+      "version": "1.0.761765",
+      "description": "10 ý video ngắn chấm 5 trục từ câu khách hỏi, chuyện thật và video đang thắng; ý từ 70 điểm lên Lịch nội dung.",
+      "homepage": "https://aiva.vn/market/skills/video-ideas",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-video-live-cut",
+      "source": "./plugins/aiva-video-live-cut",
+      "version": "1.0.293914",
+      "description": "Từ bản ghi live ra 3 clip dọc 15–60 giây có tiếng, không cắt giữa câu, kèm phụ đề và lý do chọn.",
+      "homepage": "https://aiva.vn/market/skills/video-live-cut",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-video-scenes",
+      "source": "./plugins/aiva-video-scenes",
+      "version": "1.0.115314",
+      "description": "Phiếu quay cho chủ (ít phút, không lộ mặt) và lệnh Google Flow cho cảnh minh hoạ; gom một buổi quay.",
+      "homepage": "https://aiva.vn/market/skills/video-scenes",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-video-script",
+      "source": "./plugins/aiva-video-script",
+      "version": "1.0.257661",
+      "description": "Kịch bản video dọc 15–60 giây đúng giọng: 3 hook, lời theo cảnh khớp số giây, chữ trên màn, caption từng kênh.",
+      "homepage": "https://aiva.vn/market/skills/video-script",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-video-subtitle",
+      "source": "./plugins/aiva-video-subtitle",
+      "version": "1.0.489642",
+      "description": "Phụ đề tiếng Việt .srt ≤ 2 dòng, ≤ 42 ký tự/dòng, khớp giọng, máy kiểm trước khi giao; sửa .srt có sẵn giữ mốc.",
+      "homepage": "https://aiva.vn/market/skills/video-subtitle",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-video-voice",
+      "source": "./plugins/aiva-video-voice",
+      "version": "1.0.315704",
+      "description": "Bản đọc khớp từng giây để chủ thu một lượt; đo, cắt lặng, chuẩn hoá và khớp mốc giọng thật cho từng cảnh.",
+      "homepage": "https://aiva.vn/market/skills/video-voice",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-viet-theo-giong",
+      "source": "./plugins/aiva-viet-theo-giong",
+      "version": "1.0.716235",
+      "description": "Đưa hai ba bài cũ, ra bài mới nghe như mình viết; lần đầu còn nhận một Thẻ giọng để dùng lại các lần sau.",
+      "homepage": "https://aiva.vn/market/skills/write-in-your-voice",
+      "category": "khac"
     }
   ]
 }

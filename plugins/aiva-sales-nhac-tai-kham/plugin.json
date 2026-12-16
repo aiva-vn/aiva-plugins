@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-sales-nhac-tai-kham",
+  "version": "1.0.864786",
+  "description": "Nhắc tái khám theo lịch từ hồ sơ được duyệt của nghề y-te-phong-kham. Dùng khi người phụ trách cần nhắc lịch tái khám và kiểm tra nguồn trước khi bàn giao.",
+  "author": {
+    "name": "Aiva"
+  }
+}

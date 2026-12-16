@@ -1,0 +1,17 @@
+{
+  "name": "aiva-content-analyst",
+  "displayName": "Agent Đo & tái chế",
+  "version": "1.0.358483",
+  "description": "Đo tuần từ số Meta, nói thật bài nào ăn và vì sao, nhân bài tốt thành 3 bản mới, học giọng từ chỗ chủ sửa.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/content-analyst",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-sme-nhac-lich-hop",
+  "version": "1.0.727421",
+  "description": "Chuẩn bị lịch nhắc họp, tin nhắc trước cuộc họp và checklist tham dự; chỉ xác nhận đã đặt nhắc khi có công cụ và kết quả thật.",
+  "author": {
+    "name": "Aiva"
+  }
+}

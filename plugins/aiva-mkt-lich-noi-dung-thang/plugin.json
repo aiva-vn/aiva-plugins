@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-mkt-lich-noi-dung-thang",
+  "version": "1.0.367109",
+  "description": "Tạo lịch bài mạng xã hội đúng ngày, mục tiêu và giọng doanh nghiệp, có góc nội dung, hình và lời mời hành động.",
+  "author": {
+    "name": "Aiva"
+  }
+}

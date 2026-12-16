@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-seo-keyword",
+  "version": "1.0.799577",
+  "description": "Bảng Từ khoá SEO theo ý định tìm kiếm, có số Ubersuggest hoặc ghi rõ không có số, chấm điểm cơ hội có lý do.",
+  "author": {
+    "name": "Aiva"
+  }
+}

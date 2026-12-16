@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-video-analyst",
+  "version": "1.0.353821",
+  "description": "Nhập số video đã đăng, xếp hạng bằng mã, nói thật video nào thắng và vì sao, gợi ý làm thêm video giống.",
+  "author": {
+    "name": "Aiva"
+  }
+}

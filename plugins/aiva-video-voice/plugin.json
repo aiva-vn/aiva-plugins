@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-video-voice",
+  "version": "1.0.315704",
+  "description": "Bản đọc khớp từng giây để chủ thu một lượt; đo, cắt lặng, chuẩn hoá và khớp mốc giọng thật cho từng cảnh.",
+  "author": {
+    "name": "Aiva"
+  }
+}

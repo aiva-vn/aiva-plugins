@@ -1,0 +1,17 @@
+{
+  "name": "aiva-video-script",
+  "displayName": "Agent Kịch bản video",
+  "version": "1.0.257661",
+  "description": "Kịch bản video dọc 15–60 giây đúng giọng: 3 hook, lời theo cảnh khớp số giây, chữ trên màn, caption từng kênh.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/video-script",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-nhan-su-video-pro",
+  "version": "1.0.997178",
+  "description": "Xưởng video ngắn: chiến dịch → lịch video trong Lịch nội dung trên Aiva (dùng chung với Agent Content) → 8 khuôn kịch bản → phiếu quay một buổi cho cả tuần → cắt livestream → ảnh bìa → lệnh dựng Googl",
+  "author": {
+    "name": "Aiva"
+  }
+}

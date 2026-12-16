@@ -1,0 +1,17 @@
+{
+  "name": "aiva-content-writer",
+  "displayName": "Agent Viết bài",
+  "version": "1.0.864182",
+  "description": "Bài mạng xã hội đăng được ngay, đúng giọng chủ, có chi tiết thật, 3 hook để chọn, tự chấm 7 tiêu chí.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/content-writer",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

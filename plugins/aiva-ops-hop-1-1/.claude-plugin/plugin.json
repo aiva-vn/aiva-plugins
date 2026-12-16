@@ -1,0 +1,17 @@
+{
+  "name": "aiva-ops-hop-1-1",
+  "displayName": "Trao đổi riêng quản lý – nhân viên",
+  "version": "1.0.472720",
+  "description": "Chuẩn bị hoặc tổng hợp buổi trao đổi riêng, tách việc đã thống nhất và đề xuất chờ chốt, bảo vệ thông tin cá nhân.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/one-on-one-meeting",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

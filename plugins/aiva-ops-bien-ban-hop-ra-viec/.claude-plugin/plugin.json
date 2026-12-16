@@ -1,0 +1,17 @@
+{
+  "name": "aiva-ops-bien-ban-hop-ra-viec",
+  "displayName": "Biên bản họp ra việc",
+  "version": "1.0.697204",
+  "description": "Từ ghi chú họp tạo biên bản đúng mẫu, tách quyết định, việc cần làm và việc còn chờ chốt.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/meeting-minutes-to-tasks",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

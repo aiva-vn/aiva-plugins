@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-ops-bao-cao-dieu-hanh",
+  "version": "1.0.608640",
+  "description": "Từ chỉ tiêu và việc chậm có nguồn, tóm tắt kết quả, rủi ro, người/hạn và tối đa ba quyết định chờ duyệt; dừng khi nguồn mâu thuẫn.",
+  "author": {
+    "name": "Aiva"
+  }
+}

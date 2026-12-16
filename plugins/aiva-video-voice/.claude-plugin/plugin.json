@@ -1,0 +1,17 @@
+{
+  "name": "aiva-video-voice",
+  "displayName": "Agent Lồng tiếng",
+  "version": "1.0.315704",
+  "description": "Bản đọc khớp từng giây để chủ thu một lượt; đo, cắt lặng, chuẩn hoá và khớp mốc giọng thật cho từng cảnh.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/video-voice",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

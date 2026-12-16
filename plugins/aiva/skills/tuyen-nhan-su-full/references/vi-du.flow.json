@@ -1,0 +1,23 @@
+{
+ "schema": "aiva.flow.v1",
+ "slug": "nsbg-lam-tron-bao-gia",
+ "ten": "Làm trọn báo giá",
+ "mo_ta": "Ví dụ khuôn (không gắn Nhân sự nào): một yêu cầu khách → bóc nhu cầu → báo giá → chủ duyệt → thư gửi kèm.",
+ "che_do": ["lien_mach", "bang_chuyen"],
+ "kich_hoat": [
+  {"loai": "tay"},
+  {"loai": "trang_thai", "bang": "khach-hoi-gia", "cot": "trang_thai", "gia_tri": "Mới"}
+ ],
+ "dau_vao": [
+  {"khoa": "yeu_cau", "kieu": "chu", "bat_buoc": true, "mo_ta": "Tin nhắn hoặc email khách hỏi giá"}
+ ],
+ "buoc": [
+  {"ma": "b1", "agent": "nsbg-boc-nhu-cau", "ten": "Bóc nhu cầu", "nhan": {"yeu_cau": "$flow.yeu_cau"}, "tra": ["nhu_cau"]},
+  {"ma": "b2", "agent": "nsbg-lap-bao-gia", "ten": "Lập báo giá", "sau": ["b1"], "nhan": {"nhu_cau": "$b1.nhu_cau"}, "tra": ["bao_gia"]},
+  {"ma": "g1", "loai": "duyet", "ten": "Chủ duyệt giá", "sau": ["b2"], "hoi": "Gửi báo giá này cho khách?", "het_han": "24h", "khi_het_han": "dung"},
+  {"ma": "b3", "agent": "nsbg-thu-gui", "ten": "Thư gửi kèm", "sau": ["g1"], "nhan": {"bao_gia": "$b2.bao_gia"}, "tra": ["thu"], "ban_giao": {"noi": "bang", "bang": "khach-hoi-gia", "trang_thai": "Đã báo giá"}}
+ ],
+ "dau_ra": {"tieu_de": "Báo giá · $flow.ngay", "gom": ["$b2.bao_gia", "$b3.thu"]},
+ "gioi_han": {"buoc_toi_da": 4, "lap_toi_da": 1, "phut_toi_da": 15},
+ "phu_thuoc": ["nsbg-boc-nhu-cau", "nsbg-lap-bao-gia", "nsbg-thu-gui"]
+}

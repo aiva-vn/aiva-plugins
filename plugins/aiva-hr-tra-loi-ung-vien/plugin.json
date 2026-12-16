@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-hr-tra-loi-ung-vien",
+  "version": "1.0.756380",
+  "description": "Soạn thư mời, hẹn, từ chối hoặc yêu cầu bổ sung đúng trạng thái và kiểm đủ ô theo mẫu trước khi gửi.",
+  "author": {
+    "name": "Aiva"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "aiva-mkt-landing-brief-cho-bot",
+  "displayName": "Bản giao bot dựng trang thu khách",
+  "version": "1.0.140416",
+  "description": "Lập đặc tả trang đích có dàn trang, dữ kiện có nguồn, biểu mẫu tối thiểu, nơi nhận dữ liệu và cổng duyệt trước phát hành.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/landing-page-brief",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

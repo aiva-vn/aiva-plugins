@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-content-designer",
+  "version": "1.0.562583",
+  "description": "Biến bài thành carousel, quote, infographic PNG đăng được ngay, chữ tiếng Việt đúng dấu, tự kiểm tràn chữ.",
+  "author": {
+    "name": "Aiva"
+  }
+}

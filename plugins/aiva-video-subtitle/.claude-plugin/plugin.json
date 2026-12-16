@@ -1,0 +1,17 @@
+{
+  "name": "aiva-video-subtitle",
+  "displayName": "Agent Phụ đề",
+  "version": "1.0.489642",
+  "description": "Phụ đề tiếng Việt .srt ≤ 2 dòng, ≤ 42 ký tự/dòng, khớp giọng, máy kiểm trước khi giao; sửa .srt có sẵn giữ mốc.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/video-subtitle",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

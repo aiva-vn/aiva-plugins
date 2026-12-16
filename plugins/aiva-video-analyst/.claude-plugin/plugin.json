@@ -1,0 +1,17 @@
+{
+  "name": "aiva-video-analyst",
+  "displayName": "Agent Đo video",
+  "version": "1.0.353821",
+  "description": "Nhập số video đã đăng, xếp hạng bằng mã, nói thật video nào thắng và vì sao, gợi ý làm thêm video giống.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/video-analyst",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

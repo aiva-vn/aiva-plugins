@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-ops-cong-van-thong-bao-noi-bo",
+  "version": "1.0.696597",
+  "description": "Soạn thông báo rõ đối tượng, thay đổi, hiệu lực, trách nhiệm và cổng duyệt; dừng khi ngày áp dụng mâu thuẫn.",
+  "author": {
+    "name": "Aiva"
+  }
+}

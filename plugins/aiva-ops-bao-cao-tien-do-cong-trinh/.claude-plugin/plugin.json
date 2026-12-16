@@ -1,0 +1,17 @@
+{
+  "name": "aiva-ops-bao-cao-tien-do-cong-trinh",
+  "displayName": "Báo cáo tiến độ công trình có ảnh",
+  "version": "1.0.385240",
+  "description": "Báo cáo tiến độ công trình có ảnh từ hồ sơ được duyệt của nghề xay-dung-noi-that. Dùng khi người phụ trách cần báo cáo tiến độ công trình cho khách và kiểm tra nguồn trước khi bàn giao.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/ops-bao-cao-tien-do-cong-trinh",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

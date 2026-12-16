@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-seo-writer",
+  "version": "1.0.859971",
+  "description": "Bài blog trọn vẹn kèm ảnh minh hoạ do ChatGPT vẽ theo kế hoạch, mọi số có nguồn, tự chấm cổng chất lượng 100 điểm trước khi nộp.",
+  "author": {
+    "name": "Aiva"
+  }
+}

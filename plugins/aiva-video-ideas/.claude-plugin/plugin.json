@@ -1,0 +1,17 @@
+{
+  "name": "aiva-video-ideas",
+  "displayName": "Agent Ý tưởng video",
+  "version": "1.0.761765",
+  "description": "10 ý video ngắn chấm 5 trục từ câu khách hỏi, chuyện thật và video đang thắng; ý từ 70 điểm lên Lịch nội dung.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/video-ideas",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

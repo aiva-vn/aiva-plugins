@@ -1,0 +1,17 @@
+{
+  "name": "aiva-ops-de-xuat-to-trinh",
+  "displayName": "Đề xuất và tờ trình theo mẫu",
+  "version": "1.0.908747",
+  "description": "Soạn tờ trình xin duyệt có căn cứ, so sánh phương án và dự toán đối chiếu được với nguồn, chưa thay người có quyền ra quyết định.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/proposal-from-template",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

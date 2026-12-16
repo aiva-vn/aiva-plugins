@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-hr-onboarding-7-ngay",
+  "version": "1.0.657462",
+  "description": "Lập lịch 7 ngày đầu có người hướng dẫn, đầu ra kiểm được và cổng an toàn/quyền truy cập.",
+  "author": {
+    "name": "Aiva"
+  }
+}

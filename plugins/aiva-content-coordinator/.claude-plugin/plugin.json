@@ -1,0 +1,17 @@
+{
+  "name": "aiva-content-coordinator",
+  "displayName": "Nhân sự Content (điều phối)",
+  "version": "1.0.327605",
+  "description": "Một câu là có lịch 30 ngày và bài chờ duyệt mỗi sáng: giao đúng một trong 6 Agent Content, chạy lần đầu trọn chuỗi, nhịp sáng mỗi ngày và nhịp tuần Chủ nhật.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/content-coordinator",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

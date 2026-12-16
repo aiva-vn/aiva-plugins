@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-sales-email-chao-hang-b2b",
+  "version": "1.0.73726",
+  "description": "Email chào hàng B2B từ brief chào hàng cho người phụ trách. Dùng khi cần xử lý việc “Email chào hàng khách mới” và bàn giao bản nháp có căn cứ.",
+  "author": {
+    "name": "Aiva"
+  }
+}

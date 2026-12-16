@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-seo-brief",
+  "version": "1.0.783583",
+  "description": "Brief qua 7 cổng cho từng ô Lịch nội dung: truy vấn, khung, nguồn, ảnh, lời mời, tiêu đề, meta, slug, liên kết nội bộ.",
+  "author": {
+    "name": "Aiva"
+  }
+}

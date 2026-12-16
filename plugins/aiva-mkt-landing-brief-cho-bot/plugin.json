@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-mkt-landing-brief-cho-bot",
+  "version": "1.0.140416",
+  "description": "Lập đặc tả trang đích có dàn trang, dữ kiện có nguồn, biểu mẫu tối thiểu, nơi nhận dữ liệu và cổng duyệt trước phát hành.",
+  "author": {
+    "name": "Aiva"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "aiva-sales-nhac-tai-kham",
+  "displayName": "Nhắc tái khám theo lịch",
+  "version": "1.0.864786",
+  "description": "Nhắc tái khám theo lịch từ hồ sơ được duyệt của nghề y-te-phong-kham. Dùng khi người phụ trách cần nhắc lịch tái khám và kiểm tra nguồn trước khi bàn giao.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/sales-nhac-tai-kham",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

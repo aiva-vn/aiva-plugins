@@ -1,0 +1,17 @@
+{
+  "name": "aiva-mkt-mo-ta-san-pham-san-tmdt",
+  "displayName": "Viết mô tả sản phẩm cho sàn TMĐT",
+  "version": "1.0.360380",
+  "description": "Viết mô tả sản phẩm cho sàn TMĐT từ hồ sơ được duyệt của nghề ban-le-online. Dùng khi người phụ trách cần viết mô tả sản phẩm mới lên sàn và kiểm tra nguồn trước khi bàn giao.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/mkt-mo-ta-san-pham-san-tmdt",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

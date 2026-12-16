@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-hr-viet-jd",
+  "version": "1.0.653154",
+  "description": "Viết mô tả tuyển dụng rõ đầu ra và điều kiện; nếu dùng để chấm CV, đề xuất rubric có căn cứ, chỉ áp trọng số/ngưỡng sau HR duyệt.",
+  "author": {
+    "name": "Aiva"
+  }
+}

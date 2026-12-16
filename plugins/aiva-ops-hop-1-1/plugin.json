@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-ops-hop-1-1",
+  "version": "1.0.472720",
+  "description": "Chuẩn bị hoặc tổng hợp buổi trao đổi riêng, tách việc đã thống nhất và đề xuất chờ chốt, bảo vệ thông tin cá nhân.",
+  "author": {
+    "name": "Aiva"
+  }
+}

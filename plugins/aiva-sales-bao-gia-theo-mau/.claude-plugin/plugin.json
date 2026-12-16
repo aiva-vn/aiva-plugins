@@ -1,0 +1,17 @@
+{
+  "name": "aiva-sales-bao-gia-theo-mau",
+  "displayName": "Báo giá theo mẫu doanh nghiệp",
+  "version": "1.0.81687",
+  "description": "Điền và đối chiếu báo giá theo mẫu, kiểm tổng từng dòng và điều kiện; chặn xuất khi thiếu ô bắt buộc.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/quote-from-template",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

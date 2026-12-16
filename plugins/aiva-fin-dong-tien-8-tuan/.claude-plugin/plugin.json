@@ -1,0 +1,17 @@
+{
+  "name": "aiva-fin-dong-tien-8-tuan",
+  "displayName": "Dự báo dòng tiền tám tuần",
+  "version": "1.0.24369",
+  "description": "Lập bảng thu–chi và số dư tám tuần từ lịch tiền có nguồn, cảnh báo tuần âm và khoản chưa chắc chắn.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/cash-flow-forecast-8-weeks",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

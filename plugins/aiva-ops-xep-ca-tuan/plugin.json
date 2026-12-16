@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-ops-xep-ca-tuan",
+  "version": "1.0.808855",
+  "description": "Xếp ca nhân viên theo tuần từ hồ sơ ca tuần cho người phụ trách. Dùng khi cần xử lý việc “Xếp ca nhân viên tuần” và bàn giao bản nháp có căn cứ.",
+  "author": {
+    "name": "Aiva"
+  }
+}

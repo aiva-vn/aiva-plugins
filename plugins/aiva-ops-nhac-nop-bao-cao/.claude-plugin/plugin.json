@@ -1,0 +1,17 @@
+{
+  "name": "aiva-ops-nhac-nop-bao-cao",
+  "displayName": "Nhắc nộp báo cáo đúng hạn",
+  "version": "1.0.647489",
+  "description": "Tạo bảng mốc nhắc và tin nhắc nộp báo cáo dựa trên hạn và trạng thái nộp được xác minh, không nhắc nhầm người đã nộp.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/report-reminder",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

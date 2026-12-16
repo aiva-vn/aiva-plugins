@@ -1,0 +1,17 @@
+{
+  "name": "aiva-video-edit",
+  "displayName": "Agent Dựng video",
+  "version": "1.0.688248",
+  "description": "Ghép cảnh, giọng, nhạc, phụ đề thành MP4 dọc 1080×1920 có tiếng, tự đo -14 LUFS trước khi đưa chủ; sửa theo góp ý theo giây.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/video-edit",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

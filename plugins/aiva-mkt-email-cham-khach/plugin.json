@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-mkt-email-cham-khach",
+  "version": "1.0.162655",
+  "description": "Soạn thư chăm khách hữu ích có nguồn, quyền nhận và cách ngừng nhận thật; dừng khi chưa được phép tiếp thị.",
+  "author": {
+    "name": "Aiva"
+  }
+}

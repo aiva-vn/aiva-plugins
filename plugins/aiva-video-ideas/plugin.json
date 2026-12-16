@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-video-ideas",
+  "version": "1.0.761765",
+  "description": "10 ý video ngắn chấm 5 trục từ câu khách hỏi, chuyện thật và video đang thắng; ý từ 70 điểm lên Lịch nội dung.",
+  "author": {
+    "name": "Aiva"
+  }
+}

@@ -10,6 +10,6 @@ Cầu Aiva <start.versions.bridge> · phong bì <start.versions.core> / <start.v
 Không gian: <tên> (<vai của người dùng nếu có>) · <số nhân sự> nhân sự · <số việc chờ> việc chờ
 ```
 
-- Không có công cụ Aiva → in «Chưa nối Aiva: thêm connector Aiva (https://v5.aiva.vn/api/public/bridge) rồi mở chat mới».
+- Không có công cụ Aiva → in «Chưa nối Aiva: thêm connector Aiva (https://aiva.vn/api/public/bridge) rồi mở chat mới».
 - `start.plugin.min` lớn hơn 1.0.0 → thêm dòng «Bản này đã cũ, cần cập nhật».
 - `start` chưa có `plugin` hay `versions` (Cầu trước SP-80) → in «chưa báo» ở chỗ thiếu, không đoán.

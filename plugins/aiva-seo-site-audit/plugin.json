@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-seo-site-audit",
+  "version": "1.0.827435",
+  "description": "Bản đồ bài đã có (giữ, làm mới, gộp) và 3–5 đối thủ có nguồn, ghi vào bối cảnh để mọi Agent SEO dùng chung.",
+  "author": {
+    "name": "Aiva"
+  }
+}

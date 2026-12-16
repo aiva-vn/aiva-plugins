@@ -1,0 +1,17 @@
+{
+  "name": "aiva-doc-hop-dong",
+  "displayName": "Đọc hợp đồng trước khi ký",
+  "version": "1.0.353091",
+  "description": "Thả hợp đồng vào, ra danh sách điều khoản đáng hỏi lại có trích nguyên văn, lý do và câu hỏi cụ thể — kèm những thứ đáng lẽ phải có mà không thấy.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/contract-review",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-sme-tom-tat-cuoc-hop",
+  "version": "1.0.847899",
+  "description": "Tóm tắt ghi chép hoặc transcript cuộc họp thành quyết định, việc cần làm, người phụ trách, thời hạn và điểm còn chờ chốt.",
+  "author": {
+    "name": "Aiva"
+  }
+}

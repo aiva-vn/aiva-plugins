@@ -1,0 +1,17 @@
+{
+  "name": "aiva-hr-viet-jd",
+  "displayName": "Viết mô tả công việc",
+  "version": "1.0.653154",
+  "description": "Viết mô tả tuyển dụng rõ đầu ra và điều kiện; nếu dùng để chấm CV, đề xuất rubric có căn cứ, chỉ áp trọng số/ngưỡng sau HR duyệt.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/write-job-description",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

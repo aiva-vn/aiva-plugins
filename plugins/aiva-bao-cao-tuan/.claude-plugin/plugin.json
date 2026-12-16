@@ -1,0 +1,17 @@
+{
+  "name": "aiva-bao-cao-tuan",
+  "displayName": "Báo cáo tuần từ bảng số",
+  "version": "1.0.913317",
+  "description": "Đưa bảng số thô vào, ra báo cáo đúng giọng kỳ trước: con số tổng, nguyên nhân dẫn được về dòng trong bảng, tối đa ba việc cần quyết.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/weekly-report",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

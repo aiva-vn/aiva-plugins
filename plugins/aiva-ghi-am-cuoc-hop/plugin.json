@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-ghi-am-cuoc-hop",
+  "version": "1.0.880663",
+  "description": "Thả ghi âm hoặc bản chép lời, ra biên bản một trang, bảng việc có người và hạn, và danh sách câu còn treo — không đoán người nhận việc.",
+  "author": {
+    "name": "Aiva"
+  }
+}

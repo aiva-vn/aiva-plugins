@@ -1,0 +1,17 @@
+{
+  "name": "aiva-mkt-email-cham-khach",
+  "displayName": "Thư chăm khách đúng quyền liên hệ",
+  "version": "1.0.162655",
+  "description": "Soạn thư chăm khách hữu ích có nguồn, quyền nhận và cách ngừng nhận thật; dừng khi chưa được phép tiếp thị.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/customer-nurture-email",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

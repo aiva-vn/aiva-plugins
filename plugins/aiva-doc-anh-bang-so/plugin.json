@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-doc-anh-bang-so",
+  "version": "1.0.384336",
+  "description": "Chụp màn hình hay chụp giấy, ra bảng dán thẳng vào Excel; ô nào đọc không chắc thì ghi KHÔNG RÕ thay vì đoán.",
+  "author": {
+    "name": "Aiva"
+  }
+}

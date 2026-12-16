@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-video-scenes",
+  "version": "1.0.115314",
+  "description": "Phiếu quay cho chủ (ít phút, không lộ mặt) và lệnh Google Flow cho cảnh minh hoạ; gom một buổi quay.",
+  "author": {
+    "name": "Aiva"
+  }
+}

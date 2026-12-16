@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-content-ideas",
+  "version": "1.0.861199",
+  "description": "Kho ý tưởng luôn có từ 10 ý 70 điểm trở lên, nhân từ câu khách hỏi và chuyện thật bằng 8 công thức viral, chấm 5 trục.",
+  "author": {
+    "name": "Aiva"
+  }
+}

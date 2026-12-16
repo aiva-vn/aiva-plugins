@@ -6,6 +6,16 @@ Luật đánh số (ADR-025 §3, V1):
 - Bỏ hoặc đổi nghĩa lệnh, công cụ → tăng bản chính. Cầu vẫn nhận bản cũ ít nhất 90 ngày.
 - `version` trong `.claude-plugin/plugin.json` và `plugin.json` luôn cùng số với `PLUGIN_AIVA.latest` (`src/transports/phong-bi-nhap.ts`).
 
+## 1.1.1 · 29/11/2026 (SP-95 · 95-1)
+- Skill `aiva-core` 1.0.5 → **1.0.6** (bản trong Kho sau SP-95 95-1: việc giao từ Aiva lưu ngay không hỏi, lần làm lại đọc `revision.note`).
+- Skill `aiva-dong-bo` 1.0.3: chữ số bản plugin.
+
+## 1.1.0 · 28/11/2026 (SP-81 · 81-5)
+- Plugin chở **bộ Agent hệ thống** (ADR-026 §5.4): thêm skill `aiva-dong-goi-plugin` 1.1.0 (Tạo Agent mới), `xuong-nhan-su-ai` 1.3.0 (Tuyển cả đội, có `scripts/ve_so_do.py`, `scripts/so_do_html.py`), `tuyen-1-nhan-su` 1.0.0. `aiva-core` giữ 1.0.5.
+- Bộ này chép nguyên byte từ `seeds/goi-aiva` (gói `"tier": "system"`) mỗi lần dựng; `build.py --check` báo lệch. Bỏ `HUONG-DAN-SU-DUNG.md` và `assets/`.
+- Skill `aiva-dong-bo` 1.0.2: chữ số bản plugin.
+- Đã nối Aiva thì vẫn gọi qua Cầu (`begin_work` trả bản mới nhất trong Kho); bản trong plugin dùng khi trạm chạy tệp cục bộ (Claude Code, Cowork).
+
 ## 1.0.1 · 27/11/2026 (SP-80)
 - Skill `aiva-core` 1.0.4 → **1.0.5** (bản trong Kho sau SP-72 72-5: sổ lịch Agent chạy ở host).
 - Skill `aiva-dong-bo` 1.0.1: thêm cách xử lý `BASE_VERSION_NOT_FOUND`, `TOO_LARGE`, `INCOMPLETE_UPLOAD` của SP-73; chữ số bản.

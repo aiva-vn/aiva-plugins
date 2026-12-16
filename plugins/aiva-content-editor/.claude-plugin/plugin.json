@@ -1,0 +1,17 @@
+{
+  "name": "aiva-content-editor",
+  "displayName": "Agent Biên tập bài",
+  "version": "1.0.821846",
+  "description": "Chấm độc lập 7 tiêu chí, bắt lỗi cứng và câu sáo, sửa nhẹ khi gần đạt, trả lại kèm lý do khi nhạt.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/content-editor",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

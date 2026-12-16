@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aiva.vn/schema/aiva.flow.v1.json",
+  "title": "aiva.flow.v1 · Quy trình (Flow) của Nhân sự",
+  "description": "Hình dạng tệp flow.json. Chín luật chéo trường (hợp đồng, cổng duyệt, biểu thức) do kiem-flow.py / src/core/flow/khuon.ts kiểm. SP-126 · ADR-049.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "slug", "ten", "mo_ta", "che_do", "kich_hoat", "buoc", "dau_ra", "phu_thuoc"],
+  "properties": {
+    "schema": { "const": "aiva.flow.v1" },
+    "slug": { "$ref": "#/$defs/slug" },
+    "ten": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "mo_ta": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "che_do": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": { "enum": ["lien_mach", "bang_chuyen"] }
+    },
+    "kich_hoat": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/kich_hoat" } },
+    "dau_vao": { "type": "array", "items": { "$ref": "#/$defs/dau_vao" } },
+    "buoc": {
+      "type": "array", "minItems": 2, "maxItems": 12,
+      "items": {
+        "oneOf": [ { "$ref": "#/$defs/buoc_agent" }, { "$ref": "#/$defs/buoc_duyet" } ]
+      }
+    },
+    "dau_ra": {
+      "type": "object", "additionalProperties": false, "required": ["tieu_de", "gom"],
+      "properties": {
+        "tieu_de": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "gom": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/bieu_thuc" } }
+      }
+    },
+    "gioi_han": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "buoc_toi_da": { "type": "integer", "minimum": 2, "maximum": 12, "default": 12 },
+        "lap_toi_da": { "type": "integer", "minimum": 1, "maximum": 5, "default": 5 },
+        "phut_toi_da": { "type": "integer", "minimum": 1, "maximum": 180, "default": 180 }
+      }
+    },
+    "phu_thuoc": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/slug" } }
+  },
+  "$defs": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64 },
+    "ma": { "type": "string", "pattern": "^[a-z][a-z0-9_]{0,15}$" },
+    "truong": { "type": "string", "pattern": "^[a-z][a-z0-9_]*(\\[\\])?$" },
+    "bieu_thuc": {
+      "type": "string",
+      "pattern": "^\\$(flow\\.[a-z][a-z0-9_]*|item(\\.[a-z][a-z0-9_]*)?|[a-z][a-z0-9_]*\\.[a-z][a-z0-9_]*(\\[\\])?)$"
+    },
+    "gia_tri_nhan": {
+      "oneOf": [
+        { "$ref": "#/$defs/bieu_thuc" },
+        { "type": "string", "pattern": "^[^$]" },
+        { "type": "number" },
+        { "type": "boolean" }
+      ]
+    },
+    "dau_vao": {
+      "type": "object", "additionalProperties": false, "required": ["khoa", "kieu"],
+      "properties": {
+        "khoa": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$", "not": { "enum": ["ngay", "dong", "ket_qua", "tep"] } },
+        "kieu": { "enum": ["chu", "so", "ngay", "tep", "dong_bang", "trang", "danh_sach"] },
+        "bat_buoc": { "type": "boolean", "default": false },
+        "mac_dinh_tu": { "type": "string", "pattern": "^(context|kich_hoat):[a-z0-9_.]+$" },
+        "mo_ta": { "type": "string", "maxLength": 200 }
+      }
+    },
+    "kich_hoat": {
+      "oneOf": [
+        { "type": "object", "additionalProperties": false, "required": ["loai"],
+          "properties": { "loai": { "const": "tay" } } },
+        { "type": "object", "additionalProperties": false, "required": ["loai", "cron", "tz"],
+          "properties": {
+            "loai": { "const": "lich" },
+            "cron": { "type": "string", "pattern": "^\\S+( \\S+){4}$" },
+            "tz": { "type": "string", "minLength": 3 }
+          } },
+        { "type": "object", "additionalProperties": false, "required": ["loai", "bang", "cot", "gia_tri"],
+          "properties": {
+            "loai": { "const": "trang_thai" },
+            "bang": { "$ref": "#/$defs/slug" },
+            "cot": { "type": "string", "minLength": 1 },
+            "gia_tri": { "type": "string", "minLength": 1 }
+          } },
+        { "type": "object", "additionalProperties": false, "required": ["loai", "agent", "trang_thai"],
+          "properties": {
+            "loai": { "const": "ket_qua" },
+            "agent": { "$ref": "#/$defs/slug" },
+            "trang_thai": { "enum": ["cho_duyet", "da_duyet", "da_dung", "da_do"] }
+          } },
+        { "type": "object", "additionalProperties": false, "required": ["loai", "duoi"],
+          "properties": {
+            "loai": { "const": "tep" },
+            "duoi": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[a-z0-9]{1,8}$" } }
+          } }
+      ]
+    },
+    "ban_giao": {
+      "oneOf": [
+        { "type": "object", "additionalProperties": false, "required": ["noi", "bang"],
+          "properties": { "noi": { "const": "bang" }, "bang": { "$ref": "#/$defs/slug" }, "trang_thai": { "type": "string" } } },
+        { "type": "object", "additionalProperties": false, "required": ["noi"],
+          "properties": { "noi": { "const": "trang" }, "khuon": { "$ref": "#/$defs/slug" }, "dong_bang": { "$ref": "#/$defs/slug" }, "trang_thai": { "type": "string" } } },
+        { "type": "object", "additionalProperties": false, "required": ["noi"],
+          "properties": { "noi": { "const": "tep" }, "thu_muc": { "type": "string" } } },
+        { "type": "object", "additionalProperties": false, "required": ["noi"],
+          "properties": { "noi": { "const": "ket_qua" } } }
+      ]
+    },
+    "buoc_agent": {
+      "type": "object", "additionalProperties": false, "required": ["ma", "agent", "tra"],
+      "properties": {
+        "ma": { "$ref": "#/$defs/ma" },
+        "loai": { "const": "agent" },
+        "agent": { "$ref": "#/$defs/slug" },
+        "ten": { "type": "string", "maxLength": 60 },
+        "sau": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/ma" } },
+        "cho": { "enum": ["tat_ca", "tung_cai"] },
+        "lap_theo": { "$ref": "#/$defs/bieu_thuc" },
+        "nhan": { "type": "object", "propertyNames": { "$ref": "#/$defs/truong" }, "additionalProperties": { "$ref": "#/$defs/gia_tri_nhan" } },
+        "tra": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/truong" } },
+        "ban_giao": { "$ref": "#/$defs/ban_giao" },
+        "gui_ra_ngoai": { "type": "boolean", "default": false },
+        "cho_truoc": {
+          "type": "object", "additionalProperties": false, "required": ["phut"],
+          "properties": { "phut": { "type": "integer", "minimum": 1, "maximum": 10080 } }
+        },
+        "khi_loi": { "enum": ["dung", "bo_qua"], "default": "dung" }
+      }
+    },
+    "buoc_duyet": {
+      "type": "object", "additionalProperties": false, "required": ["ma", "loai", "hoi"],
+      "properties": {
+        "ma": { "$ref": "#/$defs/ma" },
+        "loai": { "const": "duyet" },
+        "ten": { "type": "string", "maxLength": 60 },
+        "sau": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/ma" } },
+        "hoi": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "chon_tu": { "$ref": "#/$defs/bieu_thuc" },
+        "toi_da": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "het_han": { "type": "string", "pattern": "^[1-9][0-9]{0,3}[mh]$", "default": "24h" },
+        "khi_het_han": { "enum": ["chon_diem_cao_nhat", "dung"], "default": "chon_diem_cao_nhat" }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-viet-theo-giong",
+  "version": "1.0.716235",
+  "description": "Đưa hai ba bài cũ, ra bài mới nghe như mình viết; lần đầu còn nhận một Thẻ giọng để dùng lại các lần sau.",
+  "author": {
+    "name": "Aiva"
+  }
+}

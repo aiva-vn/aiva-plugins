@@ -1,0 +1,17 @@
+{
+  "name": "aiva-hr-tra-loi-ung-vien",
+  "displayName": "Trả lời ứng viên theo mẫu",
+  "version": "1.0.756380",
+  "description": "Soạn thư mời, hẹn, từ chối hoặc yêu cầu bổ sung đúng trạng thái và kiểm đủ ô theo mẫu trước khi gửi.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/candidate-reply-from-template",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

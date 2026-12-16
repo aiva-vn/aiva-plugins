@@ -1,0 +1,17 @@
+{
+  "name": "aiva-sme-tom-tat-cuoc-hop",
+  "displayName": "Tóm tắt cuộc họp và biên bản",
+  "version": "1.0.847899",
+  "description": "Tóm tắt ghi chép hoặc transcript cuộc họp thành quyết định, việc cần làm, người phụ trách, thời hạn và điểm còn chờ chốt.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/meeting-summary",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

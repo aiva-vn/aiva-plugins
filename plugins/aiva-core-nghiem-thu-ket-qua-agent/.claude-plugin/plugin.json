@@ -1,0 +1,17 @@
+{
+  "name": "aiva-core-nghiem-thu-ket-qua-agent",
+  "displayName": "Nghiệm thu kết quả",
+  "version": "1.0.766611",
+  "description": "Nghiệm thu kết quả: đưa vào một kết quả (bài viết, báo cáo, báo giá, bảng tính, lịch, kế hoạch, kết quả của Agent khác) cùng đề bài gốc, nhận phiếu nghiệm thu chấm từng tiêu chí có bằng chứng và phán",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/core-nghiem-thu-ket-qua-agent",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

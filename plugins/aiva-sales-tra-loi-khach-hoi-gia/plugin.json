@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-sales-tra-loi-khach-hoi-gia",
+  "version": "1.0.666116",
+  "description": "Soạn tin nhắn hỏi giá đúng nguồn, nêu điều kiện và một bước tiếp theo mà không hứa ưu đãi chưa duyệt.",
+  "author": {
+    "name": "Aiva"
+  }
+}

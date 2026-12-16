@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-video-cover",
+  "version": "1.0.480008",
+  "description": "Tiêu đề, caption từng kênh và 3 ảnh bìa dọc 1080×1920 đặt chữ bằng mã, đúng dấu tiếng Việt.",
+  "author": {
+    "name": "Aiva"
+  }
+}

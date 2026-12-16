@@ -1,0 +1,17 @@
+{
+  "name": "aiva-sales-kich-ban-goi-khach-moi",
+  "displayName": "Kịch bản gọi khách mới",
+  "version": "1.0.328575",
+  "description": "Soạn kịch bản gọi khách tiềm năng có quyền liên hệ, câu hỏi nhu cầu và ba nhánh xử lý; chặn gọi khi nguồn không hợp lệ.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/new-lead-call-script",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

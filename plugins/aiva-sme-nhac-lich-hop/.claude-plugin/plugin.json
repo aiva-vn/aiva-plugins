@@ -1,0 +1,17 @@
+{
+  "name": "aiva-sme-nhac-lich-hop",
+  "displayName": "Nhắc lịch họp",
+  "version": "1.0.727421",
+  "description": "Chuẩn bị lịch nhắc họp, tin nhắc trước cuộc họp và checklist tham dự; chỉ xác nhận đã đặt nhắc khi có công cụ và kết quả thật.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/meeting-reminders",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

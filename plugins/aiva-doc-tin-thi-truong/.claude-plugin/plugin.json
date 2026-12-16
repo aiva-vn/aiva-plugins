@@ -1,0 +1,17 @@
+{
+  "name": "aiva-doc-tin-thi-truong",
+  "displayName": "Đọc tin thị trường mỗi sáng",
+  "version": "1.0.642249",
+  "description": "Mỗi sáng 07:45 tối đa 5 tin thật đáng chú ý theo chủ đề, link nguồn hoặc yêu cầu của bạn: chuyện gì, vì sao cần biết, nên làm gì, kèm MỘT việc đáng chú ý nhất và gợi ý content; không lặp tin cũ.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/market-news-reader",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

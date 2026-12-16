@@ -1,0 +1,17 @@
+{
+  "name": "aiva-sales-nhac-cong-no",
+  "displayName": "Nhắc công nợ lịch sự",
+  "version": "1.0.804043",
+  "description": "Đối chiếu khoản còn phải thu và soạn lời nhắc thanh toán lịch sự; chặn nhắc nếu nguồn thu mâu thuẫn.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/payment-reminder",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

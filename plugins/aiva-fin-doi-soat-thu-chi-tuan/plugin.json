@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-fin-doi-soat-thu-chi-tuan",
+  "version": "1.0.278238",
+  "description": "Lập bảng thu, chi, số dư đầu/cuối và chênh lệch từng quỹ có chứng từ; báo thiếu và dừng khi chưa khớp.",
+  "author": {
+    "name": "Aiva"
+  }
+}

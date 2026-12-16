@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aiva.vn/schema/aiva.staff.v1.json",
+  "title": "aiva.staff.v1 · bản khai trọn một Nhân sự (ADR-051)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "key", "ho_so", "agents", "quy_trinh", "bang", "ket_qua", "cho"],
+  "properties": {
+    "schema": { "const": "aiva.staff.v1" },
+    "key": { "type": "string", "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$", "maxLength": 40 },
+    "ho_so": {
+      "type": "object", "additionalProperties": false, "required": ["ten", "vai", "xung_ho"],
+      "properties": {
+        "ten": { "type": "string", "minLength": 1, "maxLength": 30 },
+        "vai": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "cau_nghe": { "type": "string", "maxLength": 120 },
+        "anh": { "type": "string", "pattern": "^a[0-9]{2}-(blue|green|amber|purple)$" },
+        "xung_ho": {
+          "type": "object", "additionalProperties": false, "required": ["goi_chu", "tu_xung"],
+          "properties": {
+            "goi_chu": { "type": "string", "minLength": 1, "maxLength": 20 },
+            "tu_xung": { "type": "string", "minLength": 1, "maxLength": 20 }
+          }
+        },
+        "giong": { "enum": ["short", "warm", "formal"] },
+        "nut": { "enum": ["keo", "chot", "nang", "giu", "lan", "do", "coordinator", "chung"] }
+      }
+    },
+    "agents": {
+      "type": "array", "minItems": 2, "maxItems": 20,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["slug", "ma", "ten"],
+        "properties": {
+          "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64 },
+          "ma": { "type": "string", "minLength": 1, "maxLength": 4 },
+          "ten": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "dieu_phoi": { "const": true },
+          "chang": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "ghe_trong": { "type": "boolean" }
+        }
+      }
+    },
+    "quy_trinh": {
+      "type": "array", "maxItems": 12,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["slug"],
+        "properties": {
+          "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64 },
+          "ten": { "type": "string", "maxLength": 60 },
+          "bat_khi_cai": { "type": "boolean", "default": false }
+        }
+      }
+    },
+    "bang": {
+      "type": "array", "maxItems": 4,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["khoa", "mau"],
+        "properties": {
+          "khoa": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "mau": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "cot_them": { "type": "array", "maxItems": 12, "items": { "type": "string", "pattern": "^[a-z0-9_]+$" } },
+          "cot_trang_thai": { "type": "array", "maxItems": 10, "items": { "type": "string", "minLength": 1, "maxLength": 30 } }
+        }
+      }
+    },
+    "lich": {
+      "type": "array", "maxItems": 20,
+      "items": {
+        "type": "object", "required": ["schema", "agent"],
+        "properties": {
+          "schema": { "const": "aiva.schedule.v1" },
+          "agent": { "type": "string" },
+          "cron": { "type": "string" },
+          "tz": { "type": "string" },
+          "bat_khi_cai": { "type": "boolean", "default": false }
+        }
+      }
+    },
+    "ket_qua": {
+      "type": "object", "additionalProperties": false, "required": ["kieu_xem"],
+      "properties": {
+        "kieu_xem": { "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": { "enum": ["theo_agent", "moi_nhat", "can_chu", "theo_viec", "ban_bien_tap"] } },
+        "khuon_khai": { "type": "string" }
+      }
+    },
+    "first_day": {
+      "type": "object", "additionalProperties": false, "required": ["task", "max_minutes"],
+      "properties": {
+        "inputs": { "type": "array", "maxItems": 3, "items": { "type": "string" } },
+        "task": { "type": "string" },
+        "max_minutes": { "type": "integer", "minimum": 1, "maximum": 10 }
+      }
+    },
+    "cho": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "gia_thang": { "type": "integer", "minimum": 0 },
+        "gia_tron_doi": { "type": "integer", "minimum": 0 },
+        "included_in": { "type": "array", "items": { "enum": ["free", "pro", "growth", "team"] } },
+        "bo": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }
+      }
+    }
+  }
+}
