@@ -177,6 +177,7 @@ CAU_LOI_KHAI = {
     "update_form": ("outputs", "form"),
     "save_site": ("outputs", "site"),
     "update_site": ("outputs", "site"),
+    "save_tool": ("outputs", "tool"),
     "register_schedule": ("schedule", None),
     "update_schedule": ("schedule", None),
     "read_gmail": ("requires", "gmail"),
@@ -193,7 +194,7 @@ CAU_LOI_USE = {
 MAU_TEN_CONG_CU = re.compile(r"\b([a-z][a-z_]{3,})\b", A)
 
 # ───────────── L23 · khuôn đầu ra (output-templates/contract.ts) ─────────────
-OUTPUT_KINDS = ("page", "sheet", "app", "site", "form", "team", "file")
+OUTPUT_KINDS = ("page", "sheet", "app", "site", "form", "team", "file", "tool")
 CORE_TEMPLATES = ("page.report", "page.analysis", "page.plan", "page.content", "page.brief", "sheet.table", "app.html", "site.landing")
 KINDS_NEED_TEMPLATE = ("page", "sheet", "app", "site")
 # SP-146 S5a (#3370): thêm Google Docs · Sheets · Slides, cùng thứ tự contract.ts (test_kiem_bac.py 3g).
