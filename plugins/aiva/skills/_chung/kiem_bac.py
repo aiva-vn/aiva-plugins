@@ -200,8 +200,9 @@ KINDS_NEED_TEMPLATE = ("page", "sheet", "app", "site")
 # SP-146 S5a (#3370): thêm Google Docs · Sheets · Slides, cùng thứ tự contract.ts (test_kiem_bac.py 3g).
 OUTPUT_FILE_TYPES = ("docx", "pdf", "png", "jpg", "xlsx", "csv", "md", "html", "pptx", "mp4", "m4a", "srt", "gdoc", "gsheet", "gslides")
 MAU_MAC_DINH_RE = re.compile(r"^([A-Za-z0-9_-]+/){0,3}[A-Za-z0-9_-]+\.(md|docx)$")
+LOAI_MAU_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*\Z")
 KHUON_KET_QUA = ("ban-tu-van", "ban-do-khach-hang", "goi-noi-dung", "kich-ban-video", "ban-dung-landing", "ban-tin-thi-truong")
-OUTPUT_KHOA = ("kind", "template", "files", "khuon", "khuon_khai", "mau_mac_dinh")
+OUTPUT_KHOA = ("kind", "template", "files", "khuon", "khuon_khai", "mau_mac_dinh", "loai_mau")
 
 # khuon-khai.ts
 KIEU_MUC = ("doan", "danh_sach", "o_tich", "bang", "truong")
@@ -587,6 +588,8 @@ def check_output_decl(out) -> str | None:
         return "khuon: sai"
     if "mau_mac_dinh" in out and (not isinstance(out["mau_mac_dinh"], str) or not MAU_MAC_DINH_RE.match(out["mau_mac_dinh"])):
         return "mau_mac_dinh phải là đường dẫn .md/.docx tương đối trong gói"
+    if "loai_mau" in out and (not isinstance(out["loai_mau"], str) or len(out["loai_mau"]) > 40 or not LOAI_MAU_RE.match(out["loai_mau"])):
+        return "loai_mau phải là khoá loại giấy tờ dạng chữ thường-gạch-ngang, tối đa 40 ký tự"
     template = out.get("template")
     if kind in KINDS_NEED_TEMPLATE and not template:
         return f"template: kind {kind} cần template"
