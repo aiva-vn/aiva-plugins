@@ -3,7 +3,7 @@ name: xuong-nhan-su-ai
 description: "Xưởng Nhân sự AI, một gói ba lệnh. Tuyển đội: khảo sát 5 câu, chấm và chọn việc, thiết kế 3–5 Nhân sự AI có tên, đội vào Đội ngũ với các Agent ở dạng Chờ tuyển. Tuyển 1 Nhân sự full: từ một vai, tạo một Nhân sự AI có 3–8 Agent sắc + 1 Agent ★, mọi Agent có DoD, bộ test T01–T06 và đã qua tester độc lập, rồi cài vào Aiva và chạy việc đầu. Tạo 1 Agent: phỏng vấn sâu một việc lặp, viết câu lệnh, tự chạy và tự chấm T01–T06, đóng gói và đưa Agent về Aiva ở Thử việc. Dùng khi nói «tuyển đội», «tuyển 1 nhân sự full», «tạo 1 agent», «xưởng nhân sự»."
 metadata:
   aiva:
-    version: "3.0.3"
+    version: "3.0.4"
     core:
       schema: aiva.core.v2
       uses_when: "Lập đội AI, một nhân sự full, hoặc một Agent"

@@ -3,7 +3,7 @@ name: aiva-dong-bo
 description: "Đưa cả thư mục hoặc tệp zip skill/Agent của người dùng (plugin Claude, gói ChatGPT, thư mục SKILL.md) lên Kho Aiva trong một câu: tự đọc, nhận dạng, bỏ rác, gửi đủ tệp kèm, hỏi một lần, nhập, gợi ý giao cho nhân sự. Dùng khi người dùng nói «đưa thư mục này lên Aiva», «đồng bộ skill lên Kho», «/aiva-sync», hoặc kéo zip skill vào chat."
 metadata:
   aiva:
-    version: "1.0.3"
+    version: "1.0.4"
     core:
       schema: aiva.core.v2
       uses_when: "Đưa thư mục hoặc zip skill lên Kho Aiva"
@@ -89,7 +89,7 @@ Mỗi kỹ năng gọi `import_skill` riêng:
 | `VERSION_NOT_NEWER`, nội dung giống bản trong Kho | Ghi «đã có, bỏ qua» |
 | `VERSION_NOT_NEWER`, nội dung đã đổi | Hỏi «<tên> đã sửa nhưng chưa tăng bản. Tăng lên <x.y.z+1> nhé?». Đồng ý → sửa `metadata.aiva.version` trong nội dung gửi (không sửa tệp trên máy), gửi lại với `request_id` mới |
 | `needs_owner` (gói đội) | Hỏi người dùng chọn nhân sự chủ (`list_staff`), rồi gửi lại theo hướng dẫn trong kết quả |
-| `PLAN_LIMIT` (hết chỗ trong gói) | Dừng gửi kỹ năng mới. Báo «Còn <k> kỹ năng chờ nâng gói: aiva.vn/settings/plan». Bản mới của kỹ năng đã có thì vẫn gửi tiếp |
+| `PLAN_LIMIT` (hết chỗ trong gói) | Dừng gửi kỹ năng mới. Báo «Còn <k> kỹ năng chưa đưa lên vì hết chỗ trong gói của không gian». Bản mới của kỹ năng đã có thì vẫn gửi tiếp |
 | `BASE_VERSION_NOT_FOUND` (gói delta) | Báo «Kho chưa có bản gốc <x>». Hỏi có gửi bản đầy đủ không |
 | `TOO_LARGE` hoặc `IMPORT_SKILL_MAX_*` | Kiểm lại cách chia lượt (§4). Tệp đơn quá 5 MB thì bỏ tệp đó, báo người dùng |
 | `INCOMPLETE_UPLOAD` | Gửi lại đúng lượt Aiva báo thiếu, cùng `upload_id` |
@@ -99,7 +99,7 @@ Mỗi kỹ năng gọi `import_skill` riêng:
 In tiến độ một dòng mỗi kỹ năng (vd «3/12 · bao-gia-nhanh 1.2.0 · 4 tệp ✓»).
 
 ## 5 · Báo kết quả và gợi ý giao việc
-1. **Báo:** «Đã đưa n kỹ năng lên Kho (riêng không gian, chưa lên Chợ)». Mỗi kỹ năng một dòng gồm tên, bản, số tệp, link. Kèm các dòng «bỏ qua», «chờ nâng gói», «lỗi».
+1. **Báo:** «Đã đưa n kỹ năng lên Kho (riêng không gian, chưa lên Chợ)». Mỗi kỹ năng một dòng gồm tên, bản, số tệp, link. Kèm các dòng «bỏ qua», «hết chỗ trong gói», «lỗi».
 2. **Gợi ý:** gọi `list_staff`, so mô tả từng kỹ năng với vai và Agent đang giữ của từng nhân sự. Mỗi kỹ năng gợi ý tối đa một người, chỉ gợi ý khi khớp rõ, kèm lý do ngắn. Hỏi «Giao theo gợi ý?».
 3. **Giao:** người dùng đồng ý thì gọi `install_package(package = slug, staff_id)` cho từng cặp. Không gian chưa có nhân sự thì gợi ý «Tạo đội bằng Xưởng Nhân sự AI?».
 4. **Kết:** «Dùng ngay: @<tên Agent> <việc>».

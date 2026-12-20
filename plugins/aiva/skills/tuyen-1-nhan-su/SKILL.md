@@ -3,7 +3,7 @@ name: tuyen-1-nhan-su
 description: "Dùng khi muốn tuyển THÊM MỘT nhân sự AI làm vài việc lặp lại (không phải cả đội). Hỏi 2 câu, ra 1 Nhân sự có tên và 2–4 Agent (dùng gói có sẵn trong Kho/Chợ trước, thiếu mới viết mới), rồi giao luôn việc đầu tiên để thấy kết quả ngay."
 metadata:
   aiva:
-    version: "1.0.1"
+    version: "1.0.2"
     core:
       schema: aiva.core.v2
       uses_when: "Tuyển nhân sự"
@@ -41,7 +41,7 @@ Hỏi: «Làm xong thì ra cái gì, gửi cho ai, để ở đâu? Có mẫu s�
 
 ## Bước 3 · Thẻ đề xuất (người dùng gõ Y)
 1. Mỗi việc lặp lại → **một Agent**, tên kiểu «làm gì ra cái gì» đọc 3 giây là hiểu (vd «Bút Báo Giá», «Sổ Công Nợ»). Việc có hai khâu rõ (soạn + kiểm) thì tách hai Agent. Tối đa 4 Agent.
-2. **Gói có sẵn trước:** với mỗi Agent gọi `search_skills` theo việc. Có gói khớp rõ (miễn phí hoặc đã cài) → Agent đó dùng `package` = mã gói. Gói mất phí → nêu giá, chỉ dùng khi người dùng đồng ý (cài bằng `install_package`). Không có → tự viết `skill_md`: mở đầu «# Tên Agent», ghi đầu vào, các bước, đầu ra đúng tiêu chí ở Bước 2, khi nào hỏi lại người dùng. Không để ngoặc vuông chưa điền.
+2. **Gói có sẵn trước:** với mỗi Agent gọi `search_skills` theo việc. Có gói khớp rõ (miễn phí hoặc đã cài) → Agent đó dùng `package` = mã gói. Gói chưa có trong không gian → không dùng, tự viết như dưới. Không có → tự viết `skill_md`: mở đầu «# Tên Agent», ghi đầu vào, các bước, đầu ra đúng tiêu chí ở Bước 2, khi nào hỏi lại người dùng. Không để ngoặc vuông chưa điền.
 3. Trình bày MỘT bảng để duyệt:
    - Nhân sự: tên gợi ý (tên người Việt ngắn, không trùng người đã có) · chức danh · phòng (phòng đã có trong Đội ngũ nếu hợp).
    - Agent: mã · tên · dùng gói «…» hay viết mới · ra cái gì.
@@ -56,7 +56,7 @@ Nối Aiva (có `create_team`): gọi đúng 1 lần:
 - `plan.first_task`: `{title, brief, agent_code}` của việc đầu tiên.
 Sau khi có kết quả:
 - Báo 1 dòng: tên nhân sự · số Agent · link `path` (ghép địa chỉ Aiva, vd https://aiva.vn/team/…).
-- `skipped_agents` có dòng → nói Agent nào chưa gắn và vì sao (`package_paid`: gói mất phí chưa mua; `package_not_found`: không thấy gói; `installs_limit`: hết chỗ cài).
+- `skipped_agents` có dòng → nói Agent nào chưa gắn và vì sao (`package_paid`: gói chưa có trong không gian; `package_not_found`: không thấy gói; `installs_limit`: hết chỗ cài).
 - `limited = true` → đọc nguyên văn `upgrade_hint.message`.
 - `first_task.created = true` → gọi `begin_work` với `task_id` đó và **làm luôn việc đầu tiên** theo `package.instructions`, rồi `finish_work` như mọi việc. Đưa người dùng kết quả + link `first_task.path`.
 - `first_task.created = false` → nói 1 câu lý do (`plan_limit`: nhân sự đang chờ kích hoạt; `no_agent`: chưa có Agent dùng được) và cách gỡ.
@@ -66,5 +66,5 @@ Không nối Aiva: đưa hồ sơ nhân sự + câu lệnh từng Agent dạng k
 ## Không được
 - Không tuyển cả đội ở đây. Không tạo quá 1 nhân sự một lần.
 - Không nói «đã tuyển», «đã giao việc» khi công cụ chưa trả thành công.
-- Không tự mua gói mất phí.
+- Chỉ dùng gói miễn phí hoặc gói đã có trong không gian.
 - Không gửi email, tin nhắn ra ngoài thay người dùng; kết quả cần gửi đi thì để «chờ duyệt».

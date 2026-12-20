@@ -3,7 +3,7 @@ name: aiva-dong-goi-plugin
 description: "Dùng khi muốn TẠO MỘT AGENT MỚI: từ một quy trình, câu lệnh, kiến thức, kỹ năng đã ghi (record), hoặc từ địa chỉ một MCP server (https://…/mcp). Agent vào Kho riêng, gắn cho nhân sự (có sẵn hoặc tuyển mới) và giao luôn việc đầu tiên; xuất được bản tải lên ChatGPT/Claude."
 metadata:
   aiva:
-    version: "1.1.0"
+    version: "1.1.1"
     output:
       kind: page
       template: page.report
@@ -14,7 +14,7 @@ metadata:
 
 ## Ba đường vào (hỏi 1 câu nếu chưa rõ)
 - **A · Từ chất liệu:** quy trình, câu lệnh, kiến thức, kỹ năng đã ghi → làm theo «Các bước» bên dưới, rồi đưa Agent vào Kho bằng `import_skill` (gửi trọn SKILL.md + references).
-- **B · Từ địa chỉ MCP server** (người dùng dán `https://…`, nói «nối công cụ…», «tạo Agent từ MCP»): hỏi tên Agent nếu chưa có → gọi `create_agent_from_mcp` {request_id, name, url}. Đọc nguyên văn `message_vi`. `auth = oauth` thì đưa `connect.claude` / `connect.chatgpt` để người dùng nối đăng nhập ở trạm. **Không xin, không nhận khoá API, mật khẩu, token** — máy chủ cần khoá dạng header thì nói chưa hỗ trợ (để sau). Bỏ qua «Các bước» A.
+- **B · Từ địa chỉ MCP server** (người dùng dán `https://…`, nói «nối công cụ…», «tạo Agent từ MCP»): việc này làm trong chat Trợ lý Aiva trên aiva.vn (dán địa chỉ vào chat ở đó). Kết nối Claude/ChatGPT không nhận địa chỉ máy chủ. **Không xin, không nhận khoá API, mật khẩu, token.** Bỏ qua «Các bước» A.
 - **C · Không nối Aiva:** làm như A, xuất tệp để người dùng tự tải lên.
 
 ## Kết thúc bắt buộc · gắn nhân sự + việc đầu tiên (A và B, khi nối Aiva)
