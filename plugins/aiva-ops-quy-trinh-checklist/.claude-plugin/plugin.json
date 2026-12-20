@@ -1,0 +1,17 @@
+{
+  "name": "aiva-ops-quy-trinh-checklist",
+  "displayName": "Viết quy trình và bảng kiểm",
+  "version": "1.0.876499",
+  "description": "Từ cách đang làm, kể miệng cũng được, ra quy trình một trang có người làm, dấu hiệu xong từng bước và bảng kiểm dán tại chỗ; bước nào suy ra thêm đều ghi «đề xuất».",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/ops-quy-trinh-checklist",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

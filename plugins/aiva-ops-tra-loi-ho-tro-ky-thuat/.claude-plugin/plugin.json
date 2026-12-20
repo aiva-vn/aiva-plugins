@@ -1,0 +1,17 @@
+{
+  "name": "aiva-ops-tra-loi-ho-tro-ky-thuat",
+  "displayName": "Trả lời yêu cầu hỗ trợ kỹ thuật",
+  "version": "1.0.478045",
+  "description": "Soạn tin trả lời khách theo đúng tài liệu hướng dẫn của công ty; lỗi tài liệu không có thì lập phiếu chuyển kỹ sư, không đoán cách sửa.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/ops-tra-loi-ho-tro-ky-thuat",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

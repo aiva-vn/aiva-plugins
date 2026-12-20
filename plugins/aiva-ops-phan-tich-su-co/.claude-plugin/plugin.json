@@ -1,0 +1,17 @@
+{
+  "name": "aiva-ops-phan-tich-su-co",
+  "displayName": "Phân tích lỗi, sự cố",
+  "version": "1.0.359686",
+  "description": "Từ mô tả và số liệu, ra biên bản sự cố, giả thuyết gốc có bằng chứng hai chiều và việc chặn lặp lại có cách kiểm; chưa thử thì không kết luận.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/ops-phan-tich-su-co",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

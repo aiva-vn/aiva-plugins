@@ -407,6 +407,30 @@
       "category": "van-hanh"
     },
     {
+      "name": "aiva-ops-phan-tich-su-co",
+      "source": "./plugins/aiva-ops-phan-tich-su-co",
+      "version": "1.0.359686",
+      "description": "Từ mô tả và số liệu, ra biên bản sự cố, giả thuyết gốc có bằng chứng hai chiều và việc chặn lặp lại có cách kiểm; chưa thử thì không kết luận.",
+      "homepage": "https://aiva.vn/market/skills/ops-phan-tich-su-co",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-ops-quy-trinh-checklist",
+      "source": "./plugins/aiva-ops-quy-trinh-checklist",
+      "version": "1.0.876499",
+      "description": "Từ cách đang làm, kể miệng cũng được, ra quy trình một trang có người làm, dấu hiệu xong từng bước và bảng kiểm dán tại chỗ; bước nào suy ra thêm đều ghi «đề xuất».",
+      "homepage": "https://aiva.vn/market/skills/ops-quy-trinh-checklist",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-ops-tra-loi-ho-tro-ky-thuat",
+      "source": "./plugins/aiva-ops-tra-loi-ho-tro-ky-thuat",
+      "version": "1.0.478045",
+      "description": "Soạn tin trả lời khách theo đúng tài liệu hướng dẫn của công ty; lỗi tài liệu không có thì lập phiếu chuyển kỹ sư, không đoán cách sửa.",
+      "homepage": "https://aiva.vn/market/skills/ops-tra-loi-ho-tro-ky-thuat",
+      "category": "khac"
+    },
+    {
       "name": "aiva-ops-xep-ca-tuan",
       "source": "./plugins/aiva-ops-xep-ca-tuan",
       "version": "1.0.808855",
