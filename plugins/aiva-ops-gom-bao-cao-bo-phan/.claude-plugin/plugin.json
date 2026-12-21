@@ -1,0 +1,17 @@
+{
+  "name": "aiva-ops-gom-bao-cao-bo-phan",
+  "displayName": "Gom báo cáo các bộ phận",
+  "version": "1.0.257359",
+  "description": "Từ các báo cáo đã nộp, ra một bản: ai chưa nộp, phần trăm so mục tiêu, số lệch nhau giữa hai bộ phận và ba việc cần quyết; không điền số thay người chưa nộp.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/ops-gom-bao-cao-bo-phan",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

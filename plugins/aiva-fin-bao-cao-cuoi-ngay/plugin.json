@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-fin-bao-cao-cuoi-ngay",
+  "version": "1.0.651187",
+  "description": "Từ phiếu thu chi và bán hàng trong ngày, ra thu, chi, tồn từng quỹ có phép cộng, hàng bán và khoản lệch cần kiểm; không có tồn đầu thì không tính tồn cuối.",
+  "author": {
+    "name": "Aiva"
+  }
+}

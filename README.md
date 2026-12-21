@@ -9,7 +9,7 @@
 
 Chưa biết chọn Agent nào? Hỏi: «Aiva ơi, tôi cần <việc>. Nên dùng Agent nào?»
 
-## Chọn Agent theo việc (94 Agent)
+## Chọn Agent theo việc (101 Agent)
 
 ### Bán hàng
 
@@ -146,7 +146,14 @@ Chưa biết chọn Agent nào? Hỏi: «Aiva ơi, tôi cần <việc>. Nên dù
 
 | Giúp bạn việc gì | Agent | Gọi |
 |---|---|---|
+| Từ bài viết hoặc ý bài, ra ba đề bài ảnh khác hướng nhau: câu lệnh vẽ chép dùng ngay, chữ trên ảnh, cỡ theo kênh, chỗ đặt logo; không tự thêm giá, ưu đãi, lời khen, chưa vẽ được thì nói rõ là chưa… | [Ảnh và banner cho bài đăng](https://aiva.vn/market/skills/mkt-anh-banner-bai-dang) | `@Ảnh và banner cho bài đăng` |
+| Từ phiếu thu chi và bán hàng trong ngày, ra thu, chi, tồn từng quỹ có phép cộng, hàng bán và khoản lệch cần kiểm; không có tồn đầu thì không tính tồn cuối. | [Báo cáo cuối ngày](https://aiva.vn/market/skills/fin-bao-cao-cuoi-ngay) | `@Báo cáo cuối ngày` |
+| Từ đề, đáp án, bài làm và thang điểm, ra điểm đề xuất từng câu kèm lý do, lỗi hay gặp của lớp và nhận xét từng em; tên học sinh thay bằng mã, giáo viên duyệt điểm cuối. | [Chấm bài và nhận xét học sinh](https://aiva.vn/market/skills/daotao-cham-bai-nhan-xet) | `@Chấm bài và nhận xét học sinh` |
+| Từ định mức và giá đầu vào, ra giá thành từng dòng có hao hụt, hai phương án giá ghi rõ cách tính lợi nhuận và bảng chuyển sang báo giá; chỗ chưa chắc thì đánh dấu để đo lại, không tự điền. | [Giá thành và dự toán theo định mức](https://aiva.vn/market/skills/fin-gia-thanh-du-toan) | `@Giá thành và dự toán theo định mức` |
+| Từ các báo cáo đã nộp, ra một bản: ai chưa nộp, phần trăm so mục tiêu, số lệch nhau giữa hai bộ phận và ba việc cần quyết; không điền số thay người chưa nộp. | [Gom báo cáo các bộ phận](https://aiva.vn/market/skills/ops-gom-bao-cao-bo-phan) | `@Gom báo cáo các bộ phận` |
+| Từ tin Zalo và ảnh phiếu, ra phiếu xác nhận gửi khách, phiếu xuất kho và bảng nhập phần mềm; khách sửa đơn thì theo tin sau, chữ không rõ thì hỏi lại, không đoán. | [Lên đơn hàng từ tin nhắn và ảnh phiếu](https://aiva.vn/market/skills/ops-don-hang-tu-tin-nhan) | `@Lên đơn hàng từ tin nhắn và ảnh phiếu` |
 | Từ mô tả và số liệu, ra biên bản sự cố, giả thuyết gốc có bằng chứng hai chiều và việc chặn lặp lại có cách kiểm; chưa thử thì không kết luận. | [Phân tích lỗi, sự cố](https://aiva.vn/market/skills/ops-phan-tich-su-co) | `@Phân tích lỗi, sự cố` |
+| Từ bảng giá, chính sách và câu khách hay hỏi, ra sổ tay trả lời có căn cứ từng câu, câu không được hứa, khi nào chuyển người và năm tình huống luyện; câu chưa có căn cứ thì gom lại để chủ quyết. | [Sổ tay trả lời khách cho cả đội](https://aiva.vn/market/skills/sales-so-tay-tra-loi) | `@Sổ tay trả lời khách cho cả đội` |
 | Soạn tin trả lời khách theo đúng tài liệu hướng dẫn của công ty; lỗi tài liệu không có thì lập phiếu chuyển kỹ sư, không đoán cách sửa. | [Trả lời yêu cầu hỗ trợ kỹ thuật](https://aiva.vn/market/skills/ops-tra-loi-ho-tro-ky-thuat) | `@Trả lời yêu cầu hỗ trợ kỹ thuật` |
 | Từ cách đang làm, kể miệng cũng được, ra quy trình một trang có người làm, dấu hiệu xong từng bước và bảng kiểm dán tại chỗ; bước nào suy ra thêm đều ghi «đề xuất». | [Viết quy trình và bảng kiểm](https://aiva.vn/market/skills/ops-quy-trinh-checklist) | `@Viết quy trình và bảng kiểm` |
 <!-- cho-aiva:het -->

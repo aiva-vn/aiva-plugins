@@ -1,0 +1,17 @@
+{
+  "name": "aiva-sales-so-tay-tra-loi",
+  "displayName": "Sổ tay trả lời khách cho cả đội",
+  "version": "1.0.99350",
+  "description": "Từ bảng giá, chính sách và câu khách hay hỏi, ra sổ tay trả lời có căn cứ từng câu, câu không được hứa, khi nào chuyển người và năm tình huống luyện; câu chưa có căn cứ thì gom lại để chủ quyết.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/sales-so-tay-tra-loi",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

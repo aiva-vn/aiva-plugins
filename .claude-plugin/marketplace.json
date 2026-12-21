@@ -105,6 +105,15 @@
       "category": "van-hanh"
     },
     {
+      "name": "aiva-daotao-cham-bai-nhan-xet",
+      "displayName": "Chấm bài và nhận xét học sinh",
+      "source": "./plugins/aiva-daotao-cham-bai-nhan-xet",
+      "version": "1.0.738588",
+      "description": "Từ đề, đáp án, bài làm và thang điểm, ra điểm đề xuất từng câu kèm lý do, lỗi hay gặp của lớp và nhận xét từng em; tên học sinh thay bằng mã, giáo viên duyệt điểm cuối.",
+      "homepage": "https://aiva.vn/market/skills/daotao-cham-bai-nhan-xet",
+      "category": "khac"
+    },
+    {
       "name": "aiva-daotao-soan-de-kiem-tra",
       "displayName": "Soạn đề kiểm tra theo trình độ",
       "source": "./plugins/aiva-daotao-soan-de-kiem-tra",
@@ -150,6 +159,15 @@
       "category": "van-hanh"
     },
     {
+      "name": "aiva-fin-bao-cao-cuoi-ngay",
+      "displayName": "Báo cáo cuối ngày",
+      "source": "./plugins/aiva-fin-bao-cao-cuoi-ngay",
+      "version": "1.0.651187",
+      "description": "Từ phiếu thu chi và bán hàng trong ngày, ra thu, chi, tồn từng quỹ có phép cộng, hàng bán và khoản lệch cần kiểm; không có tồn đầu thì không tính tồn cuối.",
+      "homepage": "https://aiva.vn/market/skills/fin-bao-cao-cuoi-ngay",
+      "category": "khac"
+    },
+    {
       "name": "aiva-fin-doi-soat-thu-chi-tuan",
       "displayName": "Đối soát thu chi tuần theo quỹ",
       "source": "./plugins/aiva-fin-doi-soat-thu-chi-tuan",
@@ -166,6 +184,15 @@
       "description": "Lập bảng thu–chi và số dư tám tuần từ lịch tiền có nguồn, cảnh báo tuần âm và khoản chưa chắc chắn.",
       "homepage": "https://aiva.vn/market/skills/cash-flow-forecast-8-weeks",
       "category": "tai-chinh"
+    },
+    {
+      "name": "aiva-fin-gia-thanh-du-toan",
+      "displayName": "Giá thành và dự toán theo định mức",
+      "source": "./plugins/aiva-fin-gia-thanh-du-toan",
+      "version": "1.0.740437",
+      "description": "Từ định mức và giá đầu vào, ra giá thành từng dòng có hao hụt, hai phương án giá ghi rõ cách tính lợi nhuận và bảng chuyển sang báo giá; chỗ chưa chắc thì đánh dấu để đo lại, không tự điền.",
+      "homepage": "https://aiva.vn/market/skills/fin-gia-thanh-du-toan",
+      "category": "khac"
     },
     {
       "name": "aiva-fin-tinh-gia-ban",
@@ -265,6 +292,15 @@
       "description": "Viết mô tả tuyển dụng rõ đầu ra và điều kiện; nếu dùng để chấm CV, đề xuất rubric có căn cứ, chỉ áp trọng số/ngưỡng sau HR duyệt.",
       "homepage": "https://aiva.vn/market/skills/write-job-description",
       "category": "nhan-su"
+    },
+    {
+      "name": "aiva-mkt-anh-banner-bai-dang",
+      "displayName": "Ảnh và banner cho bài đăng",
+      "source": "./plugins/aiva-mkt-anh-banner-bai-dang",
+      "version": "1.0.718609",
+      "description": "Từ bài viết hoặc ý bài, ra ba đề bài ảnh khác hướng nhau: câu lệnh vẽ chép dùng ngay, chữ trên ảnh, cỡ theo kênh, chỗ đặt logo; không tự thêm giá, ưu đãi, lời khen, chưa vẽ được thì nói rõ là chưa…",
+      "homepage": "https://aiva.vn/market/skills/mkt-anh-banner-bai-dang",
+      "category": "khac"
     },
     {
       "name": "aiva-mkt-bai-kien-thuc-y-te",
@@ -429,6 +465,24 @@
       "category": "van-hanh"
     },
     {
+      "name": "aiva-ops-don-hang-tu-tin-nhan",
+      "displayName": "Lên đơn hàng từ tin nhắn và ảnh phiếu",
+      "source": "./plugins/aiva-ops-don-hang-tu-tin-nhan",
+      "version": "1.0.734193",
+      "description": "Từ tin Zalo và ảnh phiếu, ra phiếu xác nhận gửi khách, phiếu xuất kho và bảng nhập phần mềm; khách sửa đơn thì theo tin sau, chữ không rõ thì hỏi lại, không đoán.",
+      "homepage": "https://aiva.vn/market/skills/ops-don-hang-tu-tin-nhan",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-ops-gom-bao-cao-bo-phan",
+      "displayName": "Gom báo cáo các bộ phận",
+      "source": "./plugins/aiva-ops-gom-bao-cao-bo-phan",
+      "version": "1.0.257359",
+      "description": "Từ các báo cáo đã nộp, ra một bản: ai chưa nộp, phần trăm so mục tiêu, số lệch nhau giữa hai bộ phận và ba việc cần quyết; không điền số thay người chưa nộp.",
+      "homepage": "https://aiva.vn/market/skills/ops-gom-bao-cao-bo-phan",
+      "category": "khac"
+    },
+    {
       "name": "aiva-ops-hop-1-1",
       "displayName": "Trao đổi riêng quản lý – nhân viên",
       "source": "./plugins/aiva-ops-hop-1-1",
@@ -571,6 +625,15 @@
       "description": "Bảng so sánh dự án cho khách từ hồ sơ so sánh cho người phụ trách. Dùng khi cần xử lý việc “Bảng so sánh dự án cho khách” và bàn giao bản nháp có căn cứ.",
       "homepage": "https://aiva.vn/market/skills/sales-so-sanh-du-an-bds",
       "category": "ban-hang"
+    },
+    {
+      "name": "aiva-sales-so-tay-tra-loi",
+      "displayName": "Sổ tay trả lời khách cho cả đội",
+      "source": "./plugins/aiva-sales-so-tay-tra-loi",
+      "version": "1.0.99350",
+      "description": "Từ bảng giá, chính sách và câu khách hay hỏi, ra sổ tay trả lời có căn cứ từng câu, câu không được hứa, khi nào chuyển người và năm tình huống luyện; câu chưa có căn cứ thì gom lại để chủ quyết.",
+      "homepage": "https://aiva.vn/market/skills/sales-so-tay-tra-loi",
+      "category": "khac"
     },
     {
       "name": "aiva-sales-tra-loi-danh-gia-quan-an",

@@ -1,0 +1,17 @@
+{
+  "name": "aiva-ops-don-hang-tu-tin-nhan",
+  "displayName": "Lên đơn hàng từ tin nhắn và ảnh phiếu",
+  "version": "1.0.734193",
+  "description": "Từ tin Zalo và ảnh phiếu, ra phiếu xác nhận gửi khách, phiếu xuất kho và bảng nhập phần mềm; khách sửa đơn thì theo tin sau, chữ không rõ thì hỏi lại, không đoán.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/ops-don-hang-tu-tin-nhan",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

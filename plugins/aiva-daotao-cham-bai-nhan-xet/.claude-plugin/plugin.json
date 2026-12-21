@@ -1,0 +1,17 @@
+{
+  "name": "aiva-daotao-cham-bai-nhan-xet",
+  "displayName": "Chấm bài và nhận xét học sinh",
+  "version": "1.0.738588",
+  "description": "Từ đề, đáp án, bài làm và thang điểm, ra điểm đề xuất từng câu kèm lý do, lỗi hay gặp của lớp và nhận xét từng em; tên học sinh thay bằng mã, giáo viên duyệt điểm cuối.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/daotao-cham-bai-nhan-xet",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

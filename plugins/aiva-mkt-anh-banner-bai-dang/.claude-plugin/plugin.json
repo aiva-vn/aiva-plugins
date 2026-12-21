@@ -1,0 +1,17 @@
+{
+  "name": "aiva-mkt-anh-banner-bai-dang",
+  "displayName": "Ảnh và banner cho bài đăng",
+  "version": "1.0.718609",
+  "description": "Từ bài viết hoặc ý bài, ra ba đề bài ảnh khác hướng nhau: câu lệnh vẽ chép dùng ngay, chữ trên ảnh, cỡ theo kênh, chỗ đặt logo; không tự thêm giá, ưu đãi, lời khen, chưa vẽ được thì nói rõ là chưa…",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/mkt-anh-banner-bai-dang",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}
