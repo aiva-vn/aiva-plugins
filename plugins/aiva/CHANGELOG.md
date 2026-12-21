@@ -6,6 +6,12 @@ Luật đánh số (ADR-025 §3, V1):
 - Bỏ hoặc đổi nghĩa lệnh, công cụ → tăng bản chính. Cầu vẫn nhận bản cũ ít nhất 90 ngày.
 - `version` trong `.claude-plugin/plugin.json` và `plugin.json` luôn cùng số với `PLUGIN_AIVA.latest` (`src/transports/phong-bi-nhap.ts`).
 
+## 1.1.2 · 21/12/2026 (CHỢ-3 · C-190)
+- Gói tải về nay đúng như nguồn sau CHỢ-1 (#3666): Agent chỉ dặn gọi những công cụ Cầu đang có, và chữ trong Agent theo đúng luật hai chợ.
+- Bản Agent trong gói: `aiva-core` 1.0.10, `xuong-nhan-su-ai` 3.0.4, `tuyen-nhan-su-full` 0.4.4, `tuyen-1-nhan-su` 1.0.2, `aiva-dong-goi-plugin` 1.1.1.
+- Skill `aiva-dong-bo` 1.0.5: chữ số bản plugin.
+- Gói 1.1.1 vẫn giữ trên web để link cũ còn mở được.
+
 ## 1.1.1 · 29/11/2026 (SP-95 · 95-1)
 - Skill `aiva-core` 1.0.5 → **1.0.6** (bản trong Kho sau SP-95 95-1: việc giao từ Aiva lưu ngay không hỏi, lần làm lại đọc `revision.note`).
 - Skill `aiva-dong-bo` 1.0.3: chữ số bản plugin.

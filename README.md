@@ -1,4 +1,4 @@
-# Plugin Aiva 1.1.1
+# Plugin Aiva 1.1.2
 
 <!-- cho-aiva:bat-dau -->
 ## Dùng nhanh nhất
@@ -160,8 +160,8 @@ Một gói cài vào Claude hoặc ChatGPT để nối với Aiva (aiva.vn) và 
 | Nơi dùng | Cách cài |
 |---|---|
 | Claude Code · Cowork | `/plugin marketplace add aiva-vn/aiva-plugins` rồi `/plugin install aiva@aiva-plugins`. Bản mới tự kéo khi cập nhật marketplace |
-| Claude (web, desktop) | Tải `aiva-plugin-1.1.1-skill-aiva-dong-bo.zip` ở https://aiva.vn/plugins/ rồi Settings › Capabilities › Skills › Upload skill. Nối connector Aiva theo hướng dẫn trong Aiva |
-| ChatGPT | Tải `aiva-plugin-1.1.1-chatgpt.zip` ở https://aiva.vn/plugins/ rồi thêm vào mục Plugin |
+| Claude (web, desktop) | Tải `aiva-plugin-1.1.2-skill-aiva-dong-bo.zip` ở https://aiva.vn/plugins/ rồi Settings › Capabilities › Skills › Upload skill. Nối connector Aiva theo hướng dẫn trong Aiva |
+| ChatGPT | Tải `aiva-plugin-1.1.2-chatgpt.zip` ở https://aiva.vn/plugins/ rồi thêm vào mục Plugin |
 
 ## Dùng
 

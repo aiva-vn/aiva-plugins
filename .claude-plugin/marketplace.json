@@ -10,7 +10,7 @@
     {
       "name": "aiva",
       "source": "./plugins/aiva",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "homepage": "https://aiva.vn",
       "description": "Plugin Aiva: nối Claude với không gian Aiva (Cầu MCP), đưa cả thư mục hoặc zip skill/Agent lên Kho riêng trong một câu, tự đóng phong bì chuẩn Aiva, gợi ý giao Agent cho nhân sự AI."
     },
