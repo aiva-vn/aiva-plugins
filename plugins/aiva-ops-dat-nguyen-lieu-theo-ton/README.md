@@ -6,6 +6,8 @@ Lập đơn đặt nguyên liệu theo tồn kho từ bảng tồn và nhu cầu
 
 ## Cách dùng
 
+Đã nối Aiva rồi thì chỉ cần gọi «@Lập đơn đặt nguyên liệu theo tồn kho» kèm việc bạn cần, không cần cài. Chưa nối thì làm một lần theo các bước dưới.
+
 1. Thêm chợ `aiva-vn/aiva-plugins` (Claude › Plugins › Add marketplace), rồi bấm Add ở plugin **Lập đơn đặt nguyên liệu theo tồn kho**. Trên máy có Claude Code, một lệnh trong terminal là đủ:
 
    ```
@@ -14,7 +16,7 @@ Lập đơn đặt nguyên liệu theo tồn kho từ bảng tồn và nhu cầu
 2. Mở plugin › tab Connectors › Connect để nối tài khoản Aiva của bạn (làm một lần).
 3. Trong chat, gọi «@Lập đơn đặt nguyên liệu theo tồn kho» hoặc gõ `/aiva-ops-dat-nguyen-lieu-theo-ton` kèm việc bạn cần.
 
-Lần đầu dùng, nếu Agent chưa có trong không gian Aiva của bạn, Claude sẽ hỏi cài; Agent trả phí luôn hỏi lại trước khi trừ tiền.
+Agent chưa có trong không gian Aiva của bạn thì Claude hỏi cài; không cài được thì Claude nói rõ lý do và dừng.
 
 ## Dữ liệu đi đâu
 

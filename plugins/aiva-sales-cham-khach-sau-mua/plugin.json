@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-sales-cham-khach-sau-mua",
-  "version": "1.0.705696",
+  "version": "1.0.467016",
   "description": "Lập mốc chăm sóc và tin nhắn hỏi trải nghiệm theo đơn đã giao, ưu tiên giải quyết vấn đề và tôn trọng yêu cầu ngừng liên hệ.",
   "author": {
     "name": "Aiva"

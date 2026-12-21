@@ -1,7 +1,7 @@
 {
   "name": "aiva-hr-cau-hoi-phong-van",
   "displayName": "Câu hỏi phỏng vấn theo vị trí",
-  "version": "1.0.905628",
+  "version": "1.0.160857",
   "description": "Tạo kịch bản phỏng vấn có tình huống, mốc thời gian, dấu hiệu đánh giá và phiếu ghi bằng chứng, không tự chấm ứng viên.",
   "author": {
     "name": "Aiva",

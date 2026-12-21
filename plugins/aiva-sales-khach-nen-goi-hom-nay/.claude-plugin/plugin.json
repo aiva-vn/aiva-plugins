@@ -1,7 +1,7 @@
 {
   "name": "aiva-sales-khach-nen-goi-hom-nay",
   "displayName": "Khách nên gọi hôm nay",
-  "version": "1.0.252955",
+  "version": "1.0.648519",
   "description": "Lọc và xếp thứ tự khách cần gọi trong ngày theo quyền liên hệ, lời hẹn và năng lực đội; chặn số thiếu căn cứ.",
   "author": {
     "name": "Aiva",

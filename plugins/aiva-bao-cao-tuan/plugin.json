@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-bao-cao-tuan",
-  "version": "1.0.913317",
+  "version": "1.0.80994",
   "description": "Đưa bảng số thô vào, ra báo cáo đúng giọng kỳ trước: con số tổng, nguyên nhân dẫn được về dòng trong bảng, tối đa ba việc cần quyết.",
   "author": {
     "name": "Aiva"

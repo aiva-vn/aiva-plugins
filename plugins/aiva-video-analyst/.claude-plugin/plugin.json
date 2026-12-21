@@ -1,7 +1,7 @@
 {
   "name": "aiva-video-analyst",
   "displayName": "Agent Đo video",
-  "version": "1.0.353821",
+  "version": "1.0.67084",
   "description": "Nhập số video đã đăng, xếp hạng bằng mã, nói thật video nào thắng và vì sao, gợi ý làm thêm video giống.",
   "author": {
     "name": "Aiva",

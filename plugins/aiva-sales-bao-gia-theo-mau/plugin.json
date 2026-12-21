@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-sales-bao-gia-theo-mau",
-  "version": "1.0.81687",
+  "version": "1.0.827317",
   "description": "Điền và đối chiếu báo giá theo mẫu, kiểm tổng từng dòng và điều kiện; chặn xuất khi thiếu ô bắt buộc.",
   "author": {
     "name": "Aiva"

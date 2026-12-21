@@ -6,6 +6,8 @@ Từ chủ đề, người học và số phút, ra giáo án có mục tiêu l�
 
 ## Cách dùng
 
+Đã nối Aiva rồi thì chỉ cần gọi «@Soạn giáo án, kế hoạch bài giảng» kèm việc bạn cần, không cần cài. Chưa nối thì làm một lần theo các bước dưới.
+
 1. Thêm chợ `aiva-vn/aiva-plugins` (Claude › Plugins › Add marketplace), rồi bấm Add ở plugin **Soạn giáo án, kế hoạch bài giảng**. Trên máy có Claude Code, một lệnh trong terminal là đủ:
 
    ```
@@ -14,7 +16,7 @@ Từ chủ đề, người học và số phút, ra giáo án có mục tiêu l�
 2. Mở plugin › tab Connectors › Connect để nối tài khoản Aiva của bạn (làm một lần).
 3. Trong chat, gọi «@Soạn giáo án, kế hoạch bài giảng» hoặc gõ `/aiva-giao-an` kèm việc bạn cần.
 
-Lần đầu dùng, nếu Agent chưa có trong không gian Aiva của bạn, Claude sẽ hỏi cài; Agent trả phí luôn hỏi lại trước khi trừ tiền.
+Agent chưa có trong không gian Aiva của bạn thì Claude hỏi cài; không cài được thì Claude nói rõ lý do và dừng.
 
 ## Dữ liệu đi đâu
 

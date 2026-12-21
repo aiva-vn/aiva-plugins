@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-doc-tin-thi-truong",
-  "version": "1.0.642249",
+  "version": "1.0.607967",
   "description": "Mỗi sáng 07:45 tối đa 5 tin thật đáng chú ý theo chủ đề, link nguồn hoặc yêu cầu của bạn: chuyện gì, vì sao cần biết, nên làm gì, kèm MỘT việc đáng chú ý nhất và gợi ý content; không lặp tin cũ.",
   "author": {
     "name": "Aiva"

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-content-writer",
-  "version": "1.0.864182",
+  "version": "1.0.192548",
   "description": "Bài mạng xã hội đăng được ngay, đúng giọng chủ, có chi tiết thật, 3 hook để chọn, tự chấm 7 tiêu chí.",
   "author": {
     "name": "Aiva"

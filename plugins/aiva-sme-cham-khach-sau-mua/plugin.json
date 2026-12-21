@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-sme-cham-khach-sau-mua",
-  "version": "1.0.739546",
+  "version": "1.0.102339",
   "description": "Soạn kế hoạch chăm sóc khách hàng sau mua, hỏi trải nghiệm, hướng dẫn sử dụng và xử lý phản hồi theo chính sách.",
   "author": {
     "name": "Aiva"

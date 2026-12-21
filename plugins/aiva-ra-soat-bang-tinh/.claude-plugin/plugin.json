@@ -1,7 +1,7 @@
 {
   "name": "aiva-ra-soat-bang-tinh",
   "displayName": "Rà soát bảng tính",
-  "version": "1.0.758948",
+  "version": "1.0.104449",
   "description": "Đưa bảng vào, ra danh sách dòng nghi kèm cột, giá trị nghi đúng và lý do; biết tổng lệch bao nhiêu thì chỉ ra các dòng cộng lại đúng bằng phần lệch.",
   "author": {
     "name": "Aiva",

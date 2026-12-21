@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-sme-soan-thu-tra-loi-khach",
-  "version": "1.0.840087",
+  "version": "1.0.506161",
   "description": "Soạn email hoặc tin nhắn trả lời khách hỏi giá, hỏi sản phẩm và chính sách bằng thông tin đã được doanh nghiệp duyệt.",
   "author": {
     "name": "Aiva"

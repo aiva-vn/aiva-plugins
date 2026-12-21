@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-ops-nhac-nop-bao-cao",
-  "version": "1.0.647489",
+  "version": "1.0.433794",
   "description": "Tạo bảng mốc nhắc và tin nhắc nộp báo cáo dựa trên hạn và trạng thái nộp được xác minh, không nhắc nhầm người đã nộp.",
   "author": {
     "name": "Aiva"

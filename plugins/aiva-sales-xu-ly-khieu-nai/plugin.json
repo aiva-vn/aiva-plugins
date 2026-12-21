@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-sales-xu-ly-khieu-nai",
-  "version": "1.0.601242",
+  "version": "1.0.748295",
   "description": "Tiếp nhận phản ánh, soạn lời xin lỗi và phiếu chuyển xử lý theo chính sách, ưu tiên an toàn và không hứa ngoài quyền.",
   "author": {
     "name": "Aiva"

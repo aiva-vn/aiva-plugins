@@ -1,7 +1,7 @@
 {
   "name": "aiva-sme-nhac-nop-bao-cao",
   "displayName": "Nhắc nộp báo cáo định kỳ",
-  "version": "1.0.809501",
+  "version": "1.0.690219",
   "description": "Lập lịch nhắc nộp báo cáo tuần, báo cáo tháng, danh sách người nộp và tin nhắc hạn; chưa có công cụ lịch thì bàn giao bản nháp, không hứa tự nhắc.",
   "author": {
     "name": "Aiva",

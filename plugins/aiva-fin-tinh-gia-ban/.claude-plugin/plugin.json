@@ -1,7 +1,7 @@
 {
   "name": "aiva-fin-tinh-gia-ban",
   "displayName": "Tính giá bán có kiểm chi phí và biên lợi nhuận",
-  "version": "1.0.802611",
+  "version": "1.0.535166",
   "description": "Tính giá bán đề xuất từ chi phí, phí theo doanh thu và mục tiêu lãi có nguồn; chặn khi thiếu khoản hoặc nhầm cách tính lãi.",
   "author": {
     "name": "Aiva",

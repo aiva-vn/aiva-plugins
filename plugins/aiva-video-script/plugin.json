@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-video-script",
-  "version": "1.0.257661",
+  "version": "1.0.491373",
   "description": "Kịch bản video dọc 15–60 giây đúng giọng: 3 hook, lời theo cảnh khớp số giây, chữ trên màn, caption từng kênh.",
   "author": {
     "name": "Aiva"

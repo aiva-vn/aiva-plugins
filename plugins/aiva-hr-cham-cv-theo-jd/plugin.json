@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-hr-cham-cv-theo-jd",
-  "version": "1.0.438825",
+  "version": "1.0.251847",
   "description": "Đối chiếu hồ sơ với tiêu chí tuyển dụng, chấm theo thang được duyệt, ghi rõ bằng chứng và điểm chưa xác minh.",
   "author": {
     "name": "Aiva"

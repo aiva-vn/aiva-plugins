@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-ops-quy-trinh-checklist",
-  "version": "1.0.876499",
+  "version": "1.0.66989",
   "description": "Từ cách đang làm, kể miệng cũng được, ra quy trình một trang có người làm, dấu hiệu xong từng bước và bảng kiểm dán tại chỗ; bước nào suy ra thêm đều ghi «đề xuất».",
   "author": {
     "name": "Aiva"

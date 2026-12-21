@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-content-analyst",
-  "version": "1.0.358483",
+  "version": "1.0.186048",
   "description": "Đo tuần từ số Meta, nói thật bài nào ăn và vì sao, nhân bài tốt thành 3 bản mới, học giọng từ chỗ chủ sửa.",
   "author": {
     "name": "Aiva"

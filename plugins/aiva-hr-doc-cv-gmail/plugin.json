@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-hr-doc-cv-gmail",
-  "version": "1.0.932974",
+  "version": "1.0.221163",
   "description": "Tìm đúng thư ứng tuyển qua Gmail của bot, tách CV có nguồn, kiểm trùng theo email và JD, bàn giao CV mới cho bước chấm.",
   "author": {
     "name": "Aiva"

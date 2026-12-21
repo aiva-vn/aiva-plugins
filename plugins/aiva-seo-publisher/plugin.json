@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-seo-publisher",
-  "version": "1.0.2393",
+  "version": "1.0.313135",
   "description": "Bài đạt cổng được đăng hoặc hẹn giờ đúng một lần lên blog Aiva của doanh nghiệp và có biên nhận LIVE; chưa nối thì có gói đăng tay.",
   "author": {
     "name": "Aiva"

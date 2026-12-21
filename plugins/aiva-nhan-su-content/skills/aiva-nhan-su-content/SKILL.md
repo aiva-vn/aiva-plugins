@@ -1,6 +1,6 @@
 ---
 name: aiva-nhan-su-content
-description: "Agent Content — Agent của Aiva. Xưởng nội dung mạng xã hội: chiến dịch → lịch 30 ngày → mỗi ngày gói bài + ảnh (carousel, meme, infographic, offer) → tự kiểm → ghi Lịch nội dung trên Aiva (dùng chung với Agent Video) để chủ duyệt ng. Dùng khi người dùng gọi «@Agent Content», gõ /aiva-nhan-su-content, hoặc cần đúng việc này."
+description: "Agent Content — Agent của Aiva. Xưởng nội dung mạng xã hội: chiến dịch → lịch 30 ngày → mỗi ngày gói bài + ảnh (carousel, meme, infographic, offer) → tự kiểm → ghi Lịch nội dung trên Aiva (dùng chung với Agent Video) để chủ duyệt… Dùng khi người dùng gọi «@Agent Content», gõ /aiva-nhan-su-content, hoặc cần đúng việc này."
 ---
 
 # Agent Content
@@ -12,8 +12,8 @@ Agent này nằm trên Aiva. Hướng dẫn, mẫu và tệp của Agent do Aiva
 1. Gọi công cụ `begin_work` của connector aiva với `package` = `nhan-su-content`, `request` = nguyên câu người dùng, `request_id` = một chuỗi mới 8–100 ký tự.
 2. Đọc `status` trong kết quả:
    - `ok` → làm đúng `package.instructions` (kể cả phần ĐẦU và ĐUÔI AIVA và mẫu đầu ra), dùng `envelope` làm bối cảnh. Giữ `run_id` và `fencing_token`.
-   - `install_required` → hỏi người dùng: «Agent Content chưa có trong không gian Aiva của bạn. Cài nhé?». Đồng ý thì gọi `install_package` với `package` = `nhan-su-content` và `request_id` mới. Kết quả `need_confirm` (Agent trả phí) → nói đúng `price_label`, chỉ gọi lại với `confirm_paid` = true và `request_id` mới khi người dùng đồng ý trả. Cài xong → quay lại bước 1.
-   - `license_required` → đưa người dùng link `https://aiva.vn` + `redeem_url` để nhập mã, rồi dừng.
+   - `install_required` → hỏi người dùng: «Agent Content chưa có trong không gian Aiva của bạn. Cài nhé?». Đồng ý thì gọi `install_package` với `package` = `nhan-su-content` và `request_id` mới. Kết quả `installed` = true → quay lại bước 1. `installed` = false → nói đúng `message` trả về rồi dừng.
+   - `license_required` → nói đúng `message` trả về rồi dừng.
    - `choose_workspace`, `choose` hoặc `ambiguous` → cho người dùng chọn một mục trong danh sách trả về, gọi lại `begin_work` theo lựa chọn.
    - `none` hoặc lỗi → nói đúng `message` trả về và dừng.
 3. Làm xong → gọi `finish_work` với `run_id`, `fencing_token`, `request_id` mới, `title`, `summary` và `outputs` theo đúng hướng dẫn gói. Báo người dùng đường dẫn kết quả mà `finish_work` trả về.

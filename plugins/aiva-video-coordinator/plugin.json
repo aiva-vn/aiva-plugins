@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-video-coordinator",
-  "version": "1.0.566512",
+  "version": "1.0.96509",
   "description": "Một câu là có video dọc xem được, có tiếng, chờ duyệt: giao đúng một trong 9 Agent video, chạy ★ Làm trọn 1 video và nhịp tuần.",
   "author": {
     "name": "Aiva"

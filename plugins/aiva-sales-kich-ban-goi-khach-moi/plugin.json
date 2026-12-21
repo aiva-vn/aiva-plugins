@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-sales-kich-ban-goi-khach-moi",
-  "version": "1.0.328575",
+  "version": "1.0.337987",
   "description": "Soạn kịch bản gọi khách tiềm năng có quyền liên hệ, câu hỏi nhu cầu và ba nhánh xử lý; chặn gọi khi nguồn không hợp lệ.",
   "author": {
     "name": "Aiva"

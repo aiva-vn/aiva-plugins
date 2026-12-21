@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-video-live-cut",
-  "version": "1.0.293914",
+  "version": "1.0.611890",
   "description": "Từ bản ghi live ra 3 clip dọc 15–60 giây có tiếng, không cắt giữa câu, kèm phụ đề và lý do chọn.",
   "author": {
     "name": "Aiva"

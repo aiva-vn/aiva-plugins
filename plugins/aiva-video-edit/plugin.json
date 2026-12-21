@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-video-edit",
-  "version": "1.0.688248",
+  "version": "1.0.583025",
   "description": "Ghép cảnh, giọng, nhạc, phụ đề thành MP4 dọc 1080×1920 có tiếng, tự đo -14 LUFS trước khi đưa chủ; sửa theo góp ý theo giây.",
   "author": {
     "name": "Aiva"

@@ -1,7 +1,7 @@
 {
   "name": "aiva-hr-doc-cv-gmail",
   "displayName": "Đọc CV ứng tuyển từ Gmail của bot",
-  "version": "1.0.932974",
+  "version": "1.0.221163",
   "description": "Tìm đúng thư ứng tuyển qua Gmail của bot, tách CV có nguồn, kiểm trùng theo email và JD, bàn giao CV mới cho bước chấm.",
   "author": {
     "name": "Aiva",

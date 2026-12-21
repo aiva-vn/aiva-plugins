@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-fin-tinh-gia-ban",
-  "version": "1.0.802611",
+  "version": "1.0.535166",
   "description": "Tính giá bán đề xuất từ chi phí, phí theo doanh thu và mục tiêu lãi có nguồn; chặn khi thiếu khoản hoặc nhầm cách tính lãi.",
   "author": {
     "name": "Aiva"

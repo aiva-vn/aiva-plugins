@@ -1,7 +1,7 @@
 {
   "name": "aiva-hr-cham-cv-theo-jd",
   "displayName": "Chấm hồ sơ theo mô tả công việc",
-  "version": "1.0.438825",
+  "version": "1.0.251847",
   "description": "Đối chiếu hồ sơ với tiêu chí tuyển dụng, chấm theo thang được duyệt, ghi rõ bằng chứng và điểm chưa xác minh.",
   "author": {
     "name": "Aiva",

@@ -1,7 +1,7 @@
 {
   "name": "aiva-ops-bao-cao-tuan",
   "displayName": "Báo cáo tuần theo mẫu",
-  "version": "1.0.467855",
+  "version": "1.0.166598",
   "description": "Điền báo cáo tuần từ công việc, chỉ số và bằng chứng; đối chiếu mẫu và nêu quyết định cần duyệt.",
   "author": {
     "name": "Aiva",

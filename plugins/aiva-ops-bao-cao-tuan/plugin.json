@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-ops-bao-cao-tuan",
-  "version": "1.0.467855",
+  "version": "1.0.166598",
   "description": "Điền báo cáo tuần từ công việc, chỉ số và bằng chứng; đối chiếu mẫu và nêu quyết định cần duyệt.",
   "author": {
     "name": "Aiva"

@@ -1,7 +1,7 @@
 {
   "name": "aiva-sme-lap-bao-gia-don-gian",
   "displayName": "Lập báo giá đơn giản",
-  "version": "1.0.24549",
+  "version": "1.0.75239",
   "description": "Lập bảng báo giá sản phẩm hoặc dịch vụ từ đơn giá, số lượng và chính sách có sẵn, kèm tổng tiền và điều kiện cần duyệt.",
   "author": {
     "name": "Aiva",

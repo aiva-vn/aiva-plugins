@@ -1,7 +1,7 @@
 {
   "name": "aiva-ops-bao-cao-dieu-hanh",
   "displayName": "Báo cáo điều hành có quyết định",
-  "version": "1.0.608640",
+  "version": "1.0.228153",
   "description": "Từ chỉ tiêu và việc chậm có nguồn, tóm tắt kết quả, rủi ro, người/hạn và tối đa ba quyết định chờ duyệt; dừng khi nguồn mâu thuẫn.",
   "author": {
     "name": "Aiva",

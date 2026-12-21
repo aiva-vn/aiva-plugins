@@ -1,7 +1,7 @@
 {
   "name": "aiva-video-scenes",
   "displayName": "Agent Phân cảnh",
-  "version": "1.0.115314",
+  "version": "1.0.546239",
   "description": "Phiếu quay cho chủ (ít phút, không lộ mặt) và lệnh Google Flow cho cảnh minh hoạ; gom một buổi quay.",
   "author": {
     "name": "Aiva",

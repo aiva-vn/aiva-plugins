@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-content-coordinator",
-  "version": "1.0.327605",
+  "version": "1.0.944227",
   "description": "Một câu là có lịch 30 ngày và bài chờ duyệt mỗi sáng: giao đúng một trong 6 Agent Content, chạy lần đầu trọn chuỗi, nhịp sáng mỗi ngày và nhịp tuần Chủ nhật.",
   "author": {
     "name": "Aiva"

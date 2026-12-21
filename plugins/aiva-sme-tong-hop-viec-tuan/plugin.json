@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-sme-tong-hop-viec-tuan",
-  "version": "1.0.854503",
+  "version": "1.0.803032",
   "description": "Tổng hợp việc tuần, tiến độ, kết quả, việc chậm, rủi ro và ưu tiên tuần sau từ danh sách công việc có bằng chứng.",
   "author": {
     "name": "Aiva"

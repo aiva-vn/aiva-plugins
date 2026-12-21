@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-gop-nhieu-file",
-  "version": "1.0.660758",
+  "version": "1.0.878031",
   "description": "Đưa cả chục file cùng mẫu vào, ra một bảng gộp ghi rõ từng dòng lấy từ file nào; tổng số dòng khớp từng file cộng lại.",
   "author": {
     "name": "Aiva"

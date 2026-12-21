@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-ops-tra-loi-ho-tro-ky-thuat",
-  "version": "1.0.478045",
+  "version": "1.0.74523",
   "description": "Soạn tin trả lời khách theo đúng tài liệu hướng dẫn của công ty; lỗi tài liệu không có thì lập phiếu chuyển kỹ sư, không đoán cách sửa.",
   "author": {
     "name": "Aiva"

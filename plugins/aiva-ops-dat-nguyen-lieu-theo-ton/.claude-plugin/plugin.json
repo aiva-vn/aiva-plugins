@@ -1,7 +1,7 @@
 {
   "name": "aiva-ops-dat-nguyen-lieu-theo-ton",
   "displayName": "Lập đơn đặt nguyên liệu theo tồn kho",
-  "version": "1.0.891516",
+  "version": "1.0.436769",
   "description": "Lập đơn đặt nguyên liệu theo tồn kho từ bảng tồn và nhu cầu cho người phụ trách. Dùng khi cần xử lý việc “Lập đơn đặt nguyên liệu theo tồn” và bàn giao bản nháp có căn cứ.",
   "author": {
     "name": "Aiva",

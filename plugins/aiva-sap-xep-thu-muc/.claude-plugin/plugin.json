@@ -1,7 +1,7 @@
 {
   "name": "aiva-sap-xep-thu-muc",
   "displayName": "Sắp xếp thư mục lộn xộn",
-  "version": "1.0.195568",
+  "version": "1.0.228925",
   "description": "Đưa thư mục tên lung tung, ra bảng đề xuất nhóm và tên mới theo nội dung từng file; mình duyệt xong mới đổi.",
   "author": {
     "name": "Aiva",

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-sales-tra-loi-danh-gia-quan-an",
-  "version": "1.0.732239",
+  "version": "1.0.296941",
   "description": "Trả lời đánh giá quán ăn từ hồ sơ được duyệt của nghề fnb. Dùng khi người phụ trách cần trả lời đánh giá google, grab, shopeefood và kiểm tra nguồn trước khi bàn giao.",
   "author": {
     "name": "Aiva"

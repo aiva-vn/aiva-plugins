@@ -1,7 +1,7 @@
 {
   "name": "aiva-ops-cong-van-thong-bao-noi-bo",
   "displayName": "Thông báo nội bộ theo căn cứ",
-  "version": "1.0.696597",
+  "version": "1.0.394304",
   "description": "Soạn thông báo rõ đối tượng, thay đổi, hiệu lực, trách nhiệm và cổng duyệt; dừng khi ngày áp dụng mâu thuẫn.",
   "author": {
     "name": "Aiva",

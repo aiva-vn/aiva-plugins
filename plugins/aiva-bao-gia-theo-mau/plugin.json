@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-bao-gia-theo-mau",
-  "version": "1.0.132944",
+  "version": "1.0.899027",
   "description": "Từ yêu cầu của khách, bảng giá và một báo giá cũ, ra báo giá đúng mẫu gửi được ngay; mục nào không có trong bảng giá thì vào 'Cần xác nhận thêm'.",
   "author": {
     "name": "Aiva"

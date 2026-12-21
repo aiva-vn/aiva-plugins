@@ -1,5 +1,151 @@
 # Plugin Aiva 1.1.1
 
+<!-- cho-aiva:bat-dau -->
+## Dùng nhanh nhất
+
+1. Nối Aiva một lần: dán câu `kết nối plugin này cho tôi https://aiva.vn/api/public/bridge` vào Claude hoặc ChatGPT.
+2. Gọi tên Agent bạn cần, ví dụ «@<tên Agent> viết giúp tôi …». Đã nối Aiva thì không cần cài riêng từng Agent.
+3. Kết quả về trang Kết quả trong Aiva để bạn xem và duyệt.
+
+Chưa biết chọn Agent nào? Hỏi: «Aiva ơi, tôi cần <việc>. Nên dùng Agent nào?»
+
+## Chọn Agent theo việc (94 Agent)
+
+### Bán hàng
+
+| Giúp bạn việc gì | Agent | Gọi |
+|---|---|---|
+| Điền và đối chiếu báo giá theo mẫu, kiểm tổng từng dòng và điều kiện; chặn xuất khi thiếu ô bắt buộc. | [Báo giá theo mẫu doanh nghiệp](https://aiva.vn/market/skills/quote-from-template) | `@Báo giá theo mẫu doanh nghiệp` |
+| Lập mốc chăm sóc và tin nhắn hỏi trải nghiệm theo đơn đã giao, ưu tiên giải quyết vấn đề và tôn trọng yêu cầu ngừng liên hệ. | [Chăm sóc khách sau mua](https://aiva.vn/market/skills/after-sale-follow-up) | `@Chăm sóc khách sau mua` |
+| Lọc và xếp thứ tự khách cần gọi trong ngày theo quyền liên hệ, lời hẹn và năng lực đội; chặn số thiếu căn cứ. | [Khách nên gọi hôm nay](https://aiva.vn/market/skills/leads-to-call-today) | `@Khách nên gọi hôm nay` |
+| Soạn kịch bản gọi khách tiềm năng có quyền liên hệ, câu hỏi nhu cầu và ba nhánh xử lý; chặn gọi khi nguồn không hợp lệ. | [Kịch bản gọi khách mới](https://aiva.vn/market/skills/new-lead-call-script) | `@Kịch bản gọi khách mới` |
+| Đối chiếu khoản còn phải thu và soạn lời nhắc thanh toán lịch sự; chặn nhắc nếu nguồn thu mâu thuẫn. | [Nhắc công nợ lịch sự](https://aiva.vn/market/skills/payment-reminder) | `@Nhắc công nợ lịch sự` |
+| Soạn tin nhắn hỏi giá đúng nguồn, nêu điều kiện và một bước tiếp theo mà không hứa ưu đãi chưa duyệt. | [Trả lời khách hỏi giá](https://aiva.vn/market/skills/answer-price-questions) | `@Trả lời khách hỏi giá` |
+| Tiếp nhận phản ánh, soạn lời xin lỗi và phiếu chuyển xử lý theo chính sách, ưu tiên an toàn và không hứa ngoài quyền. | [Xử lý khiếu nại khách hàng](https://aiva.vn/market/skills/handle-complaints) | `@Xử lý khiếu nại khách hàng` |
+
+### Marketing
+
+| Giúp bạn việc gì | Agent | Gọi |
+|---|---|---|
+| Viết bài đăng đúng giọng thương hiệu với ba mở bài, lời mời hành động và gợi ý ảnh từ dữ kiện thật. | [Bài mạng xã hội theo giọng doanh nghiệp](https://aiva.vn/market/skills/social-post-in-brand-voice) | `@Bài mạng xã hội theo giọng doanh nghiệp` |
+| Viết video ngắn theo thời lượng với ba mở đầu, bảng cảnh, lời thoại, chữ trên hình và tài nguyên cần duyệt; chưa nhận đã dựng. | [Kịch bản video ngắn có bảng cảnh](https://aiva.vn/market/skills/short-video-script) | `@Kịch bản video ngắn có bảng cảnh` |
+| Tạo lịch bài mạng xã hội đúng ngày, mục tiêu và giọng doanh nghiệp, có góc nội dung, hình và lời mời hành động. | [Lịch nội dung tháng dễ triển khai](https://aiva.vn/market/skills/monthly-content-calendar) | `@Lịch nội dung tháng dễ triển khai` |
+| Nhóm phản hồi ẩn danh theo mã, đếm đúng phiếu và đề xuất giả thuyết cải tiến kèm thử nghiệm nhỏ. | [Phản hồi khách thành ý tưởng thử](https://aiva.vn/market/skills/feedback-to-ideas) | `@Phản hồi khách thành ý tưởng thử` |
+| Soạn thư chăm khách hữu ích có nguồn, quyền nhận và cách ngừng nhận thật; dừng khi chưa được phép tiếp thị. | [Thư chăm khách đúng quyền liên hệ](https://aiva.vn/market/skills/customer-nurture-email) | `@Thư chăm khách đúng quyền liên hệ` |
+
+### Vận hành
+
+| Giúp bạn việc gì | Agent | Gọi |
+|---|---|---|
+| Từ chỉ tiêu và việc chậm có nguồn, tóm tắt kết quả, rủi ro, người/hạn và tối đa ba quyết định chờ duyệt; dừng khi nguồn mâu thuẫn. | [Báo cáo điều hành có quyết định](https://aiva.vn/market/skills/management-report) | `@Báo cáo điều hành có quyết định` |
+| Điền báo cáo tuần từ công việc, chỉ số và bằng chứng; đối chiếu mẫu và nêu quyết định cần duyệt. | [Báo cáo tuần theo mẫu](https://aiva.vn/market/skills/weekly-report-from-template) | `@Báo cáo tuần theo mẫu` |
+| Từ ghi chú họp tạo biên bản đúng mẫu, tách quyết định, việc cần làm và việc còn chờ chốt. | [Biên bản họp ra việc](https://aiva.vn/market/skills/meeting-minutes-to-tasks) | `@Biên bản họp ra việc` |
+| Soạn kế hoạch chăm sóc khách hàng sau mua, hỏi trải nghiệm, hướng dẫn sử dụng và xử lý phản hồi theo chính sách. | [Chăm khách sau mua](https://aiva.vn/market/skills/after-sale-care) | `@Chăm khách sau mua` |
+| Soạn tờ trình xin duyệt có căn cứ, so sánh phương án và dự toán đối chiếu được với nguồn, chưa thay người có quyền ra quyết định. | [Đề xuất và tờ trình theo mẫu](https://aiva.vn/market/skills/proposal-from-template) | `@Đề xuất và tờ trình theo mẫu` |
+| Chuyển mục tiêu và việc còn tồn thành bảng ưu tiên có đầu ra, phụ trách, hạn, phụ thuộc và phần cần chốt. | [Kế hoạch tuần rõ việc và người](https://aiva.vn/market/skills/weekly-plan) | `@Kế hoạch tuần rõ việc và người` |
+| Lập bảng báo giá sản phẩm hoặc dịch vụ từ đơn giá, số lượng và chính sách có sẵn, kèm tổng tiền và điều kiện cần duyệt. | [Lập báo giá đơn giản](https://aiva.vn/market/skills/simple-quotes) | `@Lập báo giá đơn giản` |
+| Chuẩn bị lịch nhắc họp, tin nhắc trước cuộc họp và checklist tham dự; chỉ xác nhận đã đặt nhắc khi có công cụ và kết quả thật. | [Nhắc lịch họp](https://aiva.vn/market/skills/meeting-reminders) | `@Nhắc lịch họp` |
+| Lập lịch nhắc nộp báo cáo tuần, báo cáo tháng, danh sách người nộp và tin nhắc hạn; chưa có công cụ lịch thì bàn giao bản nháp, không hứa tự nhắc. | [Nhắc nộp báo cáo định kỳ](https://aiva.vn/market/skills/report-reminders) | `@Nhắc nộp báo cáo định kỳ` |
+| Tạo bảng mốc nhắc và tin nhắc nộp báo cáo dựa trên hạn và trạng thái nộp được xác minh, không nhắc nhầm người đã nộp. | [Nhắc nộp báo cáo đúng hạn](https://aiva.vn/market/skills/report-reminder) | `@Nhắc nộp báo cáo đúng hạn` |
+| Đưa thư mục tên lung tung, ra bảng đề xuất nhóm và tên mới theo nội dung từng file; mình duyệt xong mới đổi. | [Sắp xếp thư mục lộn xộn](https://aiva.vn/market/skills/folder-organizer) | `@Sắp xếp thư mục lộn xộn` |
+| Soạn email hoặc tin nhắn trả lời khách hỏi giá, hỏi sản phẩm và chính sách bằng thông tin đã được doanh nghiệp duyệt. | [Soạn thư trả lời khách hỏi giá](https://aiva.vn/market/skills/customer-replies) | `@Soạn thư trả lời khách hỏi giá` |
+| Soạn thông báo rõ đối tượng, thay đổi, hiệu lực, trách nhiệm và cổng duyệt; dừng khi ngày áp dụng mâu thuẫn. | [Thông báo nội bộ theo căn cứ](https://aiva.vn/market/skills/internal-announcement) | `@Thông báo nội bộ theo căn cứ` |
+| Tóm tắt ghi chép hoặc transcript cuộc họp thành quyết định, việc cần làm, người phụ trách, thời hạn và điểm còn chờ chốt. | [Tóm tắt cuộc họp và biên bản](https://aiva.vn/market/skills/meeting-summary) | `@Tóm tắt cuộc họp và biên bản` |
+| Tổng hợp việc tuần, tiến độ, kết quả, việc chậm, rủi ro và ưu tiên tuần sau từ danh sách công việc có bằng chứng. | [Tổng hợp việc và báo cáo tuần](https://aiva.vn/market/skills/weekly-work-summary) | `@Tổng hợp việc và báo cáo tuần` |
+| Chuẩn bị hoặc tổng hợp buổi trao đổi riêng, tách việc đã thống nhất và đề xuất chờ chốt, bảo vệ thông tin cá nhân. | [Trao đổi riêng quản lý – nhân viên](https://aiva.vn/market/skills/one-on-one-meeting) | `@Trao đổi riêng quản lý – nhân viên` |
+| Viết bài Facebook, LinkedIn hoặc mạng xã hội từ thông tin thật, đúng giọng thương hiệu, có mở bài thu hút và lời kêu gọi phù hợp. | [Viết bài mạng xã hội](https://aiva.vn/market/skills/social-posts) | `@Viết bài mạng xã hội` |
+
+### Nhân sự
+
+| Giúp bạn việc gì | Agent | Gọi |
+|---|---|---|
+| Tạo kịch bản phỏng vấn có tình huống, mốc thời gian, dấu hiệu đánh giá và phiếu ghi bằng chứng, không tự chấm ứng viên. | [Câu hỏi phỏng vấn theo vị trí](https://aiva.vn/market/skills/interview-questions) | `@Câu hỏi phỏng vấn theo vị trí` |
+| Đối chiếu hồ sơ với tiêu chí tuyển dụng, chấm theo thang được duyệt, ghi rõ bằng chứng và điểm chưa xác minh. | [Chấm hồ sơ theo mô tả công việc](https://aiva.vn/market/skills/score-cv-against-jd) | `@Chấm hồ sơ theo mô tả công việc` |
+| Tổng hợp kết quả thử việc với bảng mục tiêu, bằng chứng và ngưỡng doanh nghiệp đã duyệt, không tự quyết định nhân sự. | [Đánh giá thử việc theo bằng chứng](https://aiva.vn/market/skills/probation-review) | `@Đánh giá thử việc theo bằng chứng` |
+| Tìm đúng thư ứng tuyển qua Gmail của bot, tách CV có nguồn, kiểm trùng theo email và JD, bàn giao CV mới cho bước chấm. | [Đọc CV ứng tuyển từ Gmail của bot](https://aiva.vn/market/skills/read-cvs-from-gmail) | `@Đọc CV ứng tuyển từ Gmail của bot` |
+| Lập lịch 7 ngày đầu có người hướng dẫn, đầu ra kiểm được và cổng an toàn/quyền truy cập. | [Đón nhân viên mới trong 7 ngày](https://aiva.vn/market/skills/seven-day-onboarding) | `@Đón nhân viên mới trong 7 ngày` |
+| Soạn thư mời, hẹn, từ chối hoặc yêu cầu bổ sung đúng trạng thái và kiểm đủ ô theo mẫu trước khi gửi. | [Trả lời ứng viên theo mẫu](https://aiva.vn/market/skills/candidate-reply-from-template) | `@Trả lời ứng viên theo mẫu` |
+| Viết mô tả tuyển dụng rõ đầu ra và điều kiện; nếu dùng để chấm CV, đề xuất rubric có căn cứ, chỉ áp trọng số/ngưỡng sau HR duyệt. | [Viết mô tả công việc](https://aiva.vn/market/skills/write-job-description) | `@Viết mô tả công việc` |
+
+### Tài chính
+
+| Giúp bạn việc gì | Agent | Gọi |
+|---|---|---|
+| Lập bảng thu, chi, số dư đầu/cuối và chênh lệch từng quỹ có chứng từ; báo thiếu và dừng khi chưa khớp. | [Đối soát thu chi tuần theo quỹ](https://aiva.vn/market/skills/weekly-cash-reconciliation) | `@Đối soát thu chi tuần theo quỹ` |
+| Lập bảng thu–chi và số dư tám tuần từ lịch tiền có nguồn, cảnh báo tuần âm và khoản chưa chắc chắn. | [Dự báo dòng tiền tám tuần](https://aiva.vn/market/skills/cash-flow-forecast-8-weeks) | `@Dự báo dòng tiền tám tuần` |
+| Đưa bảng vào, ra danh sách dòng nghi kèm cột, giá trị nghi đúng và lý do; biết tổng lệch bao nhiêu thì chỉ ra các dòng cộng lại đúng bằng phần lệch. | [Rà soát bảng tính](https://aiva.vn/market/skills/spreadsheet-review) | `@Rà soát bảng tính` |
+| Tính giá bán đề xuất từ chi phí, phí theo doanh thu và mục tiêu lãi có nguồn; chặn khi thiếu khoản hoặc nhầm cách tính lãi. | [Tính giá bán có kiểm chi phí và biên lợi nhuận](https://aiva.vn/market/skills/selling-price-assistant) | `@Tính giá bán có kiểm chi phí và biên lợi nhuận` |
+
+### Tài liệu
+
+| Giúp bạn việc gì | Agent | Gọi |
+|---|---|---|
+| Chụp màn hình hay chụp giấy, ra bảng dán thẳng vào Excel; ô nào đọc không chắc thì ghi KHÔNG RÕ thay vì đoán. | [Đọc ảnh bảng số](https://aiva.vn/market/skills/table-from-image) | `@Đọc ảnh bảng số` |
+| Thả hợp đồng vào, ra danh sách điều khoản đáng hỏi lại có trích nguyên văn, lý do và câu hỏi cụ thể — kèm những thứ đáng lẽ phải có mà không thấy. | [Đọc hợp đồng trước khi ký](https://aiva.vn/market/skills/contract-review) | `@Đọc hợp đồng trước khi ký` |
+| Mỗi sáng 07:45 tối đa 5 tin thật đáng chú ý theo chủ đề, link nguồn hoặc yêu cầu của bạn: chuyện gì, vì sao cần biết, nên làm gì, kèm MỘT việc đáng chú ý nhất và gợi ý content; không lặp tin cũ. | [Đọc tin thị trường mỗi sáng](https://aiva.vn/market/skills/market-news-reader) | `@Đọc tin thị trường mỗi sáng` |
+| Đưa cả chục file cùng mẫu vào, ra một bảng gộp ghi rõ từng dòng lấy từ file nào; tổng số dòng khớp từng file cộng lại. | [Gộp nhiều file cùng mẫu](https://aiva.vn/market/skills/merge-files) | `@Gộp nhiều file cùng mẫu` |
+
+### Kéo khách
+
+| Giúp bạn việc gì | Agent | Gọi |
+|---|---|---|
+| Lập đặc tả trang đích có dàn trang, dữ kiện có nguồn, biểu mẫu tối thiểu, nơi nhận dữ liệu và cổng duyệt trước phát hành. | [Bản giao bot dựng trang thu khách](https://aiva.vn/market/skills/landing-page-brief) | `@Bản giao bot dựng trang thu khách` |
+
+### Khác
+
+| Giúp bạn việc gì | Agent | Gọi |
+|---|---|---|
+| Tiêu đề, caption từng kênh và 3 ảnh bìa dọc 1080×1920 đặt chữ bằng mã, đúng dấu tiếng Việt. | [Agent Bìa video](https://aiva.vn/market/skills/video-cover) | `@Agent Bìa video` |
+| Chấm độc lập 7 tiêu chí, bắt lỗi cứng và câu sáo, sửa nhẹ khi gần đạt, trả lại kèm lý do khi nhạt. | [Agent Biên tập bài](https://aiva.vn/market/skills/content-editor) | `@Agent Biên tập bài` |
+| Brief qua 7 cổng cho từng ô Lịch nội dung: truy vấn, khung, nguồn, ảnh, lời mời, tiêu đề, meta, slug, liên kết nội bộ. | [Agent Brief bài SEO](https://aiva.vn/market/skills/seo-brief) | `@Agent Brief bài SEO` |
+| Từ bản ghi live ra 3 clip dọc 15–60 giây có tiếng, không cắt giữa câu, kèm phụ đề và lý do chọn. | [Agent Cắt livestream](https://aiva.vn/market/skills/video-live-cut) | `@Agent Cắt livestream` |
+| Kế hoạch SEO riêng cho doanh nghiệp: nhịp đăng, loại bài và tỉ lệ, chuẩn ảnh, cụm chủ đề, lời mời, ngưỡng chất lượng, dựa trên khách, thực tế và đối thủ. | [Agent Chiến lược SEO](https://aiva.vn/market/skills/seo-strategist) | `@Agent Chiến lược SEO` |
+| Xưởng nội dung mạng xã hội: chiến dịch → lịch 30 ngày → mỗi ngày gói bài + ảnh (carousel, meme, infographic, offer) → tự kiểm → ghi Lịch nội dung trên Aiva (dùng chung với Agent Video) để chủ duyệt… | [Agent Content](https://aiva.vn/market/skills/nhan-su-content) | `@Agent Content` |
+| Bài đạt cổng được đăng hoặc hẹn giờ đúng một lần lên blog Aiva của doanh nghiệp và có biên nhận LIVE; chưa nối thì có gói đăng tay. | [Agent Đăng & kiểm](https://aiva.vn/market/skills/seo-publisher) | `@Agent Đăng & kiểm` |
+| Đo tuần từ số Meta, nói thật bài nào ăn và vì sao, nhân bài tốt thành 3 bản mới, học giọng từ chỗ chủ sửa. | [Agent Đo & tái chế](https://aiva.vn/market/skills/content-analyst) | `@Agent Đo & tái chế` |
+| Báo cáo blog theo bài ở mốc T+7/14/30 với data_through, đề xuất làm mới/gộp/dừng, học điều kéo lead vào bối cảnh. | [Agent Đo lead & tối ưu](https://aiva.vn/market/skills/seo-analyst) | `@Agent Đo lead & tối ưu` |
+| Nhập số video đã đăng, xếp hạng bằng mã, nói thật video nào thắng và vì sao, gợi ý làm thêm video giống. | [Agent Đo video](https://aiva.vn/market/skills/video-analyst) | `@Agent Đo video` |
+| Ghép cảnh, giọng, nhạc, phụ đề thành MP4 dọc 1080×1920 có tiếng, tự đo -14 LUFS trước khi đưa chủ; sửa theo góp ý theo giây. | [Agent Dựng video](https://aiva.vn/market/skills/video-edit) | `@Agent Dựng video` |
+| Một câu chủ đề thành lịch nội dung 30 ngày: 4 ý lớn, chặng Biết→Gắn bó, loại bài, hook nháp, ghi vào Lịch nội dung. | [Agent Kế hoạch 30 ngày](https://aiva.vn/market/skills/content-planner) | `@Agent Kế hoạch 30 ngày` |
+| Kịch bản video dọc 15–60 giây đúng giọng: 3 hook, lời theo cảnh khớp số giây, chữ trên màn, caption từng kênh. | [Agent Kịch bản video](https://aiva.vn/market/skills/video-script) | `@Agent Kịch bản video` |
+| Bản đọc khớp từng giây để chủ thu một lượt; đo, cắt lặng, chuẩn hoá và khớp mốc giọng thật cho từng cảnh. | [Agent Lồng tiếng](https://aiva.vn/market/skills/video-voice) | `@Agent Lồng tiếng` |
+| Bảng Từ khoá SEO theo ý định tìm kiếm, có số Ubersuggest hoặc ghi rõ không có số, chấm điểm cơ hội có lý do. | [Agent Nghiên cứu từ khoá](https://aiva.vn/market/skills/seo-keyword) | `@Agent Nghiên cứu từ khoá` |
+| Phiếu quay cho chủ (ít phút, không lộ mặt) và lệnh Google Flow cho cảnh minh hoạ; gom một buổi quay. | [Agent Phân cảnh](https://aiva.vn/market/skills/video-scenes) | `@Agent Phân cảnh` |
+| Phụ đề tiếng Việt .srt ≤ 2 dòng, ≤ 42 ký tự/dòng, khớp giọng, máy kiểm trước khi giao; sửa .srt có sẵn giữ mốc. | [Agent Phụ đề](https://aiva.vn/market/skills/video-subtitle) | `@Agent Phụ đề` |
+| Bản đồ bài đã có (giữ, làm mới, gộp) và 3–5 đối thủ có nguồn, ghi vào bối cảnh để mọi Agent SEO dùng chung. | [Agent Rà site & đối thủ](https://aiva.vn/market/skills/seo-site-audit) | `@Agent Rà site & đối thủ` |
+| Kho ý tưởng luôn có từ 10 ý 70 điểm trở lên, nhân từ câu khách hỏi và chuyện thật bằng 8 công thức viral, chấm 5 trục. | [Agent Săn ý tưởng](https://aiva.vn/market/skills/content-ideas) | `@Agent Săn ý tưởng` |
+| Biến bài thành carousel, quote, infographic PNG đăng được ngay, chữ tiếng Việt đúng dấu, tự kiểm tràn chữ. | [Agent Thiết kế hình](https://aiva.vn/market/skills/content-designer) | `@Agent Thiết kế hình` |
+| Xưởng video ngắn: chiến dịch → lịch video trong Lịch nội dung trên Aiva (dùng chung với Agent Content) → 8 khuôn kịch bản → phiếu quay một buổi cho cả tuần → cắt livestream → ảnh bìa → lệnh dựng… | [Agent Video](https://aiva.vn/market/skills/nhan-su-video-pro) | `@Agent Video` |
+| Bài mạng xã hội đăng được ngay, đúng giọng chủ, có chi tiết thật, 3 hook để chọn, tự chấm 7 tiêu chí. | [Agent Viết bài](https://aiva.vn/market/skills/content-writer) | `@Agent Viết bài` |
+| Bài blog trọn vẹn kèm ảnh minh hoạ do ChatGPT vẽ theo kế hoạch, mọi số có nguồn, tự chấm cổng chất lượng 100 điểm trước khi nộp. | [Agent Viết bài SEO](https://aiva.vn/market/skills/seo-writer) | `@Agent Viết bài SEO` |
+| 10 ý video ngắn chấm 5 trục từ câu khách hỏi, chuyện thật và video đang thắng; ý từ 70 điểm lên Lịch nội dung. | [Agent Ý tưởng video](https://aiva.vn/market/skills/video-ideas) | `@Agent Ý tưởng video` |
+| Bài kiến thức y tế đúng quy định quảng cáo từ hồ sơ được duyệt của nghề y-te-phong-kham. Dùng khi người phụ trách cần bài kiến thức sức khoẻ đúng quy định và kiểm tra nguồn trước khi bàn giao. | [Bài kiến thức y tế đúng quy định quảng cáo](https://aiva.vn/market/skills/mkt-bai-kien-thuc-y-te) | `@Bài kiến thức y tế đúng quy định quảng cáo` |
+| Bài làm đẹp đúng luật quảng cáo từ hồ sơ được duyệt của nghề spa-lam-dep. Dùng khi người phụ trách cần bài trước/sau đúng luật quảng cáo làm đẹp và kiểm tra nguồn trước khi bàn giao. | [Bài làm đẹp đúng luật quảng cáo](https://aiva.vn/market/skills/mkt-bai-lam-dep-dung-luat) | `@Bài làm đẹp đúng luật quảng cáo` |
+| Bảng so sánh dự án cho khách từ hồ sơ so sánh cho người phụ trách. Dùng khi cần xử lý việc “Bảng so sánh dự án cho khách” và bàn giao bản nháp có căn cứ. | [Bảng so sánh dự án cho khách](https://aiva.vn/market/skills/sales-so-sanh-du-an-bds) | `@Bảng so sánh dự án cho khách` |
+| Báo cáo tiến độ công trình có ảnh từ hồ sơ được duyệt của nghề xay-dung-noi-that. Dùng khi người phụ trách cần báo cáo tiến độ công trình cho khách và kiểm tra nguồn trước khi bàn giao. | [Báo cáo tiến độ công trình có ảnh](https://aiva.vn/market/skills/ops-bao-cao-tien-do-cong-trinh) | `@Báo cáo tiến độ công trình có ảnh` |
+| Đưa bảng số thô vào, ra báo cáo đúng giọng kỳ trước: con số tổng, nguyên nhân dẫn được về dòng trong bảng, tối đa ba việc cần quyết. | [Báo cáo tuần từ bảng số](https://aiva.vn/market/skills/weekly-report) | `@Báo cáo tuần từ bảng số` |
+| Từ yêu cầu của khách, bảng giá và một báo giá cũ, ra báo giá đúng mẫu gửi được ngay; mục nào không có trong bảng giá thì vào 'Cần xác nhận thêm'. | [Báo giá theo mẫu](https://aiva.vn/market/skills/quote-from-your-template) | `@Báo giá theo mẫu` |
+| Thả ghi âm hoặc bản chép lời, ra biên bản một trang, bảng việc có người và hạn, và danh sách câu còn treo — không đoán người nhận việc. | [Biên bản từ ghi âm họp](https://aiva.vn/market/skills/meeting-recording-notes) | `@Biên bản từ ghi âm họp` |
+| Trước khi đăng bán một Agent lên Chợ: đọc hướng dẫn, tệp mẫu và kết quả mẫu của Agent, chỉ ra từng chỗ còn tên công ty, người, số điện thoại, email, kho, nhà cung cấp, số liệu riêng và đề xuất ô… | [Đưa Agent lên Chợ](https://aiva.vn/market/skills/dua-agent-len-cho) | `@Đưa Agent lên Chợ` |
+| Email chào hàng B2B từ brief chào hàng cho người phụ trách. Dùng khi cần xử lý việc “Email chào hàng khách mới” và bàn giao bản nháp có căn cứ. | [Email chào hàng B2B](https://aiva.vn/market/skills/sales-email-chao-hang-b2b) | `@Email chào hàng B2B` |
+| Lập đơn đặt nguyên liệu theo tồn kho từ bảng tồn và nhu cầu cho người phụ trách. Dùng khi cần xử lý việc “Lập đơn đặt nguyên liệu theo tồn” và bàn giao bản nháp có căn cứ. | [Lập đơn đặt nguyên liệu theo tồn kho](https://aiva.vn/market/skills/ops-dat-nguyen-lieu-theo-ton) | `@Lập đơn đặt nguyên liệu theo tồn kho` |
+| Nghiệm thu kết quả: đưa vào một kết quả (bài viết, báo cáo, báo giá, bảng tính, lịch, kế hoạch, kết quả của Agent khác) cùng đề bài gốc, nhận phiếu nghiệm thu chấm từng tiêu chí có bằng chứng và… | [Nghiệm thu kết quả](https://aiva.vn/market/skills/core-nghiem-thu-ket-qua-agent) | `@Nghiệm thu kết quả` |
+| Nhắc tái khám theo lịch từ hồ sơ được duyệt của nghề y-te-phong-kham. Dùng khi người phụ trách cần nhắc lịch tái khám và kiểm tra nguồn trước khi bàn giao. | [Nhắc tái khám theo lịch](https://aiva.vn/market/skills/sales-nhac-tai-kham) | `@Nhắc tái khám theo lịch` |
+| Một câu là có lịch 30 ngày và bài chờ duyệt mỗi sáng: giao đúng một trong 6 Agent Content, chạy lần đầu trọn chuỗi, nhịp sáng mỗi ngày và nhịp tuần Chủ nhật. | [Nhân sự Content (điều phối)](https://aiva.vn/market/skills/content-coordinator) | `@Nhân sự Content (điều phối)` |
+| Mỗi ngày blog của doanh nghiệp có bài chất lượng cao đăng đúng kế hoạch riêng của khách, có biên nhận LIVE, đo được lead; chủ chỉ duyệt kế hoạch và bài. | [Nhân sự SEO & Tăng trưởng](https://aiva.vn/market/skills/seo-coordinator) | `@Nhân sự SEO & Tăng trưởng` |
+| Một câu là có video dọc xem được, có tiếng, chờ duyệt: giao đúng một trong 9 Agent video, chạy ★ Làm trọn 1 video và nhịp tuần. | [Nhân sự Video (điều phối)](https://aiva.vn/market/skills/video-coordinator) | `@Nhân sự Video (điều phối)` |
+| Từ mô tả và số liệu, ra biên bản sự cố, giả thuyết gốc có bằng chứng hai chiều và việc chặn lặp lại có cách kiểm; chưa thử thì không kết luận. | [Phân tích lỗi, sự cố](https://aiva.vn/market/skills/ops-phan-tich-su-co) | `@Phân tích lỗi, sự cố` |
+| Soạn đề kiểm tra theo trình độ từ phiếu thiết kế cho người phụ trách. Dùng khi cần xử lý việc “Soạn đề kiểm tra theo trình độ” và bàn giao bản nháp có căn cứ. | [Soạn đề kiểm tra theo trình độ](https://aiva.vn/market/skills/daotao-soan-de-kiem-tra) | `@Soạn đề kiểm tra theo trình độ` |
+| Từ chủ đề, người học và số phút, ra giáo án có mục tiêu làm được, hoạt động theo phút cộng đúng thời lượng, cách kiểm tra ngay trong buổi. | [Soạn giáo án, kế hoạch bài giảng](https://aiva.vn/market/skills/lesson-plan) | `@Soạn giáo án, kế hoạch bài giảng` |
+| Trả lời đánh giá quán ăn từ hồ sơ được duyệt của nghề fnb. Dùng khi người phụ trách cần trả lời đánh giá google, grab, shopeefood và kiểm tra nguồn trước khi bàn giao. | [Trả lời đánh giá quán ăn](https://aiva.vn/market/skills/sales-tra-loi-danh-gia-quan-an) | `@Trả lời đánh giá quán ăn` |
+| Soạn tin trả lời khách theo đúng tài liệu hướng dẫn của công ty; lỗi tài liệu không có thì lập phiếu chuyển kỹ sư, không đoán cách sửa. | [Trả lời yêu cầu hỗ trợ kỹ thuật](https://aiva.vn/market/skills/ops-tra-loi-ho-tro-ky-thuat) | `@Trả lời yêu cầu hỗ trợ kỹ thuật` |
+| Mỗi sáng 07:00 Aiva tự chạy trên máy chủ (không cần Claude/ChatGPT) đọc Gmail, chỉ giữ thư cần hành động, gom thành thẻ cho Trợ lý Linh ở Công việc (bấm một lần thành việc có hạn hoặc thành hẹn, có… | [Trợ lý email & việc](https://aiva.vn/market/skills/work-email-assistant) | `@Trợ lý email & việc` |
+| Đưa hai ba bài cũ, ra bài mới nghe như mình viết; lần đầu còn nhận một Thẻ giọng để dùng lại các lần sau. | [Viết đúng giọng của mình](https://aiva.vn/market/skills/write-in-your-voice) | `@Viết đúng giọng của mình` |
+| Viết mô tả sản phẩm cho sàn TMĐT từ hồ sơ được duyệt của nghề ban-le-online. Dùng khi người phụ trách cần viết mô tả sản phẩm mới lên sàn và kiểm tra nguồn trước khi bàn giao. | [Viết mô tả sản phẩm cho sàn TMĐT](https://aiva.vn/market/skills/mkt-mo-ta-san-pham-san-tmdt) | `@Viết mô tả sản phẩm cho sàn TMĐT` |
+| Từ cách đang làm, kể miệng cũng được, ra quy trình một trang có người làm, dấu hiệu xong từng bước và bảng kiểm dán tại chỗ; bước nào suy ra thêm đều ghi «đề xuất». | [Viết quy trình và bảng kiểm](https://aiva.vn/market/skills/ops-quy-trinh-checklist) | `@Viết quy trình và bảng kiểm` |
+| Xếp ca nhân viên theo tuần từ hồ sơ ca tuần cho người phụ trách. Dùng khi cần xử lý việc “Xếp ca nhân viên tuần” và bàn giao bản nháp có căn cứ. | [Xếp ca nhân viên theo tuần](https://aiva.vn/market/skills/ops-xep-ca-tuan) | `@Xếp ca nhân viên theo tuần` |
+<!-- cho-aiva:het -->
+
 Một gói cài vào Claude hoặc ChatGPT để nối với Aiva (aiva.vn) và đưa cả thư mục Agent/skill của bạn lên Kho Aiva, tự đóng phong bì chuẩn Aiva.
 
 > Repo này **sinh tự động** từ `petalia/aiva-fresh-foundation/plugins/aiva` bằng `scripts/plugin-aiva/build.py --publish`. Đừng sửa tay ở đây; sửa ở repo nguồn rồi đăng lại.

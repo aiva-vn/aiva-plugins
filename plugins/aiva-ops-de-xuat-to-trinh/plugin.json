@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-ops-de-xuat-to-trinh",
-  "version": "1.0.908747",
+  "version": "1.0.430197",
   "description": "Soạn tờ trình xin duyệt có căn cứ, so sánh phương án và dự toán đối chiếu được với nguồn, chưa thay người có quyền ra quyết định.",
   "author": {
     "name": "Aiva"

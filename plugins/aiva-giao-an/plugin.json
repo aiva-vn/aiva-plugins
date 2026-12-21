@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-giao-an",
-  "version": "1.0.184600",
+  "version": "1.0.734722",
   "description": "Từ chủ đề, người học và số phút, ra giáo án có mục tiêu làm được, hoạt động theo phút cộng đúng thời lượng, cách kiểm tra ngay trong buổi.",
   "author": {
     "name": "Aiva"

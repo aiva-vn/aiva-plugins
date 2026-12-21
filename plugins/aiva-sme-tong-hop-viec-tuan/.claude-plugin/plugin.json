@@ -1,7 +1,7 @@
 {
   "name": "aiva-sme-tong-hop-viec-tuan",
   "displayName": "Tổng hợp việc và báo cáo tuần",
-  "version": "1.0.854503",
+  "version": "1.0.803032",
   "description": "Tổng hợp việc tuần, tiến độ, kết quả, việc chậm, rủi ro và ưu tiên tuần sau từ danh sách công việc có bằng chứng.",
   "author": {
     "name": "Aiva",
