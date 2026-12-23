@@ -9,7 +9,7 @@
 
 Chưa biết chọn Agent nào? Hỏi: «Aiva ơi, tôi cần <việc>. Nên dùng Agent nào?»
 
-## Chọn Agent theo việc (112 Agent)
+## Chọn Agent theo việc (114 Agent)
 
 ### Bán hàng
 
@@ -147,11 +147,13 @@ Chưa biết chọn Agent nào? Hỏi: «Aiva ơi, tôi cần <việc>. Nên dù
 | Giúp bạn việc gì | Agent | Gọi |
 |---|---|---|
 | Từ bài viết hoặc ý bài, ra ba đề bài ảnh khác hướng nhau: câu lệnh vẽ chép dùng ngay, chữ trên ảnh, cỡ theo kênh, chỗ đặt logo; không tự thêm giá, ưu đãi, lời khen, chưa vẽ được thì nói rõ là chưa… | [Ảnh và banner cho bài đăng](https://aiva.vn/market/skills/mkt-anh-banner-bai-dang) | `@Ảnh và banner cho bài đăng` |
+| Kể chuyện đang phân vân, Ban cố vấn hỏi lại câu quyết định, đặt lại câu hỏi cho sắc, cho 2–3 hướng nghĩ kèm điều kiện đổi ý, việc làm trong 24 giờ và gợi ý nên mời chuyên gia nào vào Phòng trà. | [Ban cố vấn](https://aiva.vn/market/skills/ban-co-van) | `@Ban cố vấn` |
 | Từ danh sách hoá đơn chưa thu, chưa trả, ra bảng tuổi nợ 0–30, 31–60, 61–90, trên 90 ngày có phép cộng, thứ tự cần thu và khoản cần đối soát; ngày mốc lấy từ nguồn, không có thì chờ điền, không tự… | [Bảng tuổi nợ](https://aiva.vn/market/skills/fin-bang-tuoi-no) | `@Bảng tuổi nợ` |
 | Từ phiếu thu chi và bán hàng trong ngày, ra thu, chi, tồn từng quỹ có phép cộng, hàng bán và khoản lệch cần kiểm; không có tồn đầu thì không tính tồn cuối. | [Báo cáo cuối ngày](https://aiva.vn/market/skills/fin-bao-cao-cuoi-ngay) | `@Báo cáo cuối ngày` |
 | Từ dữ liệu bán hàng, ra doanh số từng người bán và từng mặt hàng có phép cộng, phần trăm so chỉ tiêu và ba điểm cần hỏi về số; dòng huỷ, trùng, mờ thì tách riêng, chỉ nêu số, không nhận xét con người. | [Báo cáo doanh số theo người, mặt hàng](https://aiva.vn/market/skills/sales-bao-cao-doanh-so) | `@Báo cáo doanh số theo người, mặt hàng` |
 | Từ số chi quảng cáo, tin nhắn và khách chốt của từng kênh, ra chi phí mỗi tin, mỗi khách có phép chia, kênh nên tăng hoặc giảm theo ngưỡng và số hai nơi ghi lệch; thiếu số thì để trống, không ước. | [Báo cáo marketing theo kênh](https://aiva.vn/market/skills/mkt-bao-cao-marketing) | `@Báo cáo marketing theo kênh` |
 | Từ đề, đáp án, bài làm và thang điểm, ra điểm đề xuất từng câu kèm lý do, lỗi hay gặp của lớp và nhận xét từng em; tên học sinh thay bằng mã, giáo viên duyệt điểm cuối. | [Chấm bài và nhận xét học sinh](https://aiva.vn/market/skills/daotao-cham-bai-nhan-xet) | `@Chấm bài và nhận xét học sinh` |
+| Gõ tên một chuyên gia có tiếng hoặc một nghề, nhận lời khuyên theo đúng cách nghĩ của người đó cho tình huống của bạn: nhận định sắc, câu hỏi quyết định, khung tư duy, điều kiện đổi ý và việc làm… | [Chuyên gia theo tên](https://aiva.vn/market/skills/chuyen-gia-theo-ten) | `@Chuyên gia theo tên` |
 | Từ tài liệu hoặc số liệu gốc, ra dàn ý, tiêu đề, chữ từng slide, gợi ý hình và lời nói đúng số phút trình bày; số nào trên slide cũng có nguồn, thiếu số thì ghi cần số, chưa có công cụ thì không tự… | [Dàn ý và chữ cho slide](https://aiva.vn/market/skills/ops-slide-trinh-bay) | `@Dàn ý và chữ cho slide` |
 | Từ hồ sơ mời thầu hoặc yêu cầu kỹ thuật, ra bảng yêu cầu có số trang và mục nguồn, bên mình đáp ứng hay chưa kèm phép so, các mốc hạn, mỗi yêu cầu một việc phải làm và câu hỏi làm rõ gửi bên mời… | [Đọc hồ sơ, yêu cầu ra danh sách việc](https://aiva.vn/market/skills/ops-doc-ho-so-yeu-cau) | `@Đọc hồ sơ, yêu cầu ra danh sách việc` |
 | Từ danh sách hoá đơn và sao kê đã che số tài khoản, ra bảng khớp có phép cộng theo chiều tiền, khoản tiền chưa có hoá đơn, khoản không rõ kèm số lệch và hoá đơn chưa thấy tiền; hai cách khớp thì ghi… | [Đối chiếu hoá đơn với sao kê](https://aiva.vn/market/skills/fin-doi-chieu-sao-ke) | `@Đối chiếu hoá đơn với sao kê` |

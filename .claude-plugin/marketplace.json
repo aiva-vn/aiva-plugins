@@ -15,6 +15,15 @@
       "description": "Plugin Aiva: nối Claude với không gian Aiva (Cầu MCP), đưa cả thư mục hoặc zip skill/Agent lên Kho riêng trong một câu, tự đóng phong bì chuẩn Aiva, gợi ý giao Agent cho nhân sự AI."
     },
     {
+      "name": "aiva-ban-co-van",
+      "displayName": "Ban cố vấn",
+      "source": "./plugins/aiva-ban-co-van",
+      "version": "1.0.529866",
+      "description": "Kể chuyện đang phân vân, Ban cố vấn hỏi lại câu quyết định, đặt lại câu hỏi cho sắc, cho 2–3 hướng nghĩ kèm điều kiện đổi ý, việc làm trong 24 giờ và gợi ý nên mời chuyên gia nào vào Phòng trà.",
+      "homepage": "https://aiva.vn/market/skills/ban-co-van",
+      "category": "khac"
+    },
+    {
       "name": "aiva-bao-cao-tuan",
       "displayName": "Báo cáo tuần từ bảng số",
       "source": "./plugins/aiva-bao-cao-tuan",
@@ -31,6 +40,15 @@
       "description": "Từ yêu cầu của khách, bảng giá và một báo giá cũ, ra báo giá đúng mẫu gửi được ngay; mục nào không có trong bảng giá thì vào 'Cần xác nhận thêm'.",
       "homepage": "https://aiva.vn/market/skills/quote-from-your-template",
       "category": "ban-hang"
+    },
+    {
+      "name": "aiva-chuyen-gia-theo-ten",
+      "displayName": "Chuyên gia theo tên",
+      "source": "./plugins/aiva-chuyen-gia-theo-ten",
+      "version": "1.0.165670",
+      "description": "Gõ tên một chuyên gia có tiếng hoặc một nghề, nhận lời khuyên theo đúng cách nghĩ của người đó cho tình huống của bạn: nhận định sắc, câu hỏi quyết định, khung tư duy, điều kiện đổi ý và việc làm…",
+      "homepage": "https://aiva.vn/market/skills/chuyen-gia-theo-ten",
+      "category": "khac"
     },
     {
       "name": "aiva-content-analyst",

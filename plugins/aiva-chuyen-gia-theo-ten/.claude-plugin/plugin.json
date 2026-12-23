@@ -1,0 +1,17 @@
+{
+  "name": "aiva-chuyen-gia-theo-ten",
+  "displayName": "Chuyên gia theo tên",
+  "version": "1.0.165670",
+  "description": "Gõ tên một chuyên gia có tiếng hoặc một nghề, nhận lời khuyên theo đúng cách nghĩ của người đó cho tình huống của bạn: nhận định sắc, câu hỏi quyết định, khung tư duy, điều kiện đổi ý và việc làm…",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/chuyen-gia-theo-ten",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

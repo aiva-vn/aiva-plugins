@@ -1,0 +1,17 @@
+{
+  "name": "aiva-ban-co-van",
+  "displayName": "Ban cố vấn",
+  "version": "1.0.529866",
+  "description": "Kể chuyện đang phân vân, Ban cố vấn hỏi lại câu quyết định, đặt lại câu hỏi cho sắc, cho 2–3 hướng nghĩ kèm điều kiện đổi ý, việc làm trong 24 giờ và gợi ý nên mời chuyên gia nào vào Phòng trà.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/ban-co-van",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}
