@@ -1,0 +1,17 @@
+{
+  "name": "aiva-mkt-bao-cao-marketing",
+  "displayName": "Báo cáo marketing theo kênh",
+  "version": "1.0.496321",
+  "description": "Từ số chi quảng cáo, tin nhắn và khách chốt của từng kênh, ra chi phí mỗi tin, mỗi khách có phép chia, kênh nên tăng hoặc giảm theo ngưỡng và số hai nơi ghi lệch; thiếu số thì để trống, không ước.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/mkt-bao-cao-marketing",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

@@ -159,12 +159,30 @@
       "category": "van-hanh"
     },
     {
+      "name": "aiva-fin-bang-tuoi-no",
+      "displayName": "Bảng tuổi nợ",
+      "source": "./plugins/aiva-fin-bang-tuoi-no",
+      "version": "1.0.711275",
+      "description": "Từ danh sách hoá đơn chưa thu, chưa trả, ra bảng tuổi nợ 0–30, 31–60, 61–90, trên 90 ngày có phép cộng, thứ tự cần thu và khoản cần đối soát; ngày mốc lấy từ nguồn, không có thì chờ điền, không tự…",
+      "homepage": "https://aiva.vn/market/skills/fin-bang-tuoi-no",
+      "category": "khac"
+    },
+    {
       "name": "aiva-fin-bao-cao-cuoi-ngay",
       "displayName": "Báo cáo cuối ngày",
       "source": "./plugins/aiva-fin-bao-cao-cuoi-ngay",
       "version": "1.0.651187",
       "description": "Từ phiếu thu chi và bán hàng trong ngày, ra thu, chi, tồn từng quỹ có phép cộng, hàng bán và khoản lệch cần kiểm; không có tồn đầu thì không tính tồn cuối.",
       "homepage": "https://aiva.vn/market/skills/fin-bao-cao-cuoi-ngay",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-fin-doi-chieu-sao-ke",
+      "displayName": "Đối chiếu hoá đơn với sao kê",
+      "source": "./plugins/aiva-fin-doi-chieu-sao-ke",
+      "version": "1.0.151058",
+      "description": "Từ danh sách hoá đơn và sao kê đã che số tài khoản, ra bảng khớp có phép cộng theo chiều tiền, khoản tiền chưa có hoá đơn, khoản không rõ kèm số lệch và hoá đơn chưa thấy tiền; hai cách khớp thì ghi…",
+      "homepage": "https://aiva.vn/market/skills/fin-doi-chieu-sao-ke",
       "category": "khac"
     },
     {
@@ -192,6 +210,15 @@
       "version": "1.0.740437",
       "description": "Từ định mức và giá đầu vào, ra giá thành từng dòng có hao hụt, hai phương án giá ghi rõ cách tính lợi nhuận và bảng chuyển sang báo giá; chỗ chưa chắc thì đánh dấu để đo lại, không tự điền.",
       "homepage": "https://aiva.vn/market/skills/fin-gia-thanh-du-toan",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-fin-ho-so-thue-thang",
+      "displayName": "Gom chứng từ thuế tháng",
+      "source": "./plugins/aiva-fin-ho-so-thue-thang",
+      "version": "1.0.300454",
+      "description": "Từ hoá đơn mua vào, bán ra và sổ của tháng, ra bảng kê đã xếp có phép cộng, chứng từ còn thiếu, chỗ cần kiểm và câu hỏi gửi kế toán thuế; không tính thuế phải nộp, không tự thêm giấy tờ theo luật.",
+      "homepage": "https://aiva.vn/market/skills/fin-ho-so-thue-thang",
       "category": "khac"
     },
     {
@@ -330,6 +357,15 @@
       "category": "marketing"
     },
     {
+      "name": "aiva-mkt-bao-cao-marketing",
+      "displayName": "Báo cáo marketing theo kênh",
+      "source": "./plugins/aiva-mkt-bao-cao-marketing",
+      "version": "1.0.496321",
+      "description": "Từ số chi quảng cáo, tin nhắn và khách chốt của từng kênh, ra chi phí mỗi tin, mỗi khách có phép chia, kênh nên tăng hoặc giảm theo ngưỡng và số hai nơi ghi lệch; thiếu số thì để trống, không ước.",
+      "homepage": "https://aiva.vn/market/skills/mkt-bao-cao-marketing",
+      "category": "khac"
+    },
+    {
       "name": "aiva-mkt-email-cham-khach",
       "displayName": "Thư chăm khách đúng quyền liên hệ",
       "source": "./plugins/aiva-mkt-email-cham-khach",
@@ -465,6 +501,15 @@
       "category": "van-hanh"
     },
     {
+      "name": "aiva-ops-doc-ho-so-yeu-cau",
+      "displayName": "Đọc hồ sơ, yêu cầu ra danh sách việc",
+      "source": "./plugins/aiva-ops-doc-ho-so-yeu-cau",
+      "version": "1.0.192137",
+      "description": "Từ hồ sơ mời thầu hoặc yêu cầu kỹ thuật, ra bảng yêu cầu có số trang và mục nguồn, bên mình đáp ứng hay chưa kèm phép so, các mốc hạn, mỗi yêu cầu một việc phải làm và câu hỏi làm rõ gửi bên mời…",
+      "homepage": "https://aiva.vn/market/skills/ops-doc-ho-so-yeu-cau",
+      "category": "khac"
+    },
+    {
       "name": "aiva-ops-don-hang-tu-tin-nhan",
       "displayName": "Lên đơn hàng từ tin nhắn và ảnh phiếu",
       "source": "./plugins/aiva-ops-don-hang-tu-tin-nhan",
@@ -501,6 +546,15 @@
       "category": "van-hanh"
     },
     {
+      "name": "aiva-ops-kiem-ton-han-dung",
+      "displayName": "Kiểm tồn và hạn dùng",
+      "source": "./plugins/aiva-ops-kiem-ton-han-dung",
+      "version": "1.0.861442",
+      "description": "So tồn trên sổ với số đếm thật, ra bảng lệch có tiền lệch, lô đã hết hạn và sắp hết hạn, mã sắp thiếu so với mức tối thiểu và ba việc cần chốt; mã chưa đếm không coi là 0, không tự sửa sổ.",
+      "homepage": "https://aiva.vn/market/skills/ops-kiem-ton-han-dung",
+      "category": "khac"
+    },
+    {
       "name": "aiva-ops-nhac-nop-bao-cao",
       "displayName": "Nhắc nộp báo cáo đúng hạn",
       "source": "./plugins/aiva-ops-nhac-nop-bao-cao",
@@ -525,6 +579,24 @@
       "version": "1.0.66989",
       "description": "Từ cách đang làm, kể miệng cũng được, ra quy trình một trang có người làm, dấu hiệu xong từng bước và bảng kiểm dán tại chỗ; bước nào suy ra thêm đều ghi «đề xuất».",
       "homepage": "https://aiva.vn/market/skills/ops-quy-trinh-checklist",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-ops-slide-trinh-bay",
+      "displayName": "Dàn ý và chữ cho slide",
+      "source": "./plugins/aiva-ops-slide-trinh-bay",
+      "version": "1.0.884212",
+      "description": "Từ tài liệu hoặc số liệu gốc, ra dàn ý, tiêu đề, chữ từng slide, gợi ý hình và lời nói đúng số phút trình bày; số nào trên slide cũng có nguồn, thiếu số thì ghi cần số, chưa có công cụ thì không tự…",
+      "homepage": "https://aiva.vn/market/skills/ops-slide-trinh-bay",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-ops-so-sanh-bao-gia-ncc",
+      "displayName": "So sánh báo giá nhà cung cấp",
+      "source": "./plugins/aiva-ops-so-sanh-bao-gia-ncc",
+      "version": "1.0.990889",
+      "description": "Từ các báo giá mỗi bên một kiểu, ra bảng quy về cùng đơn vị và cùng số lượng cần mua, tổng phải trả gồm phí thêm, điều kiện khác nhau và câu hỏi lại từng bên; không chọn thay người duyệt, chỗ thiếu…",
+      "homepage": "https://aiva.vn/market/skills/ops-so-sanh-bao-gia-ncc",
       "category": "khac"
     },
     {
@@ -555,6 +627,15 @@
       "category": "tai-chinh"
     },
     {
+      "name": "aiva-sales-bao-cao-doanh-so",
+      "displayName": "Báo cáo doanh số theo người, mặt hàng",
+      "source": "./plugins/aiva-sales-bao-cao-doanh-so",
+      "version": "1.0.43844",
+      "description": "Từ dữ liệu bán hàng, ra doanh số từng người bán và từng mặt hàng có phép cộng, phần trăm so chỉ tiêu và ba điểm cần hỏi về số; dòng huỷ, trùng, mờ thì tách riêng, chỉ nêu số, không nhận xét con người.",
+      "homepage": "https://aiva.vn/market/skills/sales-bao-cao-doanh-so",
+      "category": "khac"
+    },
+    {
       "name": "aiva-sales-bao-gia-theo-mau",
       "displayName": "Báo giá theo mẫu doanh nghiệp",
       "source": "./plugins/aiva-sales-bao-gia-theo-mau",
@@ -580,6 +661,24 @@
       "description": "Email chào hàng B2B từ brief chào hàng cho người phụ trách. Dùng khi cần xử lý việc “Email chào hàng khách mới” và bàn giao bản nháp có căn cứ.",
       "homepage": "https://aiva.vn/market/skills/sales-email-chao-hang-b2b",
       "category": "ban-hang"
+    },
+    {
+      "name": "aiva-sales-ghi-lich-su-khach",
+      "displayName": "Ghi lịch sử làm việc với khách",
+      "source": "./plugins/aiva-sales-ghi-lich-su-khach",
+      "version": "1.0.11055",
+      "description": "Từ ghi chú cuộc gọi, đoạn chat Zalo, sổ tay, ra tóm tắt từng khách, việc hẹn kế tiếp có người làm và hạn, cùng các dòng đề xuất ghi vào Khách hàng; chưa ghi gì tới khi người dùng xác nhận.",
+      "homepage": "https://aiva.vn/market/skills/sales-ghi-lich-su-khach",
+      "category": "khac"
+    },
+    {
+      "name": "aiva-sales-hop-dong-theo-mau",
+      "displayName": "Soạn hợp đồng, phụ lục theo mẫu",
+      "source": "./plugins/aiva-sales-hop-dong-theo-mau",
+      "version": "1.0.907689",
+      "description": "Từ mẫu hợp đồng hoặc phụ lục của công ty, ra bản đã điền đủ ô, tính đúng giá trị, chỉ áp các đổi đã có người đồng ý, kèm bảng chỗ đã đổi, việc người phụ trách phải quyết và chỗ còn thiếu; không tự…",
+      "homepage": "https://aiva.vn/market/skills/sales-hop-dong-theo-mau",
+      "category": "khac"
     },
     {
       "name": "aiva-sales-khach-nen-goi-hom-nay",

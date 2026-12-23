@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-ops-slide-trinh-bay",
+  "version": "1.0.884212",
+  "description": "Từ tài liệu hoặc số liệu gốc, ra dàn ý, tiêu đề, chữ từng slide, gợi ý hình và lời nói đúng số phút trình bày; số nào trên slide cũng có nguồn, thiếu số thì ghi cần số, chưa có công cụ thì không tự…",
+  "author": {
+    "name": "Aiva"
+  }
+}

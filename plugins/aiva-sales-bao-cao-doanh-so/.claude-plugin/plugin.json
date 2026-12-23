@@ -1,0 +1,17 @@
+{
+  "name": "aiva-sales-bao-cao-doanh-so",
+  "displayName": "Báo cáo doanh số theo người, mặt hàng",
+  "version": "1.0.43844",
+  "description": "Từ dữ liệu bán hàng, ra doanh số từng người bán và từng mặt hàng có phép cộng, phần trăm so chỉ tiêu và ba điểm cần hỏi về số; dòng huỷ, trùng, mờ thì tách riêng, chỉ nêu số, không nhận xét con người.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/sales-bao-cao-doanh-so",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

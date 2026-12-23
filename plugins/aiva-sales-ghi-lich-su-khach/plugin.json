@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-sales-ghi-lich-su-khach",
+  "version": "1.0.11055",
+  "description": "Từ ghi chú cuộc gọi, đoạn chat Zalo, sổ tay, ra tóm tắt từng khách, việc hẹn kế tiếp có người làm và hạn, cùng các dòng đề xuất ghi vào Khách hàng; chưa ghi gì tới khi người dùng xác nhận.",
+  "author": {
+    "name": "Aiva"
+  }
+}

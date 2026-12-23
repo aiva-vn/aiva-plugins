@@ -1,0 +1,17 @@
+{
+  "name": "aiva-fin-ho-so-thue-thang",
+  "displayName": "Gom chứng từ thuế tháng",
+  "version": "1.0.300454",
+  "description": "Từ hoá đơn mua vào, bán ra và sổ của tháng, ra bảng kê đã xếp có phép cộng, chứng từ còn thiếu, chỗ cần kiểm và câu hỏi gửi kế toán thuế; không tính thuế phải nộp, không tự thêm giấy tờ theo luật.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/fin-ho-so-thue-thang",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

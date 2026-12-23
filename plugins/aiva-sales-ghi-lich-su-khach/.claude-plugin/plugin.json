@@ -1,0 +1,17 @@
+{
+  "name": "aiva-sales-ghi-lich-su-khach",
+  "displayName": "Ghi lịch sử làm việc với khách",
+  "version": "1.0.11055",
+  "description": "Từ ghi chú cuộc gọi, đoạn chat Zalo, sổ tay, ra tóm tắt từng khách, việc hẹn kế tiếp có người làm và hạn, cùng các dòng đề xuất ghi vào Khách hàng; chưa ghi gì tới khi người dùng xác nhận.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/sales-ghi-lich-su-khach",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

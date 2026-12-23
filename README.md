@@ -3,13 +3,13 @@
 <!-- cho-aiva:bat-dau -->
 ## Dùng nhanh nhất
 
-1. Nối Aiva một lần: dán câu `kết nối plugin này cho tôi https://aiva.vn/api/public/bridge` vào Claude hoặc ChatGPT.
+1. Nối Aiva một lần: dán câu `cài cho tôi plugin này https://aiva.vn/api/public/bridge nhé` vào Claude hoặc ChatGPT.
 2. Gọi tên Agent bạn cần, ví dụ «@<tên Agent> viết giúp tôi …». Đã nối Aiva thì không cần cài riêng từng Agent.
 3. Kết quả về trang Kết quả trong Aiva để bạn xem và duyệt.
 
 Chưa biết chọn Agent nào? Hỏi: «Aiva ơi, tôi cần <việc>. Nên dùng Agent nào?»
 
-## Chọn Agent theo việc (101 Agent)
+## Chọn Agent theo việc (112 Agent)
 
 ### Bán hàng
 
@@ -147,13 +147,24 @@ Chưa biết chọn Agent nào? Hỏi: «Aiva ơi, tôi cần <việc>. Nên dù
 | Giúp bạn việc gì | Agent | Gọi |
 |---|---|---|
 | Từ bài viết hoặc ý bài, ra ba đề bài ảnh khác hướng nhau: câu lệnh vẽ chép dùng ngay, chữ trên ảnh, cỡ theo kênh, chỗ đặt logo; không tự thêm giá, ưu đãi, lời khen, chưa vẽ được thì nói rõ là chưa… | [Ảnh và banner cho bài đăng](https://aiva.vn/market/skills/mkt-anh-banner-bai-dang) | `@Ảnh và banner cho bài đăng` |
+| Từ danh sách hoá đơn chưa thu, chưa trả, ra bảng tuổi nợ 0–30, 31–60, 61–90, trên 90 ngày có phép cộng, thứ tự cần thu và khoản cần đối soát; ngày mốc lấy từ nguồn, không có thì chờ điền, không tự… | [Bảng tuổi nợ](https://aiva.vn/market/skills/fin-bang-tuoi-no) | `@Bảng tuổi nợ` |
 | Từ phiếu thu chi và bán hàng trong ngày, ra thu, chi, tồn từng quỹ có phép cộng, hàng bán và khoản lệch cần kiểm; không có tồn đầu thì không tính tồn cuối. | [Báo cáo cuối ngày](https://aiva.vn/market/skills/fin-bao-cao-cuoi-ngay) | `@Báo cáo cuối ngày` |
+| Từ dữ liệu bán hàng, ra doanh số từng người bán và từng mặt hàng có phép cộng, phần trăm so chỉ tiêu và ba điểm cần hỏi về số; dòng huỷ, trùng, mờ thì tách riêng, chỉ nêu số, không nhận xét con người. | [Báo cáo doanh số theo người, mặt hàng](https://aiva.vn/market/skills/sales-bao-cao-doanh-so) | `@Báo cáo doanh số theo người, mặt hàng` |
+| Từ số chi quảng cáo, tin nhắn và khách chốt của từng kênh, ra chi phí mỗi tin, mỗi khách có phép chia, kênh nên tăng hoặc giảm theo ngưỡng và số hai nơi ghi lệch; thiếu số thì để trống, không ước. | [Báo cáo marketing theo kênh](https://aiva.vn/market/skills/mkt-bao-cao-marketing) | `@Báo cáo marketing theo kênh` |
 | Từ đề, đáp án, bài làm và thang điểm, ra điểm đề xuất từng câu kèm lý do, lỗi hay gặp của lớp và nhận xét từng em; tên học sinh thay bằng mã, giáo viên duyệt điểm cuối. | [Chấm bài và nhận xét học sinh](https://aiva.vn/market/skills/daotao-cham-bai-nhan-xet) | `@Chấm bài và nhận xét học sinh` |
+| Từ tài liệu hoặc số liệu gốc, ra dàn ý, tiêu đề, chữ từng slide, gợi ý hình và lời nói đúng số phút trình bày; số nào trên slide cũng có nguồn, thiếu số thì ghi cần số, chưa có công cụ thì không tự… | [Dàn ý và chữ cho slide](https://aiva.vn/market/skills/ops-slide-trinh-bay) | `@Dàn ý và chữ cho slide` |
+| Từ hồ sơ mời thầu hoặc yêu cầu kỹ thuật, ra bảng yêu cầu có số trang và mục nguồn, bên mình đáp ứng hay chưa kèm phép so, các mốc hạn, mỗi yêu cầu một việc phải làm và câu hỏi làm rõ gửi bên mời… | [Đọc hồ sơ, yêu cầu ra danh sách việc](https://aiva.vn/market/skills/ops-doc-ho-so-yeu-cau) | `@Đọc hồ sơ, yêu cầu ra danh sách việc` |
+| Từ danh sách hoá đơn và sao kê đã che số tài khoản, ra bảng khớp có phép cộng theo chiều tiền, khoản tiền chưa có hoá đơn, khoản không rõ kèm số lệch và hoá đơn chưa thấy tiền; hai cách khớp thì ghi… | [Đối chiếu hoá đơn với sao kê](https://aiva.vn/market/skills/fin-doi-chieu-sao-ke) | `@Đối chiếu hoá đơn với sao kê` |
+| Từ ghi chú cuộc gọi, đoạn chat Zalo, sổ tay, ra tóm tắt từng khách, việc hẹn kế tiếp có người làm và hạn, cùng các dòng đề xuất ghi vào Khách hàng; chưa ghi gì tới khi người dùng xác nhận. | [Ghi lịch sử làm việc với khách](https://aiva.vn/market/skills/sales-ghi-lich-su-khach) | `@Ghi lịch sử làm việc với khách` |
 | Từ định mức và giá đầu vào, ra giá thành từng dòng có hao hụt, hai phương án giá ghi rõ cách tính lợi nhuận và bảng chuyển sang báo giá; chỗ chưa chắc thì đánh dấu để đo lại, không tự điền. | [Giá thành và dự toán theo định mức](https://aiva.vn/market/skills/fin-gia-thanh-du-toan) | `@Giá thành và dự toán theo định mức` |
 | Từ các báo cáo đã nộp, ra một bản: ai chưa nộp, phần trăm so mục tiêu, số lệch nhau giữa hai bộ phận và ba việc cần quyết; không điền số thay người chưa nộp. | [Gom báo cáo các bộ phận](https://aiva.vn/market/skills/ops-gom-bao-cao-bo-phan) | `@Gom báo cáo các bộ phận` |
+| Từ hoá đơn mua vào, bán ra và sổ của tháng, ra bảng kê đã xếp có phép cộng, chứng từ còn thiếu, chỗ cần kiểm và câu hỏi gửi kế toán thuế; không tính thuế phải nộp, không tự thêm giấy tờ theo luật. | [Gom chứng từ thuế tháng](https://aiva.vn/market/skills/fin-ho-so-thue-thang) | `@Gom chứng từ thuế tháng` |
+| So tồn trên sổ với số đếm thật, ra bảng lệch có tiền lệch, lô đã hết hạn và sắp hết hạn, mã sắp thiếu so với mức tối thiểu và ba việc cần chốt; mã chưa đếm không coi là 0, không tự sửa sổ. | [Kiểm tồn và hạn dùng](https://aiva.vn/market/skills/ops-kiem-ton-han-dung) | `@Kiểm tồn và hạn dùng` |
 | Từ tin Zalo và ảnh phiếu, ra phiếu xác nhận gửi khách, phiếu xuất kho và bảng nhập phần mềm; khách sửa đơn thì theo tin sau, chữ không rõ thì hỏi lại, không đoán. | [Lên đơn hàng từ tin nhắn và ảnh phiếu](https://aiva.vn/market/skills/ops-don-hang-tu-tin-nhan) | `@Lên đơn hàng từ tin nhắn và ảnh phiếu` |
 | Từ mô tả và số liệu, ra biên bản sự cố, giả thuyết gốc có bằng chứng hai chiều và việc chặn lặp lại có cách kiểm; chưa thử thì không kết luận. | [Phân tích lỗi, sự cố](https://aiva.vn/market/skills/ops-phan-tich-su-co) | `@Phân tích lỗi, sự cố` |
+| Từ các báo giá mỗi bên một kiểu, ra bảng quy về cùng đơn vị và cùng số lượng cần mua, tổng phải trả gồm phí thêm, điều kiện khác nhau và câu hỏi lại từng bên; không chọn thay người duyệt, chỗ thiếu… | [So sánh báo giá nhà cung cấp](https://aiva.vn/market/skills/ops-so-sanh-bao-gia-ncc) | `@So sánh báo giá nhà cung cấp` |
 | Từ bảng giá, chính sách và câu khách hay hỏi, ra sổ tay trả lời có căn cứ từng câu, câu không được hứa, khi nào chuyển người và năm tình huống luyện; câu chưa có căn cứ thì gom lại để chủ quyết. | [Sổ tay trả lời khách cho cả đội](https://aiva.vn/market/skills/sales-so-tay-tra-loi) | `@Sổ tay trả lời khách cho cả đội` |
+| Từ mẫu hợp đồng hoặc phụ lục của công ty, ra bản đã điền đủ ô, tính đúng giá trị, chỉ áp các đổi đã có người đồng ý, kèm bảng chỗ đã đổi, việc người phụ trách phải quyết và chỗ còn thiếu; không tự… | [Soạn hợp đồng, phụ lục theo mẫu](https://aiva.vn/market/skills/sales-hop-dong-theo-mau) | `@Soạn hợp đồng, phụ lục theo mẫu` |
 | Soạn tin trả lời khách theo đúng tài liệu hướng dẫn của công ty; lỗi tài liệu không có thì lập phiếu chuyển kỹ sư, không đoán cách sửa. | [Trả lời yêu cầu hỗ trợ kỹ thuật](https://aiva.vn/market/skills/ops-tra-loi-ho-tro-ky-thuat) | `@Trả lời yêu cầu hỗ trợ kỹ thuật` |
 | Từ cách đang làm, kể miệng cũng được, ra quy trình một trang có người làm, dấu hiệu xong từng bước và bảng kiểm dán tại chỗ; bước nào suy ra thêm đều ghi «đề xuất». | [Viết quy trình và bảng kiểm](https://aiva.vn/market/skills/ops-quy-trinh-checklist) | `@Viết quy trình và bảng kiểm` |
 <!-- cho-aiva:het -->
