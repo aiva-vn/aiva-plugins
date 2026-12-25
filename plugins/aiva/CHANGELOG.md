@@ -6,6 +6,19 @@ Luật đánh số (ADR-025 §3, V1):
 - Bỏ hoặc đổi nghĩa lệnh, công cụ → tăng bản chính. Cầu vẫn nhận bản cũ ít nhất 90 ngày.
 - `version` trong `.claude-plugin/plugin.json` và `plugin.json` luôn cùng số với `PLUGIN_AIVA.latest` (`src/transports/phong-bi-nhap.ts`).
 
+## 1.3.1 · 25/12/2026 (L60-NT1 · L27)
+- `xuong-nhan-su-ai` 3.0.4 → **3.0.5**, `tuyen-nhan-su-full` 0.4.4 → **0.4.5**: trạng thái nghiệm thu và số bản không còn nằm trong tên Agent; Aiva hiện trạng thái đó ở chip riêng.
+- Skill `aiva-dong-bo`: chữ số bản plugin.
+
+## 1.3.0 · 23/12/2026 (SP-146 H3 · L33)
+- `aiva-dong-goi-plugin` 1.2.0 → **1.3.0**: thêm đường E, nâng cấp một Agent đang dùng cho đúng ý người dùng. Tệp mới `references/nang-cap-agent.md` có 5 bước: đọc trước, chốt chỗ đổi, sửa và chạy lại, kiểm phần cũ, đưa về Aiva.
+- Skill `aiva-dong-bo`: chữ số bản plugin.
+
+## 1.2.0 · 23/12/2026 (SP-146 G7 · L33)
+- `aiva-dong-goi-plugin` 1.1.1 → **1.2.0**: thêm đường D, chuyển một Agent đang dùng ở n8n, ChatGPT, Claude hay nơi khác về Aiva. Tệp mới `references/chuyen-agent-ve-aiva.md` có 7 bước: lấy chất liệu, đọc ngược, hỏi phần thiếu, chốt cách chuyển, viết, so với bài cũ, bàn giao.
+- Skill `aiva-dong-bo`: chữ số bản plugin.
+- Gói 1.1.2 vẫn giữ trên web để link cũ còn mở được.
+
 ## 1.1.2 · 21/12/2026 (CHỢ-3 · C-190)
 - Gói tải về nay đúng như nguồn sau CHỢ-1 (#3666): Agent chỉ dặn gọi những công cụ Cầu đang có, và chữ trong Agent theo đúng luật hai chợ.
 - Bản Agent trong gói: `aiva-core` 1.0.10, `xuong-nhan-su-ai` 3.0.4, `tuyen-nhan-su-full` 0.4.4, `tuyen-1-nhan-su` 1.0.2, `aiva-dong-goi-plugin` 1.1.1.

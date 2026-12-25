@@ -1,9 +1,9 @@
 ---
 name: aiva-dong-goi-plugin
-description: "Dùng khi muốn TẠO MỘT AGENT MỚI: từ một quy trình, câu lệnh, kiến thức, kỹ năng đã ghi (record), hoặc từ địa chỉ một MCP server (https://…/mcp). Agent vào Kho riêng, gắn cho nhân sự (có sẵn hoặc tuyển mới) và giao luôn việc đầu tiên; xuất được bản tải lên ChatGPT/Claude."
+description: "Dùng khi muốn TẠO MỘT AGENT MỚI: từ một quy trình, câu lệnh, kiến thức, kỹ năng đã ghi (record), từ địa chỉ một MCP server (https://…/mcp), hoặc CHUYỂN một Agent đang dùng ở n8n, ChatGPT, Claude hay nơi khác về Aiva, hoặc NÂNG CẤP một Agent đang dùng cho đúng ý. Agent vào Kho riêng, gắn cho nhân sự (có sẵn hoặc tuyển mới) và giao luôn việc đầu tiên; xuất được bản tải lên ChatGPT/Claude."
 metadata:
   aiva:
-    version: "1.1.1"
+    version: "1.3.0"
     output:
       kind: page
       template: page.report
@@ -12,10 +12,12 @@ metadata:
 
 # Tạo Agent mới (Agent hệ thống · có sẵn, không cần cài)
 
-## Ba đường vào (hỏi 1 câu nếu chưa rõ)
+## Năm đường vào (hỏi 1 câu nếu chưa rõ)
 - **A · Từ chất liệu:** quy trình, câu lệnh, kiến thức, kỹ năng đã ghi → làm theo «Các bước» bên dưới, rồi đưa Agent vào Kho bằng `import_skill` (gửi trọn SKILL.md + references).
 - **B · Từ địa chỉ MCP server** (người dùng dán `https://…`, nói «nối công cụ…», «tạo Agent từ MCP»): việc này làm trong chat Trợ lý Aiva trên aiva.vn (dán địa chỉ vào chat ở đó). Kết nối Claude/ChatGPT không nhận địa chỉ máy chủ. **Không xin, không nhận khoá API, mật khẩu, token.** Bỏ qua «Các bước» A.
 - **C · Không nối Aiva:** làm như A, xuất tệp để người dùng tự tải lên.
+- **D · Chuyển Agent đang có ở nơi khác** (người dùng nhắc n8n, GPT của tôi, Claude Project, link một Agent, «chuyển về Aiva»): đọc hết `references/chuyen-agent-ve-aiva.md` rồi làm theo 7 bước ở đó: lấy chất liệu, đọc ngược, hỏi phần thiếu, chốt cách chuyển, viết, so với bài cũ, bàn giao. Không viết Agent khi mới chỉ có một cái link.
+- **E · Nâng cấp Agent đang dùng** (đề bài «Nâng cấp Agent…», hoặc người dùng chê kết quả và muốn đổi cách làm): đọc hết `references/nang-cap-agent.md` rồi làm theo 5 bước ở đó. Chỉ đưa về Aiva khi người dùng đã nói «đúng ý».
 
 ## Kết thúc bắt buộc · gắn nhân sự + việc đầu tiên (A và B, khi nối Aiva)
 Sau khi Agent đã vào Kho (có `slug`), hỏi đúng 1 câu: «Giao Agent này cho ai? (1) <tên nhân sự có sẵn hợp nhất> · (2) tuyển 1 nhân sự mới · (3) để trong Kho». Đọc `list_staff` để gợi ý người hợp nhất.
