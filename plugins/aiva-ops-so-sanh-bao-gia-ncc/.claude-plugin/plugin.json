@@ -1,7 +1,7 @@
 {
   "name": "aiva-ops-so-sanh-bao-gia-ncc",
   "displayName": "So sánh báo giá nhà cung cấp",
-  "version": "1.0.990889",
+  "version": "1.0.695445",
   "description": "Từ các báo giá mỗi bên một kiểu, ra bảng quy về cùng đơn vị và cùng số lượng cần mua, tổng phải trả gồm phí thêm, điều kiện khác nhau và câu hỏi lại từng bên; không chọn thay người duyệt, chỗ thiếu…",
   "author": {
     "name": "Aiva",

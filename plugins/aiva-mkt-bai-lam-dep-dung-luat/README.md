@@ -1,6 +1,6 @@
 # Bài làm đẹp đúng luật quảng cáo
 
-Soạn nháp bài giới thiệu dịch vụ làm đẹp từ phiếu dịch vụ và ảnh bạn được phép dùng. Agent kiểm căn cứ từng câu, loại ảnh trước–sau, câu so sánh và câu hứa hiệu quả, kèm lý do.
+Soạn nháp bài giới thiệu dịch vụ làm đẹp từ phiếu dịch vụ và ảnh bạn được phép dùng. Agent kiểm căn cứ từng câu, loại ảnh trước–sau, câu so sánh và câu hứa hiệu quả, kèm lý do. Agent không xác nhận…
 
 Đây là một Agent của Aiva, đóng gói thành plugin để bạn cài thẳng trong Claude hoặc ChatGPT. Plugin chỉ là lối vào: hướng dẫn, mẫu và tệp của Agent nằm trên Aiva và được gửi về lúc chạy qua connector **aiva**.
 

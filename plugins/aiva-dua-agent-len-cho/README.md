@@ -1,6 +1,6 @@
 # Đưa Agent lên Chợ
 
-Trước khi đăng bán một Agent lên Chợ: đọc hướng dẫn, tệp mẫu và kết quả mẫu của Agent, chỉ ra từng chỗ còn tên công ty, người, số điện thoại, email, kho, nhà cung cấp, số liệu riêng và đề xuất ô…
+Trước khi đăng bán một Agent lên Chợ: đọc hướng dẫn, tệp mẫu và kết quả mẫu của Agent, chỉ ra từng chỗ còn tên công ty, người, số điện thoại, email, kho, nhà cung cấp, số liệu riêng và đề xuất ô điền…
 
 Đây là một Agent của Aiva, đóng gói thành plugin để bạn cài thẳng trong Claude hoặc ChatGPT. Plugin chỉ là lối vào: hướng dẫn, mẫu và tệp của Agent nằm trên Aiva và được gửi về lúc chạy qua connector **aiva**.
 

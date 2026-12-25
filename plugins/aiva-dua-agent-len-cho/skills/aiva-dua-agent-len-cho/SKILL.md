@@ -1,6 +1,6 @@
 ---
 name: aiva-dua-agent-len-cho
-description: "Đưa Agent lên Chợ — Agent của Aiva. Trước khi đăng bán một Agent lên Chợ: đọc hướng dẫn, tệp mẫu và kết quả mẫu của Agent, chỉ ra từng chỗ còn tên công ty, người, số điện thoại, email, kho, nhà cung cấp, số liệu riêng và đề xuất ô… Dùng khi người dùng gọi «@Đưa Agent lên Chợ», gõ /aiva-dua-agent-len-cho, hoặc cần đúng việc này."
+description: "Đưa Agent lên Chợ — Agent của Aiva. Trước khi đăng bán một Agent lên Chợ: đọc hướng dẫn, tệp mẫu và kết quả mẫu của Agent, chỉ ra từng chỗ còn tên công ty, người, số điện thoại, email, kho, nhà cung cấp, số liệu riêng và đề xuất ô điền… Dùng khi người dùng gọi «@Đưa Agent lên Chợ», gõ /aiva-dua-agent-len-cho, hoặc cần đúng việc này."
 ---
 
 # Đưa Agent lên Chợ

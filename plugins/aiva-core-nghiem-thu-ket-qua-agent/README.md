@@ -1,6 +1,6 @@
 # Nghiệm thu kết quả
 
-Nghiệm thu kết quả: đưa vào một kết quả (bài viết, báo cáo, báo giá, bảng tính, lịch, kế hoạch, kết quả của Agent khác) cùng đề bài gốc, nhận phiếu nghiệm thu chấm từng tiêu chí có bằng chứng và…
+Nghiệm thu kết quả: đưa vào một kết quả (bài viết, báo cáo, báo giá, bảng tính, lịch, kế hoạch, kết quả của Agent khác) cùng đề bài gốc, nhận phiếu nghiệm thu chấm từng tiêu chí có bằng chứng và phán…
 
 Đây là một Agent của Aiva, đóng gói thành plugin để bạn cài thẳng trong Claude hoặc ChatGPT. Plugin chỉ là lối vào: hướng dẫn, mẫu và tệp của Agent nằm trên Aiva và được gửi về lúc chạy qua connector **aiva**.
 

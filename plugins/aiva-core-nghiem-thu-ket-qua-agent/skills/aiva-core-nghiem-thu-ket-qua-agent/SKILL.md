@@ -1,6 +1,6 @@
 ---
 name: aiva-core-nghiem-thu-ket-qua-agent
-description: "Nghiệm thu kết quả — Agent của Aiva. Nghiệm thu kết quả: đưa vào một kết quả (bài viết, báo cáo, báo giá, bảng tính, lịch, kế hoạch, kết quả của Agent khác) cùng đề bài gốc, nhận phiếu nghiệm thu chấm từng tiêu chí có bằng chứng và… Dùng khi người dùng gọi «@Nghiệm thu kết quả», gõ /aiva-core-nghiem-thu-ket-qua-agent, hoặc cần đúng việc này."
+description: "Nghiệm thu kết quả — Agent của Aiva. Nghiệm thu kết quả: đưa vào một kết quả (bài viết, báo cáo, báo giá, bảng tính, lịch, kế hoạch, kết quả của Agent khác) cùng đề bài gốc, nhận phiếu nghiệm thu chấm từng tiêu chí có bằng chứng và phán… Dùng khi người dùng gọi «@Nghiệm thu kết quả», gõ /aiva-core-nghiem-thu-ket-qua-agent, hoặc cần đúng việc này."
 ---
 
 # Nghiệm thu kết quả

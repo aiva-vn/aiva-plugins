@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiva-fin-doi-chieu-sao-ke",
-  "version": "1.0.151058",
+  "version": "1.0.766539",
   "description": "Từ danh sách hoá đơn và sao kê đã che số tài khoản, ra bảng khớp có phép cộng theo chiều tiền, khoản tiền chưa có hoá đơn, khoản không rõ kèm số lệch và hoá đơn chưa thấy tiền; hai cách khớp thì ghi…",
   "author": {
     "name": "Aiva"

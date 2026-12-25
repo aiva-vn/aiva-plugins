@@ -1,8 +1,8 @@
 {
   "name": "aiva-mkt-bai-lam-dep-dung-luat",
   "displayName": "Bài làm đẹp đúng luật quảng cáo",
-  "version": "1.0.29342",
-  "description": "Soạn nháp bài giới thiệu dịch vụ làm đẹp từ phiếu dịch vụ và ảnh bạn được phép dùng. Agent kiểm căn cứ từng câu, loại ảnh trước–sau, câu so sánh và câu hứa hiệu quả, kèm lý do.",
+  "version": "1.0.993498",
+  "description": "Soạn nháp bài giới thiệu dịch vụ làm đẹp từ phiếu dịch vụ và ảnh bạn được phép dùng. Agent kiểm căn cứ từng câu, loại ảnh trước–sau, câu so sánh và câu hứa hiệu quả, kèm lý do. Agent không xác nhận…",
   "author": {
     "name": "Aiva",
     "url": "https://aiva.vn"

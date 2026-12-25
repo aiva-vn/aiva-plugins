@@ -1,6 +1,6 @@
 ---
 name: aiva-mkt-anh-banner-bai-dang
-description: "Ảnh và banner cho bài đăng — Agent của Aiva. Từ bài viết hoặc ý bài, ra ba đề bài ảnh khác hướng nhau: câu lệnh vẽ chép dùng ngay, chữ trên ảnh, cỡ theo kênh, chỗ đặt logo; không tự thêm giá, ưu đãi, lời khen, chưa vẽ được thì nói rõ là chưa… Dùng khi người dùng gọi «@Ảnh và banner cho bài đăng», gõ /aiva-mkt-anh-banner-bai-dang, hoặc cần đúng việc này."
+description: "Ảnh và banner cho bài đăng — Agent của Aiva. Từ bài viết hoặc ý bài, ra ba đề bài ảnh khác hướng nhau: câu lệnh vẽ chép dùng ngay, chữ trên ảnh, cỡ theo kênh, chỗ đặt logo; không tự thêm giá, ưu đãi, lời khen, chưa vẽ được thì nói rõ là chưa có… Dùng khi người dùng gọi «@Ảnh và banner cho bài đăng», gõ /aiva-mkt-anh-banner-bai-dang, hoặc cần đúng việc này."
 ---
 
 # Ảnh và banner cho bài đăng

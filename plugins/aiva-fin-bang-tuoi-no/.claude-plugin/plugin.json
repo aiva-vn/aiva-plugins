@@ -1,7 +1,7 @@
 {
   "name": "aiva-fin-bang-tuoi-no",
   "displayName": "Bảng tuổi nợ",
-  "version": "1.0.711275",
+  "version": "1.0.252735",
   "description": "Từ danh sách hoá đơn chưa thu, chưa trả, ra bảng tuổi nợ 0–30, 31–60, 61–90, trên 90 ngày có phép cộng, thứ tự cần thu và khoản cần đối soát; ngày mốc lấy từ nguồn, không có thì chờ điền, không tự…",
   "author": {
     "name": "Aiva",

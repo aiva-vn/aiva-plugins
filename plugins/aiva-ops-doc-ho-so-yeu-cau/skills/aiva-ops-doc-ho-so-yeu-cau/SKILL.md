@@ -1,6 +1,6 @@
 ---
 name: aiva-ops-doc-ho-so-yeu-cau
-description: "Đọc hồ sơ, yêu cầu ra danh sách việc — Agent của Aiva. Từ hồ sơ mời thầu hoặc yêu cầu kỹ thuật, ra bảng yêu cầu có số trang và mục nguồn, bên mình đáp ứng hay chưa kèm phép so, các mốc hạn, mỗi yêu cầu một việc phải làm và câu hỏi làm rõ gửi bên mời… Dùng khi người dùng gọi «@Đọc hồ sơ, yêu cầu ra danh sách việc», gõ /aiva-ops-doc-ho-so-yeu-cau, hoặc cần đúng việc này."
+description: "Đọc hồ sơ, yêu cầu ra danh sách việc — Agent của Aiva. Từ hồ sơ mời thầu hoặc yêu cầu kỹ thuật, ra bảng yêu cầu có số trang và mục nguồn, bên mình đáp ứng hay chưa kèm phép so, các mốc hạn, mỗi yêu cầu một việc phải làm và câu hỏi làm rõ gửi bên mời; chỗ… Dùng khi người dùng gọi «@Đọc hồ sơ, yêu cầu ra danh sách việc», gõ /aiva-ops-doc-ho-so-yeu-cau, hoặc cần đúng việc này."
 ---
 
 # Đọc hồ sơ, yêu cầu ra danh sách việc
