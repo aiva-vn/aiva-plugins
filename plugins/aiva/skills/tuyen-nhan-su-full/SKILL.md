@@ -3,7 +3,7 @@ name: tuyen-nhan-su-full
 description: "Tuyển 1 Nhân sự AI · Full: từ MỘT vai cần tuyển, trong một phiên ≤ 90 phút tạo một Nhân sự AI hoàn chỉnh gồm 3–8 Agent làm sắc một việc + 1–3 Quy trình (Flow) nối các Agent thành chuỗi chạy tay, theo lịch hoặc theo trạng thái; mọi Agent và Quy trình có DoD, prompt level Skill, bộ test T01–T06 với đáp án tách riêng, đã qua tester độc lập; đóng gói, cài vào Aiva (hoặc ZIP/GPT) và chạy việc đầu tiên. Đầu ra thật đầu tiên ≤ 5 phút. Dùng khi nói «tuyển nhân sự full», «tuyển 1 nhân sự AI đầy đủ», «tạo nhân sự video/content có đủ agent»."
 metadata:
   aiva:
-    version: "0.4.4"
+    version: "0.4.5"
     core:
       schema: aiva.core.v2
       uses_when: "Tuyển trọn một vai, Agent đều qua test và cài"

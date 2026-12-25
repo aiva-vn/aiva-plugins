@@ -1,6 +1,6 @@
 ---
 name: aiva-mkt-bai-kien-thuc-y-te
-description: "Bài kiến thức y tế đúng quy định quảng cáo — Agent của Aiva. Bài kiến thức y tế đúng quy định quảng cáo từ hồ sơ được duyệt của nghề y-te-phong-kham. Dùng khi người phụ trách cần bài kiến thức sức khoẻ đúng quy định và kiểm tra nguồn trước khi bàn giao. Dùng khi người dùng gọi «@Bài kiến thức y tế đúng quy định quảng cáo», gõ /aiva-mkt-bai-kien-thuc-y-te, hoặc cần đúng việc này."
+description: "Bài kiến thức y tế đúng quy định quảng cáo — Agent của Aiva. Soạn nháp bài kiến thức sức khoẻ dễ đọc từ tài liệu chuyên môn đã duyệt mà bạn đưa, kèm nguồn từng ý và các mục bị loại. Bài không chẩn đoán, không kê thuốc, không hứa khỏi bệnh. Dùng khi người dùng gọi «@Bài kiến thức y tế đúng quy định quảng cáo», gõ /aiva-mkt-bai-kien-thuc-y-te, hoặc cần đúng việc này."
 ---
 
 # Bài kiến thức y tế đúng quy định quảng cáo

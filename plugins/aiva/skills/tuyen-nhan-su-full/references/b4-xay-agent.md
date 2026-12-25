@@ -29,6 +29,7 @@ Trước khi ghi: tìm Bảng (`app.bang` khoá trước, rồi `search_pages`, 
 Chữ đặt bằng mã (Pillow) lên ảnh chụp thật hoặc nền; script tự tìm font có dấu tiếng Việt (Be Vietnam Pro, Noto Sans, DejaVu Sans theo thứ tự), thiếu cả ba thì dừng và báo. Không tự vẽ logo hay mặt người thật.
 
 ## Khuôn `agents/<slug>/SKILL.md`
+**Tên Agent** (tiêu đề `#` và đầu `description`) chỉ là «Tên – chức năng». Không ghi số bản, «thuộc <Nhân sự>», trạng thái nghiệm thu hay BẢN THỬ vào tên: số bản ở `metadata.aiva.version`, nhân sự là quan hệ trong Aiva, trạng thái báo bằng `report_trial` sau khi chạy thử và Aiva hiện thành chip (L60-NT1).
 ```markdown
 ---
 name: <slug>
@@ -49,7 +50,7 @@ metadata:
       files: [<đuôi tệp gửi qua request_upload, vd srt, png>]
 ---
 
-# <Tên Agent> – <chức năng> · thuộc <Nhân sự> · v0.1 CHƯA NGHIỆM THU
+# <Tên Agent> – <chức năng>
 
 ## Kết quả và cách dùng
 <đầu ra, ai dùng, ở đâu, khi nào — 3 dòng>

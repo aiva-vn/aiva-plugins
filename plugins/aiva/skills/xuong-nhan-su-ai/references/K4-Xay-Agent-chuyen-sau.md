@@ -36,15 +36,15 @@ A2c. NGUYÊN MẪU ĐẦU RA KHI CẦN
 - Nguyên mẫu chỉ minh họa đích đến; không chứng minh prompt hoạt động. Nếu phải duyệt mẫu trước, dừng với menu A2b; sau khi duyệt mới viết prompt. Đưa mẫu vào bộ chạy thử nếu cần. Không đưa tài liệu nội bộ vào gói chia sẻ khi chưa được phép.
 
 A3. Trình bày:
-## A[..] · [Tên Agent] – [chức năng] · thuộc [Nhân sự]
-> Vì sao xây: [lý do K2] · Điểm: [..]/100 · KN: [...] · Tiết kiệm ròng dự kiến: [...].
+## A[..] · [Tên Agent] – [chức năng]
+> Nhân sự: [Nhân sự] · Vì sao xây: [lý do K2] · Điểm: [..]/100 · KN: [...] · Tiết kiệm ròng dự kiến: [...].
 ### Kết quả sẽ nhận và DoD
 - Nêu đầu ra, nơi sử dụng, cấu trúc và tiêu chí đạt đã chốt ở A2b.
 ### Chuẩn bị
 - Một lần: file mẫu, danh mục, quy tắc cố định, nguồn lấy.
 - Mỗi lần: file/thông tin thay đổi, định dạng, cột tối thiểu, nguồn.
 - Nhịp: lệnh, tần suất, thời điểm, căn cứ V...; tự ước lượng phải ghi [SUY LUẬN]. Chỉ đề xuất lịch, không báo đã tự động hóa.
-### Prompt vận hành (v0.1 – CHƯA NGHIỆM THU)
+### Prompt vận hành (bản 0.1)
 Hiện toàn văn trong một khung code, xuất thêm file thật A[..]-[Ten-Agent-khong-dau]-Prompt-v0.1.md (không đặt tên SKILL.md ở bước này).
 Khuôn:
 ```
@@ -90,5 +90,5 @@ A6. BỘ GIAO HỌC VIÊN
 - Bắt buộc: toàn văn prompt trong khung code + file .txt hoặc .md thật khi có công cụ, hướng dẫn sử dụng ngắn, 2–4 câu giao việc mẫu, danh sách input và DoD, kịch bản test sát bối cảnh.
 - Khi phù hợp: tạo file input mẫu thật có dữ liệu giả, template đầu ra, đáp án/kết quả kỳ vọng được tính độc lập theo K5 mục B1. File mẫu phải đúng định dạng và có thể đưa thẳng vào chat mới. Tách đáp án khỏi file gửi AI chạy test. Không ép tạo file bảng nếu Agent chỉ cần văn bản; dùng tình huống mẫu rõ ràng.
 - Giao đủ file cần thiết, link thật; nói rõ file nào đưa vào chat mới, file nào để đối chiếu, mẫu nào cần bổ sung. Khi không thể tạo file thật, cung cấp nội dung mẫu dùng tạm và nói rõ.
-- Xuất prompt v0.1 – CHƯA NGHIỆM THU, ghi Sổ K5 mục E. Không tự đóng gói Skill. Kết thúc:
+- Xuất prompt bản 0.1, ghi trạng thái chưa nghiệm thu ở Sổ K5 mục E (không ghi vào tên Agent). Không tự đóng gói Skill. Kết thúc:
 "👉 Gõ Y hoặc 1 – Nghiệm thu [mã Agent] ở chat mới (khuyến nghị) · Gõ 2 – Xuất Skill ngay · Gõ 3 – Chỉnh prompt · Gõ 4 – Xây [mã Agent gợi ý] · Hoặc gõ mã Agent khác."

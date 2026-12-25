@@ -1,6 +1,6 @@
 ---
 name: aiva-bao-gia-theo-mau
-description: "Báo giá theo mẫu — Agent của Aiva. Từ yêu cầu của khách, bảng giá và một báo giá cũ, ra báo giá đúng mẫu gửi được ngay; mục nào không có trong bảng giá thì vào 'Cần xác nhận thêm'. Dùng khi người dùng gọi «@Báo giá theo mẫu», gõ /aiva-bao-gia-theo-mau, hoặc cần đúng việc này."
+description: "Báo giá theo mẫu — Agent của Aiva. Từ yêu cầu của khách, bảng giá và một báo giá cũ, soạn báo giá đúng mẫu để bạn duyệt. Mục không có trong bảng giá vào «Cần xác nhận thêm». Dùng khi người dùng gọi «@Báo giá theo mẫu», gõ /aiva-bao-gia-theo-mau, hoặc cần đúng việc này."
 ---
 
 # Báo giá theo mẫu

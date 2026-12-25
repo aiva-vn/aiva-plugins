@@ -1,6 +1,6 @@
 ---
 name: aiva-mkt-bai-lam-dep-dung-luat
-description: "Bài làm đẹp đúng luật quảng cáo — Agent của Aiva. Bài làm đẹp đúng luật quảng cáo từ hồ sơ được duyệt của nghề spa-lam-dep. Dùng khi người phụ trách cần bài trước/sau đúng luật quảng cáo làm đẹp và kiểm tra nguồn trước khi bàn giao. Dùng khi người dùng gọi «@Bài làm đẹp đúng luật quảng cáo», gõ /aiva-mkt-bai-lam-dep-dung-luat, hoặc cần đúng việc này."
+description: "Bài làm đẹp đúng luật quảng cáo — Agent của Aiva. Soạn nháp bài giới thiệu dịch vụ làm đẹp từ phiếu dịch vụ và ảnh bạn được phép dùng. Agent kiểm căn cứ từng câu, loại ảnh trước–sau, câu so sánh và câu hứa hiệu quả, kèm lý do. Dùng khi người dùng gọi «@Bài làm đẹp đúng luật quảng cáo», gõ /aiva-mkt-bai-lam-dep-dung-luat, hoặc cần đúng việc này."
 ---
 
 # Bài làm đẹp đúng luật quảng cáo

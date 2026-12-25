@@ -1,6 +1,6 @@
 # Báo giá theo mẫu
 
-Từ yêu cầu của khách, bảng giá và một báo giá cũ, ra báo giá đúng mẫu gửi được ngay; mục nào không có trong bảng giá thì vào 'Cần xác nhận thêm'.
+Từ yêu cầu của khách, bảng giá và một báo giá cũ, soạn báo giá đúng mẫu để bạn duyệt. Mục không có trong bảng giá vào «Cần xác nhận thêm».
 
 Đây là một Agent của Aiva, đóng gói thành plugin để bạn cài thẳng trong Claude hoặc ChatGPT. Plugin chỉ là lối vào: hướng dẫn, mẫu và tệp của Agent nằm trên Aiva và được gửi về lúc chạy qua connector **aiva**.
 
