@@ -828,8 +828,8 @@
       "name": "aiva-seo-publisher",
       "displayName": "Agent Đăng & kiểm",
       "source": "./plugins/aiva-seo-publisher",
-      "version": "1.0.313135",
-      "description": "Bài đạt cổng được đăng hoặc hẹn giờ đúng một lần lên blog Aiva của doanh nghiệp và có biên nhận LIVE; chưa nối thì có gói đăng tay.",
+      "version": "1.0.912900",
+      "description": "Bài đạt cổng được gửi chủ duyệt đúng một lần, duyệt xong thì lên blog Aiva của doanh nghiệp đúng giờ và có biên nhận LIVE; chưa nối thì có gói đăng tay.",
       "homepage": "https://aiva.vn/market/skills/seo-publisher",
       "category": "marketing"
     },

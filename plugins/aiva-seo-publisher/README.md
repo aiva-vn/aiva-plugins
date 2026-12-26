@@ -1,6 +1,6 @@
 # Agent Đăng & kiểm
 
-Bài đạt cổng được đăng hoặc hẹn giờ đúng một lần lên blog Aiva của doanh nghiệp và có biên nhận LIVE; chưa nối thì có gói đăng tay.
+Bài đạt cổng được gửi chủ duyệt đúng một lần, duyệt xong thì lên blog Aiva của doanh nghiệp đúng giờ và có biên nhận LIVE; chưa nối thì có gói đăng tay.
 
 Đây là một Agent của Aiva, đóng gói thành plugin để bạn cài thẳng trong Claude hoặc ChatGPT. Plugin chỉ là lối vào: hướng dẫn, mẫu và tệp của Agent nằm trên Aiva và được gửi về lúc chạy qua connector **aiva**.
 

@@ -1,6 +1,6 @@
 ---
 name: aiva-seo-publisher
-description: "Agent Đăng & kiểm — Agent của Aiva. Bài đạt cổng được đăng hoặc hẹn giờ đúng một lần lên blog Aiva của doanh nghiệp và có biên nhận LIVE; chưa nối thì có gói đăng tay. Dùng khi người dùng gọi «@Agent Đăng & kiểm», gõ /aiva-seo-publisher, hoặc cần đúng việc này."
+description: "Agent Đăng & kiểm — Agent của Aiva. Bài đạt cổng được gửi chủ duyệt đúng một lần, duyệt xong thì lên blog Aiva của doanh nghiệp đúng giờ và có biên nhận LIVE; chưa nối thì có gói đăng tay. Dùng khi người dùng gọi «@Agent Đăng & kiểm», gõ /aiva-seo-publisher, hoặc cần đúng việc này."
 ---
 
 # Agent Đăng & kiểm
