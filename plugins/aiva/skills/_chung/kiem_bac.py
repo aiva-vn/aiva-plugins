@@ -213,7 +213,7 @@ KHOA_RE = re.compile(r"^[a-z][a-z0-9_]{0,39}$")
 ICON_CAM = re.compile(r"[" + S[1:-1] + r"<>\[\]()`*_|\\#A-Za-z0-9]")
 
 # ADR-055 · khai-loi.ts
-TOOL_CORE_USES = ("tasks", "calendar", "reminders", "notifications", "crm.read", "today_card")
+TOOL_CORE_USES = ("tasks", "calendar", "reminders", "notifications", "crm.read", "today_card", "agent")
 KHOA_USES = ("use", "why", "link", "label", "optional")
 
 

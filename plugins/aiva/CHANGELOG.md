@@ -6,6 +6,10 @@ Luật đánh số (ADR-025 §3, V1):
 - Bỏ hoặc đổi nghĩa lệnh, công cụ → tăng bản chính. Cầu vẫn nhận bản cũ ít nhất 90 ngày.
 - `version` trong `.claude-plugin/plugin.json` và `plugin.json` luôn cùng số với `PLUGIN_AIVA.latest` (`src/transports/phong-bi-nhap.ts`).
 
+## 1.3.2 · 26/12/2026 (SP-163 PR-3 · L10 · L27)
+- Máy kiểm gói (`_chung/kiem_bac.py`) nhận thêm lõi `agent`: công cụ khai «Agent gánh việc» không còn bị báo là khai lõi lạ. Cùng danh sách với `src/core/cong-cu/khai-loi.ts`.
+- Skill `aiva-dong-bo`: chữ số bản plugin.
+
 ## 1.3.1 · 25/12/2026 (L60-NT1 · L27)
 - `xuong-nhan-su-ai` 3.0.4 → **3.0.5**, `tuyen-nhan-su-full` 0.4.4 → **0.4.5**: trạng thái nghiệm thu và số bản không còn nằm trong tên Agent; Aiva hiện trạng thái đó ở chip riêng.
 - Skill `aiva-dong-bo`: chữ số bản plugin.
