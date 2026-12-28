@@ -9,7 +9,7 @@
 
 Chưa biết chọn Agent nào? Hỏi: «Aiva ơi, tôi cần <việc>. Nên dùng Agent nào?»
 
-## Chọn Agent theo việc (122 Agent)
+## Chọn Agent theo việc (123 Agent)
 
 ### Bán hàng
 
@@ -166,6 +166,7 @@ Chưa biết chọn Agent nào? Hỏi: «Aiva ơi, tôi cần <việc>. Nên dù
 | Từ chủ đề, người học và số phút, ra giáo án có mục tiêu làm được, hoạt động theo phút cộng đúng thời lượng, cách kiểm tra ngay trong buổi. | [Soạn giáo án, kế hoạch bài giảng](https://aiva.vn/market/skills/lesson-plan) | `@Soạn giáo án, kế hoạch bài giảng` |
 | Từ vài ý của giáo viên, ra giấy mời in được, tin ngắn dán vào nhóm lớp và kịch bản họp theo phút; không nêu tên hay điểm của em nào. | [Thư và tin gửi phụ huynh](https://aiva.vn/market/skills/daotao-thu-phu-huynh) | `@Thư và tin gửi phụ huynh` |
 | Từ việc thầy cô đã làm thật, ra báo cáo sáng kiến có bìa, sáu phần, bảng trước và sau, danh sách chỗ cần bổ sung trước khi nộp; không bịa số liệu. | [Viết sáng kiến kinh nghiệm](https://aiva.vn/market/skills/daotao-sang-kien-kinh-nghiem) | `@Viết sáng kiến kinh nghiệm` |
+| Từ sáu câu hỏi về khóa học của bạn, ra kịch bản webinar bán khóa khoảng 120 phút và 180–225 slide, có phần mời mua gắn với bằng chứng thật. Duyệt xong thì dựng đủ số slide đó thành một bộ Google… | [Webinar bán hàng cho Nhà đào tạo](https://aiva.vn/market/skills/daotao-webinar-ban-hang) | `@Webinar bán hàng cho Nhà đào tạo` |
 
 ### Kéo khách
 

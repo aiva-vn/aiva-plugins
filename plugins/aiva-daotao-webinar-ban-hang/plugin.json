@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-daotao-webinar-ban-hang",
+  "version": "1.0.650517",
+  "description": "Từ sáu câu hỏi về khóa học của bạn, ra kịch bản webinar bán khóa khoảng 120 phút và 180–225 slide, có phần mời mua gắn với bằng chứng thật. Duyệt xong thì dựng đủ số slide đó thành một bộ Google…",
+  "author": {
+    "name": "Aiva"
+  }
+}
