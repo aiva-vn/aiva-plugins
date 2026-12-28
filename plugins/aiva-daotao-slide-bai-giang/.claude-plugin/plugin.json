@@ -1,0 +1,17 @@
+{
+  "name": "aiva-daotao-slide-bai-giang",
+  "displayName": "Slide bài giảng chiếu ngay",
+  "version": "1.0.115245",
+  "description": "Từ tên bài hoặc giáo án, ra bộ slide chữ to chiếu được, câu hỏi và đáp án tách hai trang, kèm lời dẫn từng slide có số phút.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/daotao-slide-bai-giang",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

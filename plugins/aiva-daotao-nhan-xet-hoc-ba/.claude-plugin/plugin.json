@@ -1,0 +1,17 @@
+{
+  "name": "aiva-daotao-nhan-xet-hoc-ba",
+  "displayName": "Nhận xét học sinh cuối kì",
+  "version": "1.0.700775",
+  "description": "Từ ghi chép của giáo viên, ra bảng nhận xét cả lớp, mỗi em một câu riêng chép vào học bạ được, đánh dấu em còn thiếu căn cứ.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/daotao-nhan-xet-hoc-ba",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

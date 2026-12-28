@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-daotao-sang-kien-kinh-nghiem",
+  "version": "1.0.762744",
+  "description": "Từ việc thầy cô đã làm thật, ra báo cáo sáng kiến có bìa, sáu phần, bảng trước và sau, danh sách chỗ cần bổ sung trước khi nộp; không bịa số liệu.",
+  "author": {
+    "name": "Aiva"
+  }
+}

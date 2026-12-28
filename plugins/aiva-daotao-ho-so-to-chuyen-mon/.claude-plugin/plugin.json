@@ -1,0 +1,17 @@
+{
+  "name": "aiva-daotao-ho-so-to-chuyen-mon",
+  "displayName": "Hồ sơ tổ chuyên môn, chủ nhiệm",
+  "version": "1.0.549278",
+  "description": "Từ ghi chú rời, ra biên bản họp tổ, kế hoạch của tổ, góp ý tiết dạy hoặc báo cáo chủ nhiệm, có chỗ kí, in nộp được; không thêm điều ghi chú không có.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/daotao-ho-so-to-chuyen-mon",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

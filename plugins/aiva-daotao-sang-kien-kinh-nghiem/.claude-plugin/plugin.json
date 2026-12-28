@@ -1,0 +1,17 @@
+{
+  "name": "aiva-daotao-sang-kien-kinh-nghiem",
+  "displayName": "Viết sáng kiến kinh nghiệm",
+  "version": "1.0.762744",
+  "description": "Từ việc thầy cô đã làm thật, ra báo cáo sáng kiến có bìa, sáu phần, bảng trước và sau, danh sách chỗ cần bổ sung trước khi nộp; không bịa số liệu.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/daotao-sang-kien-kinh-nghiem",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

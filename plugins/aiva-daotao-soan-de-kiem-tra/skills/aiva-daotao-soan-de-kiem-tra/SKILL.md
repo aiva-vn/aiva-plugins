@@ -1,6 +1,6 @@
 ---
 name: aiva-daotao-soan-de-kiem-tra
-description: "Soạn đề kiểm tra theo trình độ — Agent của Aiva. Soạn đề kiểm tra theo trình độ từ phiếu thiết kế cho người phụ trách. Dùng khi cần xử lý việc “Soạn đề kiểm tra theo trình độ” và bàn giao bản nháp có căn cứ. Dùng khi người dùng gọi «@Soạn đề kiểm tra theo trình độ», gõ /aiva-daotao-soan-de-kiem-tra, hoặc cần đúng việc này."
+description: "Soạn đề kiểm tra theo trình độ — Agent của Aiva. Từ môn, lớp và phạm vi, ra đề nhiều mã in phát được ngay, kèm ma trận, bản đặc tả, đáp án có lời giải và hướng dẫn chấm; điểm cộng khớp ở mọi bảng. Dùng khi người dùng gọi «@Soạn đề kiểm tra theo trình độ», gõ /aiva-daotao-soan-de-kiem-tra, hoặc cần đúng việc này."
 ---
 
 # Soạn đề kiểm tra theo trình độ

@@ -9,7 +9,7 @@
 
 Chưa biết chọn Agent nào? Hỏi: «Aiva ơi, tôi cần <việc>. Nên dùng Agent nào?»
 
-## Chọn Agent theo việc (114 Agent)
+## Chọn Agent theo việc (122 Agent)
 
 ### Bán hàng
 
@@ -155,9 +155,17 @@ Chưa biết chọn Agent nào? Hỏi: «Aiva ơi, tôi cần <việc>. Nên dù
 
 | Giúp bạn việc gì | Agent | Gọi |
 |---|---|---|
-| Từ đề, đáp án, bài làm và thang điểm, ra điểm đề xuất từng câu kèm lý do, lỗi hay gặp của lớp và nhận xét từng em; tên học sinh thay bằng mã, giáo viên duyệt điểm cuối. | [Chấm bài và nhận xét học sinh](https://aiva.vn/market/skills/daotao-cham-bai-nhan-xet) | `@Chấm bài và nhận xét học sinh` |
-| Soạn đề kiểm tra theo trình độ từ phiếu thiết kế cho người phụ trách. Dùng khi cần xử lý việc “Soạn đề kiểm tra theo trình độ” và bàn giao bản nháp có căn cứ. | [Soạn đề kiểm tra theo trình độ](https://aiva.vn/market/skills/daotao-soan-de-kiem-tra) | `@Soạn đề kiểm tra theo trình độ` |
+| Từ đề, đáp án, bài làm và thang điểm, ra điểm đề xuất từng câu kèm lý do, lỗi hay gặp của lớp và nhận xét từng em; tên học sinh thay bằng mã, giáo viên duyệt điểm cuối; có tệp Word in được. | [Chấm bài và nhận xét học sinh](https://aiva.vn/market/skills/daotao-cham-bai-nhan-xet) | `@Chấm bài và nhận xét học sinh` |
+| Từ ghi chú rời, ra biên bản họp tổ, kế hoạch của tổ, góp ý tiết dạy hoặc báo cáo chủ nhiệm, có chỗ kí, in nộp được; không thêm điều ghi chú không có. | [Hồ sơ tổ chuyên môn, chủ nhiệm](https://aiva.vn/market/skills/daotao-ho-so-to-chuyen-mon) | `@Hồ sơ tổ chuyên môn, chủ nhiệm` |
+| Từ môn, lớp và tên bài, ra kế hoạch bài dạy đủ mục theo khung Công văn 5512 hoặc 2345, từng hoạt động có câu hỏi, đáp án và số phút; tệp Word in nộp tổ được. | [Kế hoạch bài dạy chuẩn khung Bộ](https://aiva.vn/market/skills/daotao-ke-hoach-bai-day) | `@Kế hoạch bài dạy chuẩn khung Bộ` |
+| Từ một bài học, ra câu hỏi đủ ba mức, mỗi lựa chọn sai ứng với một lỗi hay mắc; tờ phát in được và bảng đáp án kèm cách chữa. | [Ngân hàng câu hỏi trắc nghiệm](https://aiva.vn/market/skills/daotao-cau-hoi-trac-nghiem) | `@Ngân hàng câu hỏi trắc nghiệm` |
+| Từ ghi chép của giáo viên, ra bảng nhận xét cả lớp, mỗi em một câu riêng chép vào học bạ được, đánh dấu em còn thiếu căn cứ. | [Nhận xét học sinh cuối kì](https://aiva.vn/market/skills/daotao-nhan-xet-hoc-ba) | `@Nhận xét học sinh cuối kì` |
+| Từ một bài học, ra ba phiếu cùng đích cho em cần luyện thêm, vừa sức và thử sức; có chỗ viết, ô tự đánh giá, đáp án để riêng; in phát được ngay. | [Phiếu học tập ba mức](https://aiva.vn/market/skills/daotao-phieu-hoc-tap) | `@Phiếu học tập ba mức` |
+| Từ tên bài hoặc giáo án, ra bộ slide chữ to chiếu được, câu hỏi và đáp án tách hai trang, kèm lời dẫn từng slide có số phút. | [Slide bài giảng chiếu ngay](https://aiva.vn/market/skills/daotao-slide-bai-giang) | `@Slide bài giảng chiếu ngay` |
+| Từ môn, lớp và phạm vi, ra đề nhiều mã in phát được ngay, kèm ma trận, bản đặc tả, đáp án có lời giải và hướng dẫn chấm; điểm cộng khớp ở mọi bảng. | [Soạn đề kiểm tra theo trình độ](https://aiva.vn/market/skills/daotao-soan-de-kiem-tra) | `@Soạn đề kiểm tra theo trình độ` |
 | Từ chủ đề, người học và số phút, ra giáo án có mục tiêu làm được, hoạt động theo phút cộng đúng thời lượng, cách kiểm tra ngay trong buổi. | [Soạn giáo án, kế hoạch bài giảng](https://aiva.vn/market/skills/lesson-plan) | `@Soạn giáo án, kế hoạch bài giảng` |
+| Từ vài ý của giáo viên, ra giấy mời in được, tin ngắn dán vào nhóm lớp và kịch bản họp theo phút; không nêu tên hay điểm của em nào. | [Thư và tin gửi phụ huynh](https://aiva.vn/market/skills/daotao-thu-phu-huynh) | `@Thư và tin gửi phụ huynh` |
+| Từ việc thầy cô đã làm thật, ra báo cáo sáng kiến có bìa, sáu phần, bảng trước và sau, danh sách chỗ cần bổ sung trước khi nộp; không bịa số liệu. | [Viết sáng kiến kinh nghiệm](https://aiva.vn/market/skills/daotao-sang-kien-kinh-nghiem) | `@Viết sáng kiến kinh nghiệm` |
 
 ### Kéo khách
 

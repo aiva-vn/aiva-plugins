@@ -1,0 +1,17 @@
+{
+  "name": "aiva-daotao-ke-hoach-bai-day",
+  "displayName": "Kế hoạch bài dạy chuẩn khung Bộ",
+  "version": "1.0.84415",
+  "description": "Từ môn, lớp và tên bài, ra kế hoạch bài dạy đủ mục theo khung Công văn 5512 hoặc 2345, từng hoạt động có câu hỏi, đáp án và số phút; tệp Word in nộp tổ được.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/daotao-ke-hoach-bai-day",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

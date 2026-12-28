@@ -1,8 +1,8 @@
 {
   "name": "aiva-daotao-soan-de-kiem-tra",
   "displayName": "Soạn đề kiểm tra theo trình độ",
-  "version": "1.0.776280",
-  "description": "Soạn đề kiểm tra theo trình độ từ phiếu thiết kế cho người phụ trách. Dùng khi cần xử lý việc “Soạn đề kiểm tra theo trình độ” và bàn giao bản nháp có căn cứ.",
+  "version": "1.0.536509",
+  "description": "Từ môn, lớp và phạm vi, ra đề nhiều mã in phát được ngay, kèm ma trận, bản đặc tả, đáp án có lời giải và hướng dẫn chấm; điểm cộng khớp ở mọi bảng.",
   "author": {
     "name": "Aiva",
     "url": "https://aiva.vn"

@@ -1,0 +1,17 @@
+{
+  "name": "aiva-daotao-phieu-hoc-tap",
+  "displayName": "Phiếu học tập ba mức",
+  "version": "1.0.581319",
+  "description": "Từ một bài học, ra ba phiếu cùng đích cho em cần luyện thêm, vừa sức và thử sức; có chỗ viết, ô tự đánh giá, đáp án để riêng; in phát được ngay.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/daotao-phieu-hoc-tap",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

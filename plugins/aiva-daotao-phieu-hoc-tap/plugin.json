@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-daotao-phieu-hoc-tap",
+  "version": "1.0.581319",
+  "description": "Từ một bài học, ra ba phiếu cùng đích cho em cần luyện thêm, vừa sức và thử sức; có chỗ viết, ô tự đánh giá, đáp án để riêng; in phát được ngay.",
+  "author": {
+    "name": "Aiva"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-daotao-thu-phu-huynh",
+  "version": "1.0.886536",
+  "description": "Từ vài ý của giáo viên, ra giấy mời in được, tin ngắn dán vào nhóm lớp và kịch bản họp theo phút; không nêu tên hay điểm của em nào.",
+  "author": {
+    "name": "Aiva"
+  }
+}

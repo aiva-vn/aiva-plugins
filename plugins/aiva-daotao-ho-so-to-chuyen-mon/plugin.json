@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-daotao-ho-so-to-chuyen-mon",
+  "version": "1.0.549278",
+  "description": "Từ ghi chú rời, ra biên bản họp tổ, kế hoạch của tổ, góp ý tiết dạy hoặc báo cáo chủ nhiệm, có chỗ kí, in nộp được; không thêm điều ghi chú không có.",
+  "author": {
+    "name": "Aiva"
+  }
+}

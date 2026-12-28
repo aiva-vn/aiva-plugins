@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-daotao-cau-hoi-trac-nghiem",
+  "version": "1.0.217534",
+  "description": "Từ một bài học, ra câu hỏi đủ ba mức, mỗi lựa chọn sai ứng với một lỗi hay mắc; tờ phát in được và bảng đáp án kèm cách chữa.",
+  "author": {
+    "name": "Aiva"
+  }
+}

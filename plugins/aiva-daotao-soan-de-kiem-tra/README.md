@@ -1,6 +1,6 @@
 # Soạn đề kiểm tra theo trình độ
 
-Soạn đề kiểm tra theo trình độ từ phiếu thiết kế cho người phụ trách. Dùng khi cần xử lý việc “Soạn đề kiểm tra theo trình độ” và bàn giao bản nháp có căn cứ.
+Từ môn, lớp và phạm vi, ra đề nhiều mã in phát được ngay, kèm ma trận, bản đặc tả, đáp án có lời giải và hướng dẫn chấm; điểm cộng khớp ở mọi bảng.
 
 Đây là một Agent của Aiva, đóng gói thành plugin để bạn cài thẳng trong Claude hoặc ChatGPT. Plugin chỉ là lối vào: hướng dẫn, mẫu và tệp của Agent nằm trên Aiva và được gửi về lúc chạy qua connector **aiva**.
 

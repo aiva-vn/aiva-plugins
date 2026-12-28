@@ -1,0 +1,17 @@
+{
+  "name": "aiva-daotao-cau-hoi-trac-nghiem",
+  "displayName": "Ngân hàng câu hỏi trắc nghiệm",
+  "version": "1.0.217534",
+  "description": "Từ một bài học, ra câu hỏi đủ ba mức, mỗi lựa chọn sai ứng với một lỗi hay mắc; tờ phát in được và bảng đáp án kèm cách chữa.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/daotao-cau-hoi-trac-nghiem",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

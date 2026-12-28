@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-daotao-nhan-xet-hoc-ba",
+  "version": "1.0.700775",
+  "description": "Từ ghi chép của giáo viên, ra bảng nhận xét cả lớp, mỗi em một câu riêng chép vào học bạ được, đánh dấu em còn thiếu căn cứ.",
+  "author": {
+    "name": "Aiva"
+  }
+}

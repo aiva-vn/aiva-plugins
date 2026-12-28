@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-daotao-ke-hoach-bai-day",
+  "version": "1.0.84415",
+  "description": "Từ môn, lớp và tên bài, ra kế hoạch bài dạy đủ mục theo khung Công văn 5512 hoặc 2345, từng hoạt động có câu hỏi, đáp án và số phút; tệp Word in nộp tổ được.",
+  "author": {
+    "name": "Aiva"
+  }
+}

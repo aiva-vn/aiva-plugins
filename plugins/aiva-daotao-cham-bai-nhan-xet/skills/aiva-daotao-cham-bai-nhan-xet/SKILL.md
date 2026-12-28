@@ -1,6 +1,6 @@
 ---
 name: aiva-daotao-cham-bai-nhan-xet
-description: "Chấm bài và nhận xét học sinh — Agent của Aiva. Từ đề, đáp án, bài làm và thang điểm, ra điểm đề xuất từng câu kèm lý do, lỗi hay gặp của lớp và nhận xét từng em; tên học sinh thay bằng mã, giáo viên duyệt điểm cuối. Dùng khi người dùng gọi «@Chấm bài và nhận xét học sinh», gõ /aiva-daotao-cham-bai-nhan-xet, hoặc cần đúng việc này."
+description: "Chấm bài và nhận xét học sinh — Agent của Aiva. Từ đề, đáp án, bài làm và thang điểm, ra điểm đề xuất từng câu kèm lý do, lỗi hay gặp của lớp và nhận xét từng em; tên học sinh thay bằng mã, giáo viên duyệt điểm cuối; có tệp Word in được. Dùng khi người dùng gọi «@Chấm bài và nhận xét học sinh», gõ /aiva-daotao-cham-bai-nhan-xet, hoặc cần đúng việc này."
 ---
 
 # Chấm bài và nhận xét học sinh
