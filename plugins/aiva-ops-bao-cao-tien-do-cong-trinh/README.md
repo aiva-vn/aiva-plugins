@@ -20,4 +20,4 @@ Agent chưa có trong không gian Aiva của bạn thì Claude hỏi cài; khôn
 
 ## Dữ liệu đi đâu
 
-Câu bạn nhờ và kết quả được gửi về không gian Aiva của bạn qua connector **aiva**, nằm ở trang Kết quả để bạn xem và duyệt. Xem trang Agent: https://aiva.vn/market/skills/ops-bao-cao-tien-do-cong-trinh
+Câu bạn nhờ và kết quả được gửi về không gian Aiva của bạn qua connector **aiva**, nằm ở trang Kết quả để bạn xem và duyệt. Xem trang Agent: https://aiva.vn/market/skills/construction-progress-report

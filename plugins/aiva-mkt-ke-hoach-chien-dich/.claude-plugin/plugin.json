@@ -1,0 +1,17 @@
+{
+  "name": "aiva-mkt-ke-hoach-chien-dich",
+  "displayName": "Kế hoạch chiến dịch hai trang",
+  "version": "1.0.941680",
+  "description": "Từ bốn thông tin bán gì, cho ai, ngày nào, bao nhiêu tiền, ra kế hoạch hai trang: mục tiêu đo được, tiền từng kênh cộng đúng ngân sách, lịch từng tuần, ai làm, dấu hiệu dừng; không hứa doanh số.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/mkt-ke-hoach-chien-dich",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

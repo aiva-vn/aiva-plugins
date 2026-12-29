@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-mkt-mot-y-nhieu-kenh",
+  "version": "1.0.779804",
+  "description": "Dán một bài hoặc một ý, ra bản riêng cho Facebook, Zalo OA, TikTok và email: đúng độ dài từng kênh, câu mở khác nhau, số liệu và điều kiện giữ nguyên. Facebook, Zalo OA, email là bản để bạn đọc lại…",
+  "author": {
+    "name": "Aiva"
+  }
+}

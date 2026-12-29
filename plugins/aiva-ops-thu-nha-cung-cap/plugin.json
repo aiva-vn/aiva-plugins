@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiva-ops-thu-nha-cung-cap",
+  "version": "1.0.523982",
+  "description": "Từ tên hàng, số lượng, ngày cần và các nhà cung cấp, ra mỗi bên một tin Zalo riêng và một thư, mẫu giục lần một, lần hai, bảng theo dõi ai trả lời; không tự gửi, không chốt đơn thay.",
+  "author": {
+    "name": "Aiva"
+  }
+}

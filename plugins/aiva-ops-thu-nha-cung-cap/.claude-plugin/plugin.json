@@ -1,0 +1,17 @@
+{
+  "name": "aiva-ops-thu-nha-cung-cap",
+  "displayName": "Thư hỏi giá, đặt hàng, giục giao",
+  "version": "1.0.523982",
+  "description": "Từ tên hàng, số lượng, ngày cần và các nhà cung cấp, ra mỗi bên một tin Zalo riêng và một thư, mẫu giục lần một, lần hai, bảng theo dõi ai trả lời; không tự gửi, không chốt đơn thay.",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/ops-thu-nha-cung-cap",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

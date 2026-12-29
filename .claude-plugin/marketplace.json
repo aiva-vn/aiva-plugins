@@ -119,7 +119,7 @@
       "source": "./plugins/aiva-core-nghiem-thu-ket-qua-agent",
       "version": "1.0.861207",
       "description": "Nghiệm thu kết quả: đưa vào một kết quả (bài viết, báo cáo, báo giá, bảng tính, lịch, kế hoạch, kết quả của Agent khác) cùng đề bài gốc, nhận phiếu nghiệm thu chấm từng tiêu chí có bằng chứng và phán…",
-      "homepage": "https://aiva.vn/market/skills/core-nghiem-thu-ket-qua-agent",
+      "homepage": "https://aiva.vn/market/skills/agent-result-acceptance",
       "category": "van-hanh"
     },
     {
@@ -200,7 +200,7 @@
       "source": "./plugins/aiva-daotao-soan-de-kiem-tra",
       "version": "1.0.536509",
       "description": "Từ môn, lớp và phạm vi, ra đề nhiều mã in phát được ngay, kèm ma trận, bản đặc tả, đáp án có lời giải và hướng dẫn chấm; điểm cộng khớp ở mọi bảng.",
-      "homepage": "https://aiva.vn/market/skills/daotao-soan-de-kiem-tra",
+      "homepage": "https://aiva.vn/market/skills/leveled-test-builder",
       "category": "dao-tao"
     },
     {
@@ -434,7 +434,7 @@
       "source": "./plugins/aiva-mkt-bai-kien-thuc-y-te",
       "version": "1.0.458523",
       "description": "Soạn nháp bài kiến thức sức khoẻ dễ đọc từ tài liệu chuyên môn đã duyệt mà bạn đưa, kèm nguồn từng ý và các mục bị loại. Bài không chẩn đoán, không kê thuốc, không hứa khỏi bệnh. Agent không xác nhận…",
-      "homepage": "https://aiva.vn/market/skills/mkt-bai-kien-thuc-y-te",
+      "homepage": "https://aiva.vn/market/skills/compliant-health-article",
       "category": "marketing"
     },
     {
@@ -443,7 +443,7 @@
       "source": "./plugins/aiva-mkt-bai-lam-dep-dung-luat",
       "version": "1.0.993498",
       "description": "Soạn nháp bài giới thiệu dịch vụ làm đẹp từ phiếu dịch vụ và ảnh bạn được phép dùng. Agent kiểm căn cứ từng câu, loại ảnh trước–sau, câu so sánh và câu hứa hiệu quả, kèm lý do. Agent không xác nhận…",
-      "homepage": "https://aiva.vn/market/skills/mkt-bai-lam-dep-dung-luat",
+      "homepage": "https://aiva.vn/market/skills/compliant-beauty-post",
       "category": "marketing"
     },
     {
@@ -471,6 +471,15 @@
       "version": "1.0.859722",
       "description": "Soạn thư chăm khách hữu ích có nguồn, quyền nhận và cách ngừng nhận thật; dừng khi chưa được phép tiếp thị.",
       "homepage": "https://aiva.vn/market/skills/customer-nurture-email",
+      "category": "marketing"
+    },
+    {
+      "name": "aiva-mkt-ke-hoach-chien-dich",
+      "displayName": "Kế hoạch chiến dịch hai trang",
+      "source": "./plugins/aiva-mkt-ke-hoach-chien-dich",
+      "version": "1.0.941680",
+      "description": "Từ bốn thông tin bán gì, cho ai, ngày nào, bao nhiêu tiền, ra kế hoạch hai trang: mục tiêu đo được, tiền từng kênh cộng đúng ngân sách, lịch từng tuần, ai làm, dấu hiệu dừng; không hứa doanh số.",
+      "homepage": "https://aiva.vn/market/skills/mkt-ke-hoach-chien-dich",
       "category": "marketing"
     },
     {
@@ -506,7 +515,16 @@
       "source": "./plugins/aiva-mkt-mo-ta-san-pham-san-tmdt",
       "version": "1.0.798908",
       "description": "Viết mô tả sản phẩm cho sàn TMĐT từ hồ sơ được duyệt của nghề ban-le-online. Dùng khi người phụ trách cần viết mô tả sản phẩm mới lên sàn và kiểm tra nguồn trước khi bàn giao.",
-      "homepage": "https://aiva.vn/market/skills/mkt-mo-ta-san-pham-san-tmdt",
+      "homepage": "https://aiva.vn/market/skills/marketplace-product-description",
+      "category": "marketing"
+    },
+    {
+      "name": "aiva-mkt-mot-y-nhieu-kenh",
+      "displayName": "Một ý thành bài cho nhiều kênh",
+      "source": "./plugins/aiva-mkt-mot-y-nhieu-kenh",
+      "version": "1.0.779804",
+      "description": "Dán một bài hoặc một ý, ra bản riêng cho Facebook, Zalo OA, TikTok và email: đúng độ dài từng kênh, câu mở khác nhau, số liệu và điều kiện giữ nguyên. Facebook, Zalo OA, email là bản để bạn đọc lại…",
+      "homepage": "https://aiva.vn/market/skills/mkt-mot-y-nhieu-kenh",
       "category": "marketing"
     },
     {
@@ -551,7 +569,7 @@
       "source": "./plugins/aiva-ops-bao-cao-tien-do-cong-trinh",
       "version": "1.0.345798",
       "description": "Báo cáo tiến độ công trình có ảnh từ hồ sơ được duyệt của nghề xay-dung-noi-that. Dùng khi người phụ trách cần báo cáo tiến độ công trình cho khách và kiểm tra nguồn trước khi bàn giao.",
-      "homepage": "https://aiva.vn/market/skills/ops-bao-cao-tien-do-cong-trinh",
+      "homepage": "https://aiva.vn/market/skills/construction-progress-report",
       "category": "van-hanh"
     },
     {
@@ -587,7 +605,7 @@
       "source": "./plugins/aiva-ops-dat-nguyen-lieu-theo-ton",
       "version": "1.0.436769",
       "description": "Lập đơn đặt nguyên liệu theo tồn kho từ bảng tồn và nhu cầu cho người phụ trách. Dùng khi cần xử lý việc “Lập đơn đặt nguyên liệu theo tồn” và bàn giao bản nháp có căn cứ.",
-      "homepage": "https://aiva.vn/market/skills/ops-dat-nguyen-lieu-theo-ton",
+      "homepage": "https://aiva.vn/market/skills/stock-based-ingredient-order",
       "category": "van-hanh"
     },
     {
@@ -699,6 +717,15 @@
       "category": "van-hanh"
     },
     {
+      "name": "aiva-ops-thu-nha-cung-cap",
+      "displayName": "Thư hỏi giá, đặt hàng, giục giao",
+      "source": "./plugins/aiva-ops-thu-nha-cung-cap",
+      "version": "1.0.523982",
+      "description": "Từ tên hàng, số lượng, ngày cần và các nhà cung cấp, ra mỗi bên một tin Zalo riêng và một thư, mẫu giục lần một, lần hai, bảng theo dõi ai trả lời; không tự gửi, không chốt đơn thay.",
+      "homepage": "https://aiva.vn/market/skills/ops-thu-nha-cung-cap",
+      "category": "van-hanh"
+    },
+    {
       "name": "aiva-ops-tra-loi-ho-tro-ky-thuat",
       "displayName": "Trả lời yêu cầu hỗ trợ kỹ thuật",
       "source": "./plugins/aiva-ops-tra-loi-ho-tro-ky-thuat",
@@ -713,7 +740,7 @@
       "source": "./plugins/aiva-ops-xep-ca-tuan",
       "version": "1.0.438039",
       "description": "Xếp ca nhân viên theo tuần từ hồ sơ ca tuần cho người phụ trách. Dùng khi cần xử lý việc “Xếp ca nhân viên tuần” và bàn giao bản nháp có căn cứ.",
-      "homepage": "https://aiva.vn/market/skills/ops-xep-ca-tuan",
+      "homepage": "https://aiva.vn/market/skills/weekly-shift-schedule",
       "category": "van-hanh"
     },
     {
@@ -758,7 +785,7 @@
       "source": "./plugins/aiva-sales-email-chao-hang-b2b",
       "version": "1.0.16319",
       "description": "Email chào hàng B2B từ brief chào hàng cho người phụ trách. Dùng khi cần xử lý việc “Email chào hàng khách mới” và bàn giao bản nháp có căn cứ.",
-      "homepage": "https://aiva.vn/market/skills/sales-email-chao-hang-b2b",
+      "homepage": "https://aiva.vn/market/skills/b2b-sales-email",
       "category": "ban-hang"
     },
     {
@@ -812,7 +839,7 @@
       "source": "./plugins/aiva-sales-nhac-tai-kham",
       "version": "1.0.645912",
       "description": "Nhắc tái khám theo lịch từ hồ sơ được duyệt của nghề y-te-phong-kham. Dùng khi người phụ trách cần nhắc lịch tái khám và kiểm tra nguồn trước khi bàn giao.",
-      "homepage": "https://aiva.vn/market/skills/sales-nhac-tai-kham",
+      "homepage": "https://aiva.vn/market/skills/follow-up-visit-reminder",
       "category": "ban-hang"
     },
     {
@@ -821,7 +848,7 @@
       "source": "./plugins/aiva-sales-so-sanh-du-an-bds",
       "version": "1.0.902731",
       "description": "Bảng so sánh dự án cho khách từ hồ sơ so sánh cho người phụ trách. Dùng khi cần xử lý việc “Bảng so sánh dự án cho khách” và bàn giao bản nháp có căn cứ.",
-      "homepage": "https://aiva.vn/market/skills/sales-so-sanh-du-an-bds",
+      "homepage": "https://aiva.vn/market/skills/real-estate-project-comparison",
       "category": "ban-hang"
     },
     {
@@ -839,7 +866,7 @@
       "source": "./plugins/aiva-sales-tra-loi-danh-gia-quan-an",
       "version": "1.0.296941",
       "description": "Trả lời đánh giá quán ăn từ hồ sơ được duyệt của nghề fnb. Dùng khi người phụ trách cần trả lời đánh giá google, grab, shopeefood và kiểm tra nguồn trước khi bàn giao.",
-      "homepage": "https://aiva.vn/market/skills/sales-tra-loi-danh-gia-quan-an",
+      "homepage": "https://aiva.vn/market/skills/restaurant-review-reply",
       "category": "ban-hang"
     },
     {
