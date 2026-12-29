@@ -10,7 +10,7 @@
     {
       "name": "aiva",
       "source": "./plugins/aiva",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "homepage": "https://aiva.vn",
       "description": "Plugin Aiva: nối Claude với không gian Aiva (Cầu MCP), đưa cả thư mục hoặc zip skill/Agent lên Kho riêng trong một câu, tự đóng phong bì chuẩn Aiva, gợi ý giao Agent cho nhân sự AI."
     },
@@ -420,6 +420,15 @@
       "category": "nhan-su"
     },
     {
+      "name": "aiva-lesson-plan-to-slides",
+      "displayName": "Dựng slide từ giáo án",
+      "source": "./plugins/aiva-lesson-plan-to-slides",
+      "version": "1.0.792630",
+      "description": "Biến giáo án thành bộ Google Slides dạng ảnh sẵn sàng đứng lớp, một buổi hay cả khoá, hàng chục trang trở lên. Agent tự đọc giáo án, tách từng slide, tự mở từng cụm để vẽ, tự tải về và gộp thành một…",
+      "homepage": "https://aiva.vn/market/skills/lesson-plan-to-slides",
+      "category": "khac"
+    },
+    {
       "name": "aiva-mkt-anh-banner-bai-dang",
       "displayName": "Ảnh và banner cho bài đăng",
       "source": "./plugins/aiva-mkt-anh-banner-bai-dang",
@@ -553,6 +562,15 @@
       "description": "Xưởng video ngắn: chiến dịch → lịch video trong Lịch nội dung trên Aiva (dùng chung với Agent Content) → 8 khuôn kịch bản → phiếu quay một buổi cho cả tuần → cắt livestream → ảnh bìa → lệnh dựng…",
       "homepage": "https://aiva.vn/market/skills/nhan-su-video-pro",
       "category": "marketing"
+    },
+    {
+      "name": "aiva-notebooklm-slide-deck",
+      "displayName": "Slide NotebookLM theo cụm",
+      "source": "./plugins/aiva-notebooklm-slide-deck",
+      "version": "1.0.346504",
+      "description": "Dựng một bộ Google Slides dạng ảnh, hàng chục tới hơn hai trăm trang, từ tài liệu có sẵn nội dung từng slide. Agent tự chia cụm 15 slide, tự mở từng cụm trên NotebookLM, tự tải về và tự gộp thành một…",
+      "homepage": "https://aiva.vn/market/skills/notebooklm-slide-deck",
+      "category": "khac"
     },
     {
       "name": "aiva-ops-bao-cao-dieu-hanh",

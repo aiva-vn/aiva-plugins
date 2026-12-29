@@ -1,0 +1,17 @@
+{
+  "name": "aiva-notebooklm-slide-deck",
+  "displayName": "Slide NotebookLM theo cụm",
+  "version": "1.0.346504",
+  "description": "Dựng một bộ Google Slides dạng ảnh, hàng chục tới hơn hai trăm trang, từ tài liệu có sẵn nội dung từng slide. Agent tự chia cụm 15 slide, tự mở từng cụm trên NotebookLM, tự tải về và tự gộp thành một…",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/notebooklm-slide-deck",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "aiva-lesson-plan-to-slides",
+  "displayName": "Dựng slide từ giáo án",
+  "version": "1.0.792630",
+  "description": "Biến giáo án thành bộ Google Slides dạng ảnh sẵn sàng đứng lớp, một buổi hay cả khoá, hàng chục trang trở lên. Agent tự đọc giáo án, tách từng slide, tự mở từng cụm để vẽ, tự tải về và gộp thành một…",
+  "author": {
+    "name": "Aiva",
+    "url": "https://aiva.vn"
+  },
+  "homepage": "https://aiva.vn/market/skills/lesson-plan-to-slides",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aiva",
+    "agent",
+    "vietnamese"
+  ]
+}

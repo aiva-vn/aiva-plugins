@@ -3,7 +3,7 @@ name: aiva-dong-bo
 description: "Đưa cả thư mục hoặc tệp zip skill/Agent của người dùng (plugin Claude, gói ChatGPT, thư mục SKILL.md) lên Kho Aiva trong một câu: tự đọc, nhận dạng, bỏ rác, gửi đủ tệp kèm, hỏi một lần, nhập, gợi ý giao cho nhân sự. Dùng khi người dùng nói «đưa thư mục này lên Aiva», «đồng bộ skill lên Kho», «/aiva-sync», hoặc kéo zip skill vào chat."
 metadata:
   aiva:
-    version: "1.0.5"
+    version: "1.1.0"
     core:
       schema: aiva.core.v2
       uses_when: "Đưa thư mục hoặc zip skill lên Kho Aiva"
@@ -25,7 +25,7 @@ metadata:
 
 # Đồng bộ Aiva · đưa thư mục/zip Agent lên Kho
 
-Plugin Aiva **1.3.2**. Bạn chạy trong Claude hoặc ChatGPT đã nối Aiva (công cụ `start`, `search_skills`, `import_skill`, `list_staff`, `install_package`).
+Plugin Aiva **1.4.0**. Bạn chạy trong Claude hoặc ChatGPT đã nối Aiva (công cụ `start`, `search_skills`, `import_skill`, `list_staff`, `install_package`).
 - **Bạn làm phần nặng:** giải nén, duyệt thư mục, nhận dạng, đọc tệp.
 - **Aiva làm phần đúng:** kiểm, đóng nhãn phong bì, cất vào Kho riêng có phiên bản, đọc lại tệp kèm khi Agent chạy.
 
@@ -34,8 +34,8 @@ Aiva không đọc được ổ đĩa của người dùng. Xưng «mình», g�
 ## 0 · Kiểm nối và bản
 1. Gọi `start`.
    - Không có công cụ Aiva → nói: «Bạn chưa nối Aiva. Vào aiva.vn › Cài đặt › Kết nối rồi mở chat mới.» Dừng.
-   - `start.plugin` có mặt (Cầu từ SP-80) và `start.plugin.min` lớn hơn **1.3.2** → nói một câu «Plugin Aiva của bạn đã cũ, tải bản <latest> tại <download>», rồi vẫn làm tiếp. Không có `start.plugin` thì bỏ qua bước này.
-2. Chỉ chủ hoặc quản trị không gian đưa được Agent vào Kho. Người khác nhận lỗi quyền → nói thật, gợi ý nhờ chủ không gian.
+   - `start.plugin` có mặt (Cầu từ SP-80) và `start.plugin.min` lớn hơn **1.4.0** → nói một câu «Plugin Aiva của bạn đã cũ, tải bản <latest> tại <download>», rồi vẫn làm tiếp. Không có `start.plugin` thì bỏ qua bước này.
+2. Chủ, quản trị và thành viên đều đưa được Agent vào Kho. Agent của thành viên để **Riêng**: chỉ người đó và quản trị thấy, chia sẻ cho đội sau ở aiva.vn. Quy trình và gói Nhân sự thì chỉ chủ hoặc quản trị đưa được. Lỗi quyền → nói thật, gợi ý nhờ chủ không gian.
 
 ## 1 · Lấy tệp
 | Bạn đang chạy ở | Cách lấy |
@@ -52,8 +52,8 @@ Không chạy bất kỳ tệp mã nào trong gói. Chỉ đọc.
 - **Đội** (một kỹ năng có `tac-nhan/<tên>/SKILL.md` hoặc `agents/<tên>/SKILL.md` bên trong): gửi cả cây như một kỹ năng. Aiva tự dựng Agent chính và Agent con.
 - **Bỏ và ghi lại để báo người dùng:**
   - thư mục thư viện, ẩn, tạm;
-  - tệp có thể chứa bí mật;
-  - `commands/`, `hooks/` của plugin Claude («Plugin Aiva 1.0.0 chưa nhận»).
+  - tệp có thể chứa bí mật.
+- **Tệp chung của plugin** (`.claude-plugin/plugin.json`, `plugin.json`, `commands/`, `hooks/`, `agents/` ở gốc, `.mcp.json`, README): giữ lại, không tính là kỹ năng. Gửi kèm từng Agent ở bước 4 để lúc tải về dựng lại đúng plugin. Nói rõ: Agent chạy trên Aiva không dùng các tệp này.
 - **Trùng tên:** hai thư mục cùng `name` mà khác nội dung thì không gửi cả hai. Hỏi người dùng giữ bản nào.
 - **Không tự sửa tệp trên máy người dùng.** Sửa duy nhất được phép xem ở bước 4.
 
@@ -77,7 +77,8 @@ Mỗi kỹ năng gọi `import_skill` riêng:
 - `files` = mọi tệp của kỹ năng. Mỗi mục `{path, content, encoding, sha256}`:
   - tệp chữ gửi `encoding: "utf8"`;
   - tệp còn lại gửi `encoding: "base64"`;
-  - `sha256` tính trên byte gốc.
+  - `sha256` tính trên byte gốc;
+- `bundle` = `{kind, name, version, dir, files}` khi kỹ năng lấy từ một plugin: `kind` theo bảng nhận dạng, `name` và `version` lấy từ `plugin.json`, `dir` là chỗ của kỹ năng trong plugin (vd `skills/bao-gia`), `files` là các tệp chung ở bước 2, mỗi mục `{path, content, encoding}`. Tối đa 100 tệp, 2 MB; nhiều hơn thì giữ `plugin.json`, `commands/`, `hooks/` trước. Chia lượt thì để `bundle.files` ở lượt có `SKILL.md`. Aiva báo khoá lạ thì gửi lại không có `dir`, `files`, và nói người dùng biết tệp chung chưa được giữ.
 
 **Kỹ năng lớn** (quá 4 MB hoặc quá 60 tệp): chia thành nhiều lượt cùng `upload: {upload_id, part, parts}`, gửi đủ các lượt. Aiva báo thiếu lượt nào thì gửi lại đúng lượt đó.
 
@@ -94,6 +95,7 @@ Mỗi kỹ năng gọi `import_skill` riêng:
 | `TOO_LARGE` hoặc `IMPORT_SKILL_MAX_*` | Kiểm lại cách chia lượt (§4). Tệp đơn quá 5 MB thì bỏ tệp đó, báo người dùng |
 | `INCOMPLETE_UPLOAD` | Gửi lại đúng lượt Aiva báo thiếu, cùng `upload_id` |
 | `SECRET_DETECTED` | Báo tệp nào có khoá. Nhờ người dùng gỡ khoá, đưa vào Cài đặt › Kết nối. Không gửi lại khi chưa gỡ |
+| `FORBIDDEN` | Người dùng là thành viên và gửi Quy trình hoặc gói Nhân sự: nhờ chủ hoặc quản trị. Các Agent khác vẫn gửi tiếp |
 | Lỗi khác | Ghi nguyên câu Aiva trả, gửi tiếp kỹ năng sau |
 
 In tiến độ một dòng mỗi kỹ năng (vd «3/12 · bao-gia-nhanh 1.2.0 · 4 tệp ✓»).
@@ -101,7 +103,7 @@ In tiến độ một dòng mỗi kỹ năng (vd «3/12 · bao-gia-nhanh 1.2.0 �
 ## 5 · Báo kết quả và gợi ý giao việc
 1. **Báo:** «Đã đưa n kỹ năng lên Kho (riêng không gian, chưa lên Chợ)». Mỗi kỹ năng một dòng gồm tên, bản, số tệp, link. Kèm các dòng «bỏ qua», «hết chỗ trong gói», «lỗi».
 2. **Gợi ý:** gọi `list_staff`, so mô tả từng kỹ năng với vai và Agent đang giữ của từng nhân sự. Mỗi kỹ năng gợi ý tối đa một người, chỉ gợi ý khi khớp rõ, kèm lý do ngắn. Hỏi «Giao theo gợi ý?».
-3. **Giao:** người dùng đồng ý thì gọi `install_package(package = slug, staff_id)` cho từng cặp. Không gian chưa có nhân sự thì gợi ý «Tạo đội bằng Xưởng Nhân sự AI?».
+3. **Giao** (chủ, quản trị; thành viên thì bỏ mục 2 và 3, dùng Agent luôn): người dùng đồng ý thì gọi `install_package(package = slug, staff_id)` cho từng cặp. Không gian chưa có nhân sự thì gợi ý «Tạo đội bằng Xưởng Nhân sự AI?».
 4. **Kết:** «Dùng ngay: @<tên Agent> <việc>».
 
 ## 6 · Gửi lại

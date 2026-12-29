@@ -1,4 +1,4 @@
-# Plugin Aiva 1.3.2
+# Plugin Aiva 1.4.0
 
 <!-- cho-aiva:bat-dau -->
 ## Dùng nhanh nhất
@@ -9,7 +9,7 @@
 
 Chưa biết chọn Agent nào? Hỏi: «Aiva ơi, tôi cần <việc>. Nên dùng Agent nào?»
 
-## Chọn Agent theo việc (126 Agent)
+## Chọn Agent theo việc (128 Agent)
 
 ### Bán hàng
 
@@ -176,6 +176,13 @@ Chưa biết chọn Agent nào? Hỏi: «Aiva ơi, tôi cần <việc>. Nên dù
 | Giúp bạn việc gì | Agent | Gọi |
 |---|---|---|
 | Lập đặc tả trang đích có dàn trang, dữ kiện có nguồn, biểu mẫu tối thiểu, nơi nhận dữ liệu và cổng duyệt trước phát hành. | [Bản giao bot dựng trang thu khách](https://aiva.vn/market/skills/landing-page-brief) | `@Bản giao bot dựng trang thu khách` |
+
+### Khác
+
+| Giúp bạn việc gì | Agent | Gọi |
+|---|---|---|
+| Biến giáo án thành bộ Google Slides dạng ảnh sẵn sàng đứng lớp, một buổi hay cả khoá, hàng chục trang trở lên. Agent tự đọc giáo án, tách từng slide, tự mở từng cụm để vẽ, tự tải về và gộp thành một… | [Dựng slide từ giáo án](https://aiva.vn/market/skills/lesson-plan-to-slides) | `@Dựng slide từ giáo án` |
+| Dựng một bộ Google Slides dạng ảnh, hàng chục tới hơn hai trăm trang, từ tài liệu có sẵn nội dung từng slide. Agent tự chia cụm 15 slide, tự mở từng cụm trên NotebookLM, tự tải về và tự gộp thành một… | [Slide NotebookLM theo cụm](https://aiva.vn/market/skills/notebooklm-slide-deck) | `@Slide NotebookLM theo cụm` |
 <!-- cho-aiva:het -->
 
 Một gói cài vào Claude hoặc ChatGPT để nối với Aiva (aiva.vn) và đưa cả thư mục Agent/skill của bạn lên Kho Aiva, tự đóng phong bì chuẩn Aiva.
@@ -187,8 +194,8 @@ Một gói cài vào Claude hoặc ChatGPT để nối với Aiva (aiva.vn) và 
 | Nơi dùng | Cách cài |
 |---|---|
 | Claude Code · Cowork | `/plugin marketplace add aiva-vn/aiva-plugins` rồi `/plugin install aiva@aiva-plugins`. Bản mới tự kéo khi cập nhật marketplace |
-| Claude (web, desktop) | Tải `aiva-plugin-1.3.2-skill-aiva-dong-bo.zip` ở https://aiva.vn/plugins/ rồi Settings › Capabilities › Skills › Upload skill. Nối connector Aiva theo hướng dẫn trong Aiva |
-| ChatGPT | Tải `aiva-plugin-1.3.2-chatgpt.zip` ở https://aiva.vn/plugins/ rồi thêm vào mục Plugin |
+| Claude (web, desktop) | Tải `aiva-plugin-1.4.0-skill-aiva-dong-bo.zip` ở https://aiva.vn/plugins/ rồi Settings › Capabilities › Skills › Upload skill. Nối connector Aiva theo hướng dẫn trong Aiva |
+| ChatGPT | Tải `aiva-plugin-1.4.0-chatgpt.zip` ở https://aiva.vn/plugins/ rồi thêm vào mục Plugin |
 
 ## Dùng
 

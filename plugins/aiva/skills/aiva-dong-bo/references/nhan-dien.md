@@ -20,7 +20,9 @@ Một thư mục có `SKILL.md` là **một kỹ năng**, gồm mọi tệp bên
 | `node_modules/`, `venv/`, `.venv/`, `__pycache__/`, `dist/`, `build/` | thư mục thư viện hoặc bản dựng |
 | `.git/`, `__MACOSX/`, `.DS_Store`, thư mục bắt đầu bằng `.` (trừ `.claude-plugin/`) | thư mục ẩn hoặc tạm |
 | `.env`, `*.pem`, `*.key`, tệp tên có `secret`, `credential`, `token` | có thể chứa bí mật |
-| `commands/`, `hooks/` của plugin Claude | Plugin Aiva 1.0.0 chưa nhận |
+
+## Tệp chung của plugin (giữ, gửi ở `bundle.files`)
+Với loại 1, 2, 3: mọi tệp ngoài các thư mục kỹ năng, sau khi đã bỏ theo bảng trên. Gồm `.claude-plugin/plugin.json`, `plugin.json`, `commands/`, `hooks/`, `agents/`, `.mcp.json`, README, CHANGELOG. Mỗi kỹ năng trong plugin gửi kèm cùng một bộ tệp chung.
 
 ## Gửi (SP-73)
 - **Tệp chữ** (`.md .txt .json .yaml .yml .csv .py .sh .js .ts .html .css .xml .svg`): `encoding: "utf8"`.
